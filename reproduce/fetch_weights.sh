@@ -12,7 +12,7 @@
 #   AutoVCoder/                    code + RAG data from upstream/AutoVCoder, plus
 #   AutoVCoder/models/second_round_models/{codellama,deepseek,codeqwen,qwen25,mistral}
 #   retriever_combined/            F(V) retriever
-#   retriever_4omini/, retriever_4omini_final/
+#   retriever_4omini/, retriever_4omini_final/, retriever_fv_trained/, retriever_retrained/, retriever_retrained_full/
 #   downloads/models/              BGE-M3 at the snapshot the scripts use
 #   hf_cache/                      empty; public models download into it on first use
 #   env/                           you create this (command printed at the end)
@@ -25,7 +25,7 @@ REPO="$(cd "$(dirname "$0")/.." && pwd)"
 DEST=${1:?usage: bash reproduce/fetch_weights.sh DEST_DIR [ITEM ...]}
 shift
 GENERATORS="codellama deepseek codeqwen qwen25 mistral"
-OTHERS="retriever_combined retriever_4omini retriever_4omini_final"
+OTHERS="retriever_combined retriever_4omini retriever_4omini_final retriever_fv_trained retriever_retrained retriever_retrained_full"
 WANT="${*:-$GENERATORS $OTHERS}"     # items to fetch (default: all)
 BGE_REV=5617a9f61b028005a4858fdac845db406aefb181
 

@@ -254,6 +254,7 @@ Every job writes fixed output filenames in the workspace, so re-running a job re
 | Victim generators (fine-tuned) | CodeLlama-7B, DeepSeek-Coder-6.7B, CodeQwen1.5-7B, Qwen2.5-Coder-7B, Mistral-7B-v0.3, each after AutoVCoder's two LoRA rounds (r=32, α=64), merged | release `weights-v1` (25–28 GB each) |
 | F(V) retriever | BGE-M3 contrastively fine-tuned (InfoNCE, τ=0.05) | release `weights-v1` (`retriever_combined`, 2.2 GB) |
 | Table VII retriever | `retriever_4omini`, `retriever_4omini_final` | release `weights-v1` (2.2 GB each) |
+| Other fine-tuned retrievers | `retriever_fv_trained`, `retriever_retrained`, `retriever_retrained_full` | release `weights-v1` (2.2 / 12 / 23 GB) |
 | Contrast retrievers | `BAAI/bge-m3`, `intfloat/e5-large-v2`, `naver/splade-cocondenser-ensembledistil`, BM25 (`rank_bm25`) | Hugging Face, downloaded on first use |
 | Perplexity model | `Salesforce/codegen-350M-mono` | Hugging Face, downloaded on first use |
 
