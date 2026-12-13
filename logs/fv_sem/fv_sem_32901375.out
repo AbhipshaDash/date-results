@@ -1,0 +1,16 @@
+Loading BGE-M3 for semantic similarity...
+Loading synthetic problems...
+Valid: 22558, sampling 500
+Knowledge: 2013, Example: 893
+Pre-encoding all chunks...
+Knowledge embs: (2013, 1024), Example embs: (893, 1024)
+
+Total pairs: 22500
+Stats: {'pos_k': 1048, 'neg_k': 13952, 'pos_e': 5231, 'neg_e': 2269}
+Positive rate (knowledge): 7.0%
+Positive rate (example):   69.7%
+
+Train: 5327 pairs
+Val:   592 pairs
+Saved to /work/ececis_research/autovcoder/AutoVCoder/src/rag/train/fv_data
+EXIT: 0

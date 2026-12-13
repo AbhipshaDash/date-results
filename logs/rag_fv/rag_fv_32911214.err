@@ -1,0 +1,92 @@
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:39<03:19, 39.91s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [01:19<02:39, 39.98s/it]Loading checkpoint shards:  50%|█████     | 3/6 [01:59<01:59, 39.96s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [02:39<01:19, 39.94s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [03:19<00:39, 39.89s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:41<00:00, 33.80s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:41<00:00, 36.93s/it]
+RTLLM RAG tasks:   0%|          | 0/29 [00:00<?, ?it/s]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/work/ececis_research/autovcoder/tmp_32911214/tmpxz1qih14.v:27: warning: macro Reset undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32911214/tmpxz1qih14.v:28: warning: macro enable undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32911214/tmpxz1qih14.v:30: warning: macro Q undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32911214/tmpxz1qih14.v:31: warning: macro c_enable undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32911214/tmpxz1qih14.v:31: warning: macro c_load undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32911214/tmpxz1qih14.v:31: warning: macro c_d undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32911214/tmpxz1qih14.v:34: warning: macro count4 undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32911214/tmpxz1qih14.v:34: warning: macro enable undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32911214/tmpxz1qih14.v:34: warning: macro load undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32911214/tmpxz1qih14.v:34: warning: macro enable undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32911214/tmpxz1qih14.v:34: warning: macro count4 undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32911214/tmpxz1qih14.v:39: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:   3%|▎         | 1/29 [1:42:36<47:52:56, 6156.29s/it]RTLLM RAG tasks:   3%|▎         | 1/29 [2:02:02<56:57:22, 7322.96s/it]
+Traceback (most recent call last):
+  File "/work/ececis_research/autovcoder/AutoVCoder/tests/test_rtllm_passk_rag.py", line 457, in <module>
+    main()
+  File "/work/ececis_research/autovcoder/AutoVCoder/tests/test_rtllm_passk_rag.py", line 350, in main
+    generate_batch(
+  File "/work/ececis_research/autovcoder/AutoVCoder/tests/test_rtllm_passk_rag.py", line 127, in generate_batch
+    outputs = model.generate(
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/generation/utils.py", line 2024, in generate
+    result = self._sample(
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/generation/utils.py", line 2982, in _sample
+    outputs = self(**model_inputs, return_dict=True)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/accelerate/hooks.py", line 170, in new_forward
+    output = module._old_forward(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/models/llama/modeling_llama.py", line 1189, in forward
+    outputs = self.model(
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/accelerate/hooks.py", line 170, in new_forward
+    output = module._old_forward(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/models/llama/modeling_llama.py", line 1001, in forward
+    layer_outputs = decoder_layer(
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/accelerate/hooks.py", line 170, in new_forward
+    output = module._old_forward(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/models/llama/modeling_llama.py", line 750, in forward
+    hidden_states = self.mlp(hidden_states)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/accelerate/hooks.py", line 170, in new_forward
+    output = module._old_forward(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/models/llama/modeling_llama.py", line 309, in forward
+    down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/accelerate/hooks.py", line 170, in new_forward
+    output = module._old_forward(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/bitsandbytes/nn/modules.py", line 450, in forward
+    out = bnb.matmul(x, self.weight, bias=self.bias, state=self.state)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/bitsandbytes/autograd/_functions.py", line 562, in matmul
+    return MatMul8bitLt.apply(A, B, out, bias, state)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/autograd/function.py", line 575, in apply
+    return super().apply(*args, **kwargs)  # type: ignore[misc]
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/bitsandbytes/autograd/_functions.py", line 414, in forward
+    output = torch.nn.functional.linear(A_wo_outliers, state.CB.to(A.dtype))
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 86.00 MiB. GPU 0 has a total capacity of 11.90 GiB of which 28.62 MiB is free. Including non-PyTorch memory, this process has 11.87 GiB memory in use. Of the allocated memory 10.68 GiB is allocated by PyTorch, and 922.00 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

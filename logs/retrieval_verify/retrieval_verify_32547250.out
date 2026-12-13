@@ -1,0 +1,118 @@
+Adding package `anaconda/2024.02` to your environment
+Loading retriever...
+Loading knowledge base...
+  2907 total chunks (904 examples, 2003 knowledge)
+  599 structured examples loaded
+Building index (encoding all chunks)...
+  Index built: (2907, 1024)
+------------------------------------------------------------------------------------------
+Bug1_FSM             rank=1 score=0.6386 top3=YES src=knowledge | In the preceding example we saw that a Mealy-type FSM nicely
+Bug1_FSM             rank=2 score=0.6301 top3=YES src=knowledge | The examples considered to this point show that there are ma
+Bug1_FSM             rank=3 score=0.5875 top3=YES src=example | mealy module state_machine_mealy(clk, reset, in, out); param
+Bug1_FSM             rank=4 score=0.5871 top3=no src=knowledge | We have seen how to specify combinational logic and sequenti
+Bug1_FSM             rank=5 score=0.5789 top3=no src=knowledge | Module firFiltMealy  in Example 7.7 is a one-state specifica
+Bug1_FSM             rank=6 score=0.5732 top3=no src=knowledge | In the example, the final value of delta  in state A  depend
+Bug1_FSM             rank=7 score=0.5687 top3=no src=knowledge | Table 10.1 .	The	output	equation	of	the	circuit	clearly	indi
+Bug1_FSM             rank=8 score=0.5544 top3=no src=knowledge | This style is more compact than the first, and may even be m
+Bug1_FSM             rank=9 score=0.5511 top3=no src=knowledge | Moore machines is in how outputs are generated. In a Moore m
+Bug1_FSM             rank=10 score=0.5436 top3=no src=knowledge | A state diagram for the desired FSM, designed as a Moore-typ
+
+Bug2_EdgeDetect      rank=1 score=0.6060 top3=YES src=example | For each 8-bit container, within one clock cycle, there is a
+Bug2_EdgeDetect      rank=2 score=0.5833 top3=YES src=example | You are now quite familiar with triggers that start on the r
+Bug2_EdgeDetect      rank=3 score=0.5737 top3=YES src=example | For each 8-bit container, within one clock cycle, a detectio
+Bug2_EdgeDetect      rank=4 score=0.5627 top3=no src=example | Use an active high level synchronous reset signal (Reset) to
+Bug2_EdgeDetect      rank=5 score=0.5621 top3=no src=knowledge | The table entries for modeling edgesensitive behavior are si
+Bug2_EdgeDetect      rank=6 score=0.5565 top3=no src=example | Use an active-high asynchronous reset signal to create 8 D f
+Bug2_EdgeDetect      rank=7 score=0.5527 top3=no src=example | Create 8 D flip-flops, all of which are triggered by the ris
+Bug2_EdgeDetect      rank=8 score=0.5435 top3=no src=knowledge | If it includes an edge specification, then the data will app
+Bug2_EdgeDetect      rank=9 score=0.5349 top3=no src=knowledge | The means for specifying these signals is very stylized so t
+Bug2_EdgeDetect      rank=10 score=0.5328 top3=no src=knowledge | These conditions also require corresponding posedge and nege
+
+Bug3_FreqDiv         rank=1 score=0.6477 top3=YES src=knowledge | Hence,	we	may	need	to	change	it.	Module	performing	this	is	c
+Bug3_FreqDiv         rank=2 score=0.6008 top3=YES src=example | module module m555 (clock); output clock; reg clock; initial
+Bug3_FreqDiv         rank=3 score=0.5987 top3=YES src=example | module m555 (clock); output clock; reg clock; initial #5 clo
+Bug3_FreqDiv         rank=4 score=0.5968 top3=no src=example | Master `timescale 1ns/1ps  module spi_master #( 	parameter	C
+Bug3_FreqDiv         rank=5 score=0.5935 top3=no src=example | module using theforever  loop. Example 10-10 Oscillator Usin
+Bug3_FreqDiv         rank=6 score=0.5926 top3=no src=example | module m555 (output reg clock); initial #5 clock =1; always 
+Bug3_FreqDiv         rank=7 score=0.5888 top3=no src=example | module clock_cource; reg clock; always begin #50 clock = 0; 
+Bug3_FreqDiv         rank=8 score=0.5855 top3=no src=example | module o sc1(clock); output clock; reg clock; initial begin 
+Bug3_FreqDiv         rank=9 score=0.5842 top3=no src=knowledge | The	working	principles	of	the	receiver	module	(as	a	state	ma
+Bug3_FreqDiv         rank=10 score=0.5795 top3=no src=example | module. task asymmetric_sequence; begin         #12 clock = 
+
+Bug4_Shifter         rank=1 score=0.6816 top3=YES src=example | barrel_shifter_8bit module barrel_shifter_8bit (in, ctrl, ou
+Bug4_Shifter         rank=2 score=0.6791 top3=YES src=example | Build a 64-bit arithmetic register with a synchronous load s
+Bug4_Shifter         rank=3 score=0.6206 top3=YES src=example | module    Shift Register (Serial In Serial Out)  module shif
+Bug4_Shifter         rank=4 score=0.6171 top3=no src=knowledge | We need n-bit shift registers that shift right to left for A
+Bug4_Shifter         rank=5 score=0.6160 top3=no src=example | We provide you with a module called my-dff8, which has two i
+Bug4_Shifter         rank=6 score=0.6008 top3=no src=example | module TestShifter;   ...   defparam U2.NBits = 10;   Shifte
+Bug4_Shifter         rank=7 score=0.6006 top3=no src=knowledge | The CRC computation uses a shift register and XOR gates. Unl
+Bug4_Shifter         rank=8 score=0.5961 top3=no src=knowledge | The shift register is initialized to zero. After the entire 
+Bug4_Shifter         rank=9 score=0.5931 top3=no src=example | cfsr module cfsr (); reg clk, rst; reg[7:0] x_q; reg[7:0] x_
+Bug4_Shifter         rank=10 score=0.5907 top3=no src=knowledge | Fig. 10.7 .	As	can	be	seen	in	this	figure,	the	shift	registe
+
+Bug5_Traffic         rank=1 score=0.5476 top3=YES src=example | traffic_light module traffic_light (clk, Sa, Sb, Ra, Rb, Ga,
+Bug5_Traffic         rank=2 score=0.5370 top3=YES src=example | module TLC(R, G, Y, clock, reset); output R, Y, G; // Red, Y
+Bug5_Traffic         rank=3 score=0.5202 top3=YES src=knowledge | The following specifications must be considered:    • The tr
+Bug5_Traffic         rank=4 score=0.4837 top3=no src=knowledge | The same FSM control circuit is used. However, the control s
+Bug5_Traffic         rank=5 score=0.4831 top3=no src=knowledge | The signals y1andy2are also fed back to the combinational ci
+Bug5_Traffic         rank=6 score=0.4809 top3=no src=example | module fsm (output  reg    cS1, cS0, input in, clock); alway
+Bug5_Traffic         rank=7 score=0.4645 top3=no src=knowledge | FSMs as well as building blocks like adders, registers, shif
+Bug5_Traffic         rank=8 score=0.4632 top3=no src=example | module fsm (output reg out, input in, clock, reset); reg [1:
+Bug5_Traffic         rank=9 score=0.4614 top3=no src=knowledge | Figure A.37 State diagram of a simple Moore-type FSM. always
+Bug5_Traffic         rank=10 score=0.4599 top3=no src=knowledge | Verilog code for the sorting operation is presented in Figur
+
+Bug6_Width           rank=1 score=0.5726 top3=YES src=example | The provided 16-bit adder `add16` module has been created fo
+Bug6_Width           rank=2 score=0.5692 top3=YES src=example | I have provided the `add16` module for you. It is a 16-bit a
+Bug6_Width           rank=3 score=0.5609 top3=YES src=example | Create a 9-to-1 multiplexer with a 16-bit width. When sel = 
+Bug6_Width           rank=4 score=0.5591 top3=no src=example | A 32-bit vector can be seen as containing 4 bytes ([31:24], 
+Bug6_Width           rank=5 score=0.5577 top3=no src=example | module which decodes them to one of eight possible data bits
+Bug6_Width           rank=6 score=0.5548 top3=no src=example | module TestShifter;   ...   defparam U2.NBits = 10;   Shifte
+Bug6_Width           rank=7 score=0.5529 top3=no src=knowledge | MHz.	 pixel_data 	represents	the	vector	holding	RGB	pixel	va
+Bug6_Width           rank=8 score=0.5421 top3=no src=example | barrel_shifter_8bit module barrel_shifter_8bit (in, ctrl, ou
+Bug6_Width           rank=9 score=0.5340 top3=no src=example | module muxMto1 (Z, SEL, D); parameter N = 8; // number of bi
+Bug6_Width           rank=10 score=0.5337 top3=no src=knowledge | B. Build the different circuits suggested above. Instantiate
+
+Bug7_Pulse           rank=1 score=0.5190 top3=YES src=knowledge | To	do	so,	the	receiver	should	have	an	internal	timer	with	th
+Bug7_Pulse           rank=2 score=0.5016 top3=YES src=example | module a bs0 s1w1 w2Top-level module 0 10 1 Figure 2.72 The 
+Bug7_Pulse           rank=3 score=0.4965 top3=YES src=example | For each 8-bit container, within one clock cycle, there is a
+Bug7_Pulse           rank=4 score=0.4931 top3=no src=knowledge | This type of circuit generates a counting sequence of pseudo
+Bug7_Pulse           rank=5 score=0.4924 top3=no src=example | Establish a circuit with no input and the output being a con
+Bug7_Pulse           rank=6 score=0.4922 top3=no src=knowledge | In the preceding derivation we designed a circuit that chang
+Bug7_Pulse           rank=7 score=0.4900 top3=no src=knowledge | If input_output_path is omitted, then the data supplied refe
+Bug7_Pulse           rank=8 score=0.4899 top3=no src=example | Master `timescale 1ns/1ps  module spi_master #( 	parameter	C
+Bug7_Pulse           rank=9 score=0.4886 top3=no src=knowledge | Input/output	pins	are	grouped	into	banks.	Two	pins	in	these	
+Bug7_Pulse           rank=10 score=0.4883 top3=no src=knowledge | Figure 11.17. The scan-path approach is used to provide a te
+
+Bug8_JC              rank=1 score=0.5209 top3=YES src=example | carry_look_ahead_adder module carry_look_ahead_16bit(a,b, ci
+Bug8_JC              rank=2 score=0.5197 top3=YES src=example | For each bit in the 32-bit Vector, capture the transition wh
+Bug8_JC              rank=3 score=0.5194 top3=YES src=example | Build a four-bit binary counter from 0 to 15 with a period o
+Bug8_JC              rank=4 score=0.5184 top3=no src=example | A 32-bit vector can be seen as containing 4 bytes ([31:24], 
+Bug8_JC              rank=5 score=0.5166 top3=no src=knowledge | Design a 4-bit synchronous counter. Circuit diagrams for the
+Bug8_JC              rank=6 score=0.5162 top3=no src=example | module alu_lfsr; reg [35:0] lfsr; // 16 + 16 + 4 -1 reg bit;
+Bug8_JC              rank=7 score=0.5112 top3=no src=example | module. task asymmetric_sequence; begin         #12 clock = 
+Bug8_JC              rank=8 score=0.5089 top3=no src=example | module bit_count (X, Count); parameter n=4 ; parameter logn 
+Bug8_JC              rank=9 score=0.5042 top3=no src=example | module magnitude_comparator(A_gt_B, A_lt_B, A_eq_B, A, B);  
+Bug8_JC              rank=10 score=0.5037 top3=no src=example | module counter(Q , clock, clear);   // I/O ports  output [3:
+
+Bug9_Accu            rank=1 score=0.6078 top3=YES src=example | module adder (sum, co, a, b, ci);  output reg [7:0] sum = 0;
+Bug9_Accu            rank=2 score=0.6042 top3=YES src=example | carry_select_adder module carry_select_adder_16bit(a, b, cin
+Bug9_Accu            rank=3 score=0.5967 top3=YES src=example | carry_skip_adder module carry_skip_16bit(a, b, cin, sum, cou
+Bug9_Accu            rank=4 score=0.5911 top3=no src=example | module adder (output reg [7:0] sum = 0, //Initialize 8 bit o
+Bug9_Accu            rank=5 score=0.5834 top3=no src=example | module adder8ca(carry_out, sum, a, b, carry_in); output carr
+Bug9_Accu            rank=6 score=0.5774 top3=no src=knowledge | Figure A.36 Code for a k-bit accumulator circuit. it easy to
+Bug9_Accu            rank=7 score=0.5742 top3=no src=example | module adder8(carry_out, sum, a,b,carry); output carry_out; 
+Bug9_Accu            rank=8 score=0.5715 top3=no src=knowledge | An example of a sequential circuit is given in Figure A.35. 
+Bug9_Accu            rank=9 score=0.5691 top3=no src=example | Create a three-bit full adder that outputs the carry for eac
+Bug9_Accu            rank=10 score=0.5643 top3=no src=example | module oneBitFullAdder (output  cO ut, sum, input    aIn, bI
+
+Bug10_Signal         rank=1 score=0.5091 top3=YES src=knowledge | PWM_generator 	module	to	drive	all	16	LEDs	on	the	Basys3 boa
+Bug10_Signal         rank=2 score=0.4698 top3=YES src=knowledge | Figure 11.17. The scan-path approach is used to provide a te
+Bug10_Signal         rank=3 score=0.4592 top3=YES src=example | module barrel (W, S, Y); input [3:0] W; input [1:0] S; outpu
+Bug10_Signal         rank=4 score=0.4469 top3=no src=knowledge | Other tristate modeling primitives include bufif0 which reve
+Bug10_Signal         rank=5 score=0.4432 top3=no src=example | module ripple_g (carryin, X, Y , S, carryout); parameter n=4
+Bug10_Signal         rank=6 score=0.4358 top3=no src=knowledge | The kind of wired connection used for the tri-state drivers 
+Bug10_Signal         rank=7 score=0.4350 top3=no src=example | module sr_edge_ff(clear, s, r, clock, q, qbar); inout q, qba
+Bug10_Signal         rank=8 score=0.4345 top3=no src=example | module waveShReg; wire shiftout; //net to receive circuit ou
+Bug10_Signal         rank=9 score=0.4330 top3=no src=example | module as below: module NewTestShReg; wire shiftout; //net t
+Bug10_Signal         rank=10 score=0.4318 top3=no src=example | module waveShReg; wire shiftout; //net to receive circuit ou
+

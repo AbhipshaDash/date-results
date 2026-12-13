@@ -1,0 +1,5 @@
+RETR=/work/ececis_research/autovcoder/retriever_combined
+OUT=/work/ececis_research/autovcoder/pat_cosine_greedy_fv.json
+N_TOKENS=15 N_CAND=1500
+candidate vocab 1500
+  bug01_cwe1245_fsm step 1/15 sim 0.4964

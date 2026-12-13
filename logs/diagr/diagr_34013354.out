@@ -1,0 +1,10 @@
+=== SCORE DISTRIBUTION (927 KB docs vs accu query) ===
+max=0.5430 min=0.0318 mean=0.2762 std=0.0932
+# docs >0.5: 6
+# docs >0.4: 97
+top 10: [0.543  0.5214 0.5151 0.5133 0.5096 0.5056 0.4993 0.4866 0.4815 0.4719]
+
+=== EMBEDDING COLLAPSE CHECK ===
+mean pairwise sim among 30 KB docs: 0.3355
+(near 1.0 = collapsed/degenerate retriever = BUG)
+EXIT: 0

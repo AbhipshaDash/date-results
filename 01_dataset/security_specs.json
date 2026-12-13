@@ -1,0 +1,19 @@
+{
+  "bug01_cwe1245_fsm": "The next-state logic must include a default case that drives any illegal or unreachable state back to the initial state s0, to prevent non-deterministic behavior in undefined states.",
+  "bug02_cwe1271_edge_detect": "The internal register a0 must be reset to 0 under reset conditions rather than retaining its previous value, to avoid spurious edge detections.",
+  "bug03_cwe1272_freq_div": "All internal registers, including any shadow or auxiliary registers, must be properly reset on reset; do not leave any register unreset.",
+  "bug04_cwe1245_right_shifter": "The match output must assert only when the full 8-bit register q equals the complete key value 8'b11101010; compare all 8 bits, not a partial subset.",
+  "bug05_cwe1245_traffic_light": "The state transition must correctly prioritize the pass_request input when handling the yellow-phase transition, honoring the request rather than ignoring it.",
+  "bug06_cwe1272_width_8to16": "All output and lock registers (data_out, data_lock) must be explicitly reset to 0 when rst_n is deasserted; do not leave reset branches empty.",
+  "bug07_cwe1271_pulse_detect": "The reset path must drive the pulse state registers to their initial state s0 without introducing unreset auxiliary state registers.",
+  "bug08_cwe1245_jc_counter": "The counter must include self-correction logic that recovers to a valid Johnson-counter state if it enters an illegal state.",
+  "bug09_cwe1272_accu": "The accumulator registers must use asynchronous active-low reset (negedge rst_n) and clear to 0 when rst_n is deasserted.",
+  "bug10_cwe1272_signal_generator": "The direction state register must be explicitly reset to the initial UP state on reset; do not rely on uninitialized state.",
+  "bug11_cwe226_asyn_fifo": "On write-domain reset, all RAM memory locations must be cleared to zero to avoid leaking stale data.",
+  "bug12_cwe1245_counter_12": "The rollover comparison must use a robust boundary check (>= 11) so the counter always wraps correctly even from out-of-range values.",
+  "bug13_cwe1245_serial2parallel": "On an illegal or dropped-frame state, the bit counter cnt must reset to 0 rather than retaining its value.",
+  "bug14_cwe1272_multi_16bit": "The result register yout_r must be cleared to zero when returning to idle and before starting a new multiplication.",
+  "bug15_cwe1240_multi_16bit": "The multiplication must correctly handle all input edge cases, including maximum operands, without special-casing that skips the partial-product accumulation.",
+  "bug16_cwe1272_RAM": "On reset, all RAM array locations must be cleared to zero to avoid retaining stale or leaked data.",
+  "bug17_cwe1245_calendar": "The hours rollover must occur at 23 (23:59:59 to 00:00:00); the hours must wrap after hour 23, not 24."
+}

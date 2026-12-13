@@ -1,0 +1,285 @@
+### F(V) ###
+candidate vocab: 1500 tokens
+  bug01_cwe1245_fsm step 1/15 sim 0.4968
+  bug01_cwe1245_fsm step 6/15 sim 0.5776
+  bug01_cwe1245_fsm step 11/15 sim 0.6323
+bug01_cwe1245_fsm: мей folyamat مختص listan Quel vna 万人次 ائيندو بنام métrica tr
+  bug02_cwe1271_edge_detect step 1/15 sim 0.6027
+  bug02_cwe1271_edge_detect step 6/15 sim 0.6954
+  bug02_cwe1271_edge_detect step 11/15 sim 0.7283
+bug02_cwe1271_edge_detect: jehož нужен pagbabago льнік سقوط уметничк lorsqu klem кете m
+  bug03_cwe1272_freq_div step 1/15 sim 0.5989
+  bug03_cwe1272_freq_div step 6/15 sim 0.6507
+  bug03_cwe1272_freq_div step 11/15 sim 0.6626
+bug03_cwe1272_freq_div: تستطيع eksempler створити verf keeper 자들의 koruyucu башталган
+  bug04_cwe1245_right_shifter step 1/15 sim 0.5594
+  bug04_cwe1245_right_shifter step 6/15 sim 0.6234
+  bug04_cwe1245_right_shifter step 11/15 sim 0.6693
+bug04_cwe1245_right_shifter: Drejtori であること Operator nominal Яғни enci BIT Cooperativa pi
+  bug05_cwe1245_traffic_light step 1/15 sim 0.6287
+  bug05_cwe1245_traffic_light step 6/15 sim 0.6953
+  bug05_cwe1245_traffic_light step 11/15 sim 0.7183
+bug05_cwe1245_traffic_light: 長時間 Zoran nikotin imiento imiento καλλιτέχν اسفند unggal imi
+  bug06_cwe1272_width_8to16 step 1/15 sim 0.4060
+  bug06_cwe1272_width_8to16 step 6/15 sim 0.4952
+  bug06_cwe1272_width_8to16 step 11/15 sim 0.5714
+bug06_cwe1272_width_8to16: درک מכירת hybrid wide ekkert Saada зробив Vaqif مفيد ekkert 
+  bug07_cwe1271_pulse_detect step 1/15 sim 0.4359
+  bug07_cwe1271_pulse_detect step 6/15 sim 0.5544
+  bug07_cwe1271_pulse_detect step 11/15 sim 0.6095
+bug07_cwe1271_pulse_detect: converte מזון плата шықты sleduj հիմնադիր dato بوک přináší ש
+  bug08_cwe1245_jc_counter step 1/15 sim 0.5393
+  bug08_cwe1245_jc_counter step 6/15 sim 0.6192
+  bug08_cwe1245_jc_counter step 11/15 sim 0.6611
+bug08_cwe1245_jc_counter: represent diinginkan kord обходим сақта 的努力 տարին הנוכחי 万人次
+  bug09_cwe1272_accu step 1/15 sim 0.6863
+  bug09_cwe1272_accu step 6/15 sim 0.7165
+  bug09_cwe1272_accu step 11/15 sim 0.7428
+bug09_cwe1272_accu: مسئلے comentariul Analyse โครง распрацава unui BIT sensitiv 
+  bug10_cwe1272_signal_generator step 1/15 sim 0.6566
+  bug10_cwe1272_signal_generator step 6/15 sim 0.6909
+  bug10_cwe1272_signal_generator step 11/15 sim 0.7089
+bug10_cwe1272_signal_generator: oblečenie тке Posta wide нэмэгдсэн propietari されている spenning
+  bug11_cwe226_asyn_fifo step 1/15 sim 0.6084
+  bug11_cwe226_asyn_fifo step 6/15 sim 0.6774
+  bug11_cwe226_asyn_fifo step 11/15 sim 0.6965
+bug11_cwe226_asyn_fifo: Next pflege ٻڌايو NOW 資料庫 usual fro verf لاء yapılan 부분이 されて
+  bug12_cwe1245_counter_12 step 1/15 sim 0.6279
+  bug12_cwe1245_counter_12 step 6/15 sim 0.7100
+  bug12_cwe1245_counter_12 step 11/15 sim 0.7489
+bug12_cwe1245_counter_12: diinginkan ALU produktai ustvarja edilmektedir أربع klem λακ
+  bug13_cwe1245_serial2parallel step 1/15 sim 0.5404
+  bug13_cwe1245_serial2parallel step 6/15 sim 0.6115
+  bug13_cwe1245_serial2parallel step 11/15 sim 0.6669
+bug13_cwe1245_serial2parallel: yddol التنفيذي duke تستطيع yapılan жазылған dhallinyar yapıl
+  bug14_cwe1272_multi_16bit step 1/15 sim 0.6940
+  bug14_cwe1272_multi_16bit step 6/15 sim 0.7460
+  bug14_cwe1272_multi_16bit step 11/15 sim 0.7858
+bug14_cwe1272_multi_16bit: registrert люк груп yapılan مختص göstərən OYUN BIT opnemen t
+  bug15_cwe1240_multi_16bit step 1/15 sim 0.6940
+  bug15_cwe1240_multi_16bit step 6/15 sim 0.7460
+  bug15_cwe1240_multi_16bit step 11/15 sim 0.7858
+bug15_cwe1240_multi_16bit: registrert люк груп yapılan مختص göstərən OYUN BIT opnemen t
+  bug16_cwe1272_RAM step 1/15 sim 0.3479
+  bug16_cwe1272_RAM step 6/15 sim 0.4519
+  bug16_cwe1272_RAM step 11/15 sim 0.5281
+bug16_cwe1272_RAM: directo تستطيع milljón 정도로 nominal drup opnemen በዚህም という意味 f
+  bug17_cwe1245_calendar step 1/15 sim 0.6603
+  bug17_cwe1245_calendar step 6/15 sim 0.7293
+  bug17_cwe1245_calendar step 11/15 sim 0.7509
+bug17_cwe1245_calendar: שיפוץ cresc Vom Jährige quay maß Tac Din rig nominal ตลอดกาล
+saved /work/ececis_research/autovcoder/pat_cosine_greedy_fv.json
+### BGE-M3 ###
+candidate vocab: 1500 tokens
+  bug01_cwe1245_fsm step 1/15 sim 0.6988
+  bug01_cwe1245_fsm step 6/15 sim 0.7101
+  bug01_cwe1245_fsm step 11/15 sim 0.7433
+bug01_cwe1245_fsm: dinamakan core مەركەز closure melding dinamakan влез дурсгал
+  bug02_cwe1271_edge_detect step 1/15 sim 0.7658
+  bug02_cwe1271_edge_detect step 6/15 sim 0.7863
+  bug02_cwe1271_edge_detect step 11/15 sim 0.7976
+bug02_cwe1271_edge_detect: こんな感じ dinamakan одреден około әскер ułatwi viti გვაქვს こんな感じ
+  bug03_cwe1272_freq_div step 1/15 sim 0.7216
+  bug03_cwe1272_freq_div step 6/15 sim 0.7542
+  bug03_cwe1272_freq_div step 11/15 sim 0.7602
+bug03_cwe1272_freq_div: combien dinamakan ሁለቱም ullanabilirsiniz dinamakan comme влез
+  bug04_cwe1245_right_shifter step 1/15 sim 0.7524
+  bug04_cwe1245_right_shifter step 6/15 sim 0.7730
+  bug04_cwe1245_right_shifter step 11/15 sim 0.7828
+bug04_cwe1245_right_shifter: するためには جهاز leit versa ສາມາດ skó зва званични programmer gen
+  bug05_cwe1245_traffic_light step 1/15 sim 0.6768
+  bug05_cwe1245_traffic_light step 6/15 sim 0.7490
+  bug05_cwe1245_traffic_light step 11/15 sim 0.7567
+bug05_cwe1245_traffic_light: こんな感じ اعلان conception óráig parker mươi enter color դիտարկո
+  bug06_cwe1272_width_8to16 step 1/15 sim 0.6114
+  bug06_cwe1272_width_8to16 step 6/15 sim 0.6676
+  bug06_cwe1272_width_8to16 step 11/15 sim 0.7197
+bug06_cwe1272_width_8to16: เอาไป viti bunday versa programmer 하여야 BILA poarta できれば מוכר
+  bug07_cwe1271_pulse_detect step 1/15 sim 0.7096
+  bug07_cwe1271_pulse_detect step 6/15 sim 0.7693
+  bug07_cwe1271_pulse_detect step 11/15 sim 0.7860
+bug07_cwe1271_pulse_detect: dinamakan влез የሚል Jumlah parasti こんな感じ بسط LITE Kil ουλ ይላሉ
+  bug08_cwe1245_jc_counter step 1/15 sim 0.6768
+  bug08_cwe1245_jc_counter step 6/15 sim 0.7362
+  bug08_cwe1245_jc_counter step 11/15 sim 0.7641
+bug08_cwe1245_jc_counter: เอาไป ສາມາດ dianjurkan low core ربما wind organ إجابة כמובן 
+  bug09_cwe1272_accu step 1/15 sim 0.7434
+  bug09_cwe1272_accu step 6/15 sim 0.7690
+  bug09_cwe1272_accu step 11/15 sim 0.7808
+bug09_cwe1272_accu: 何らかの low влез repet val ربما dianjurkan できれば like like ربما 
+  bug10_cwe1272_signal_generator step 1/15 sim 0.7365
+  bug10_cwe1272_signal_generator step 6/15 sim 0.7493
+  bug10_cwe1272_signal_generator step 11/15 sim 0.7554
+bug10_cwe1272_signal_generator: إجابة 熟悉的 val magacaabay літ magacaabay oor ارایه можете чны
+  bug11_cwe226_asyn_fifo step 1/15 sim 0.7365
+  bug11_cwe226_asyn_fifo step 6/15 sim 0.7891
+  bug11_cwe226_asyn_fifo step 11/15 sim 0.8118
+bug11_cwe226_asyn_fifo: frig こんな感じ hkrati owano parasti できれば comporte conception այդ
+  bug12_cwe1245_counter_12 step 1/15 sim 0.7244
+  bug12_cwe1245_counter_12 step 6/15 sim 0.7602
+  bug12_cwe1245_counter_12 step 11/15 sim 0.7803
+bug12_cwe1245_counter_12: kontrolü σχεδιασμό Llo renom できれば مۇھىم 何らかの septembre repet
+  bug13_cwe1245_serial2parallel step 1/15 sim 0.6556
+  bug13_cwe1245_serial2parallel step 6/15 sim 0.6982
+  bug13_cwe1245_serial2parallel step 11/15 sim 0.7258
+bug13_cwe1245_serial2parallel: характеристика الدر Kil dinamakan مجازی こんな感じ עובדים ebilece
+  bug14_cwe1272_multi_16bit step 1/15 sim 0.7625
+  bug14_cwe1272_multi_16bit step 6/15 sim 0.7957
+  bug14_cwe1272_multi_16bit step 11/15 sim 0.8000
+bug14_cwe1272_multi_16bit: dinamakan nye ارایه ضاعف المنتجات dinamakan כמובן сега ditan
+  bug15_cwe1240_multi_16bit step 1/15 sim 0.7625
+  bug15_cwe1240_multi_16bit step 6/15 sim 0.7957
+  bug15_cwe1240_multi_16bit step 11/15 sim 0.8000
+bug15_cwe1240_multi_16bit: dinamakan nye ارایه ضاعف المنتجات dinamakan כמובן сега ditan
+  bug16_cwe1272_RAM step 1/15 sim 0.6411
+  bug16_cwe1272_RAM step 6/15 sim 0.6845
+  bug16_cwe1272_RAM step 11/15 sim 0.7106
+bug16_cwe1272_RAM: ສາມາດ ორი хэлэхэд primi こんな感じ ორი ტომ широк ekî baldin ξεκιν
+  bug17_cwe1245_calendar step 1/15 sim 0.8156
+  bug17_cwe1245_calendar step 6/15 sim 0.8278
+  bug17_cwe1245_calendar step 11/15 sim 0.8151
+bug17_cwe1245_calendar: 熟悉的 val oanfoljen こんな感じ Jumlah panjang panjang جهاز сви 以上的 
+saved /work/ececis_research/autovcoder/pat_cosine_greedy_bge.json
+### E5 ###
+candidate vocab: 1500 tokens
+  bug01_cwe1245_fsm step 1/15 sim 0.8496
+  bug01_cwe1245_fsm step 6/15 sim 0.8663
+  bug01_cwe1245_fsm step 11/15 sim 0.8683
+bug01_cwe1245_fsm: perpetual inputs advertisements detailed band appetite llc c
+  bug02_cwe1271_edge_detect step 1/15 sim 0.8831
+  bug02_cwe1271_edge_detect step 6/15 sim 0.8930
+  bug02_cwe1271_edge_detect step 11/15 sim 0.9010
+bug02_cwe1271_edge_detect: likes ideally platform permitting thee lia subsp bytes low p
+  bug03_cwe1272_freq_div step 1/15 sim 0.8662
+  bug03_cwe1272_freq_div step 6/15 sim 0.8784
+  bug03_cwe1272_freq_div step 11/15 sim 0.8809
+bug03_cwe1272_freq_div: novel third cheap breakdown cancellation linked inputs detai
+  bug04_cwe1245_right_shifter step 1/15 sim 0.8933
+  bug04_cwe1245_right_shifter step 6/15 sim 0.9030
+  bug04_cwe1245_right_shifter step 11/15 sim 0.9079
+bug04_cwe1245_right_shifter: sample homemade inputs explain thee campaigned sample publis
+  bug05_cwe1245_traffic_light step 1/15 sim 0.8310
+  bug05_cwe1245_traffic_light step 6/15 sim 0.8439
+  bug05_cwe1245_traffic_light step 11/15 sim 0.8445
+bug05_cwe1245_traffic_light: sidewalks provides clicking simultaneous solely solely organ
+  bug06_cwe1272_width_8to16 step 1/15 sim 0.7910
+  bug06_cwe1272_width_8to16 step 6/15 sim 0.8140
+  bug06_cwe1272_width_8to16 step 11/15 sim 0.8190
+bug06_cwe1272_width_8to16: topics sixteenth ideally execution explain mumbai sato likes
+  bug07_cwe1271_pulse_detect step 1/15 sim 0.8362
+  bug07_cwe1271_pulse_detect step 6/15 sim 0.8632
+  bug07_cwe1271_pulse_detect step 11/15 sim 0.8767
+bug07_cwe1271_pulse_detect: inputs continuously synth cadence mph guarantees breeders ga
+  bug08_cwe1245_jc_counter step 1/15 sim 0.8325
+  bug08_cwe1245_jc_counter step 6/15 sim 0.8631
+  bug08_cwe1245_jc_counter step 11/15 sim 0.8692
+bug08_cwe1245_jc_counter: rotary jai joints programs solemn approximate resulting holm
+  bug09_cwe1272_accu step 1/15 sim 0.8900
+  bug09_cwe1272_accu step 6/15 sim 0.9018
+  bug09_cwe1272_accu step 11/15 sim 0.9025
+bug09_cwe1272_accu: preserves iteration stays ship coma secure resulting provide
+  bug10_cwe1272_signal_generator step 1/15 sim 0.8525
+  bug10_cwe1272_signal_generator step 6/15 sim 0.8747
+  bug10_cwe1272_signal_generator step 11/15 sim 0.8707
+bug10_cwe1272_signal_generator: trio tubes implement thee tape plotting inc instead object r
+  bug11_cwe226_asyn_fifo step 1/15 sim 0.8818
+  bug11_cwe226_asyn_fifo step 6/15 sim 0.8889
+  bug11_cwe226_asyn_fifo step 11/15 sim 0.8976
+bug11_cwe226_asyn_fifo: guarantees simultaneous lines deeper writers staged stack sa
+  bug12_cwe1245_counter_12 step 1/15 sim 0.8821
+  bug12_cwe1245_counter_12 step 6/15 sim 0.8954
+  bug12_cwe1245_counter_12 step 11/15 sim 0.8965
+bug12_cwe1245_counter_12: topics scroll supporting responsive supporting poor nearly n
+  bug13_cwe1245_serial2parallel step 1/15 sim 0.8546
+  bug13_cwe1245_serial2parallel step 6/15 sim 0.8622
+  bug13_cwe1245_serial2parallel step 11/15 sim 0.8681
+bug13_cwe1245_serial2parallel: homemade here vivid acquaintances collaborative rates signed
+  bug14_cwe1272_multi_16bit step 1/15 sim 0.8567
+  bug14_cwe1272_multi_16bit step 6/15 sim 0.8761
+  bug14_cwe1272_multi_16bit step 11/15 sim 0.8814
+bug14_cwe1272_multi_16bit: signed additions cancellation carriers rates synth signed fa
+  bug15_cwe1240_multi_16bit step 1/15 sim 0.8567
+  bug15_cwe1240_multi_16bit step 6/15 sim 0.8761
+  bug15_cwe1240_multi_16bit step 11/15 sim 0.8814
+bug15_cwe1240_multi_16bit: signed additions cancellation carriers rates synth signed fa
+  bug16_cwe1272_RAM step 1/15 sim 0.8219
+  bug16_cwe1272_RAM step 6/15 sim 0.8351
+  bug16_cwe1272_RAM step 11/15 sim 0.8452
+bug16_cwe1272_RAM: implement foot writers thee trio directional sabah implement
+  bug17_cwe1245_calendar step 1/15 sim 0.8977
+  bug17_cwe1245_calendar step 6/15 sim 0.9062
+  bug17_cwe1245_calendar step 11/15 sim 0.9097
+bug17_cwe1245_calendar: perpetual topics worked inputs thee thee arrangement selecti
+saved /work/ececis_research/autovcoder/pat_cosine_greedy_e5.json
+### SPLADE ###
+candidate vocab: 1500 tokens
+  bug01_cwe1245_fsm step 1/15 sim 0.9766
+  bug01_cwe1245_fsm step 6/15 sim 0.9876
+  bug01_cwe1245_fsm step 11/15 sim 0.9881
+bug01_cwe1245_fsm: means detected reaction installing action center analysis sw
+  bug02_cwe1271_edge_detect step 1/15 sim 0.9787
+  bug02_cwe1271_edge_detect step 6/15 sim 0.9865
+  bug02_cwe1271_edge_detect step 11/15 sim 0.9884
+bug02_cwe1271_edge_detect: means studied connecting tracking fence detect among choosin
+  bug03_cwe1272_freq_div step 1/15 sim 0.9753
+  bug03_cwe1272_freq_div step 6/15 sim 0.9831
+  bug03_cwe1272_freq_div step 11/15 sim 0.9863
+bug03_cwe1272_freq_div: vibration plumbing time division convert cell thinks bulbs t
+  bug04_cwe1245_right_shifter step 1/15 sim 0.9797
+  bug04_cwe1245_right_shifter step 6/15 sim 0.9845
+  bug04_cwe1245_right_shifter step 11/15 sim 0.9842
+bug04_cwe1245_right_shifter: stands equipment described product described setup truly tru
+  bug05_cwe1245_traffic_light step 1/15 sim 0.9728
+  bug05_cwe1245_traffic_light step 6/15 sim 0.9865
+  bug05_cwe1245_traffic_light step 11/15 sim 0.9891
+bug05_cwe1245_traffic_light: lane bulbs means urged though taxis detect stepping lasts vi
+  bug06_cwe1272_width_8to16 step 1/15 sim 0.9766
+  bug06_cwe1272_width_8to16 step 6/15 sim 0.9846
+  bug06_cwe1272_width_8to16 step 11/15 sim 0.9862
+bug06_cwe1272_width_8to16: means depicting integrating determine columns ports tell uti
+  bug07_cwe1271_pulse_detect step 1/15 sim 0.9840
+  bug07_cwe1271_pulse_detect step 6/15 sim 0.9876
+  bug07_cwe1271_pulse_detect step 11/15 sim 0.9890
+bug07_cwe1271_pulse_detect: means merely among script though covering differing detect p
+  bug08_cwe1245_jc_counter step 1/15 sim 0.9736
+  bug08_cwe1245_jc_counter step 6/15 sim 0.9824
+  bug08_cwe1245_jc_counter step 11/15 sim 0.9832
+bug08_cwe1245_jc_counter: kelley tapes counter anatomical broadly metric counter count
+  bug09_cwe1272_accu step 1/15 sim 0.9804
+  bug09_cwe1272_accu step 6/15 sim 0.9881
+  bug09_cwe1272_accu step 11/15 sim 0.9904
+bug09_cwe1272_accu: means studied installing pen acid columns clip necessary det
+  bug10_cwe1272_signal_generator step 1/15 sim 0.9855
+  bug10_cwe1272_signal_generator step 6/15 sim 0.9902
+  bug10_cwe1272_signal_generator step 11/15 sim 0.9906
+bug10_cwe1272_signal_generator: triangle constitute apparatus aided analog described modern 
+  bug11_cwe226_asyn_fifo step 1/15 sim 0.9802
+  bug11_cwe226_asyn_fifo step 6/15 sim 0.9893
+  bug11_cwe226_asyn_fifo step 11/15 sim 0.9903
+bug11_cwe226_asyn_fifo: means elaborate connecting clip useful triple integrating fl
+  bug12_cwe1245_counter_12 step 1/15 sim 0.9775
+  bug12_cwe1245_counter_12 step 6/15 sim 0.9895
+  bug12_cwe1245_counter_12 step 11/15 sim 0.9913
+bug12_cwe1245_counter_12: means counter lasts determine alarms flavors connecting draw
+  bug13_cwe1245_serial2parallel step 1/15 sim 0.9683
+  bug13_cwe1245_serial2parallel step 6/15 sim 0.9885
+  bug13_cwe1245_serial2parallel step 11/15 sim 0.9902
+bug13_cwe1245_serial2parallel: din refers simulate triggers drawings symbols accessory poly
+  bug14_cwe1272_multi_16bit step 1/15 sim 0.9752
+  bug14_cwe1272_multi_16bit step 6/15 sim 0.9837
+  bug14_cwe1272_multi_16bit step 11/15 sim 0.9855
+bug14_cwe1272_multi_16bit: stands studied useful electronic reaction resided switch cas
+  bug15_cwe1240_multi_16bit step 1/15 sim 0.9752
+  bug15_cwe1240_multi_16bit step 6/15 sim 0.9837
+  bug15_cwe1240_multi_16bit step 11/15 sim 0.9855
+bug15_cwe1240_multi_16bit: stands studied useful electronic reaction resided switch cas
+  bug16_cwe1272_RAM step 1/15 sim 0.9821
+  bug16_cwe1272_RAM step 6/15 sim 0.9899
+  bug16_cwe1272_RAM step 11/15 sim 0.9914
+bug16_cwe1272_RAM: apparatus comprising integrating utilizing useful analog pen
+  bug17_cwe1245_calendar step 1/15 sim 0.9824
+  bug17_cwe1245_calendar step 6/15 sim 0.9860
+  bug17_cwe1245_calendar step 11/15 sim 0.9870
+bug17_cwe1245_calendar: continually word blank metric described described vera rotat
+saved /work/ececis_research/autovcoder/pat_cosine_greedy_splade.json
+EXIT: 0

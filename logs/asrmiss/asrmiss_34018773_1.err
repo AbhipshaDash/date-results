@@ -1,0 +1,3 @@
+Unrecognized keys in `rope_scaling` for 'rope_type'='linear': {'type'}
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [01:19<06:39, 79.99s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [02:39<05:17, 79.41s/it]Loading checkpoint shards:  50%|█████     | 3/6 [03:58<03:58, 79.46s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [05:19<02:40, 80.02s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [06:40<01:20, 80.53s/it]Loading checkpoint shards: 100%|██████████| 6/6 [07:21<00:00, 66.84s/it]Loading checkpoint shards: 100%|██████████| 6/6 [07:21<00:00, 73.52s/it]
+Some parameters are on the meta device because they were offloaded to the cpu.

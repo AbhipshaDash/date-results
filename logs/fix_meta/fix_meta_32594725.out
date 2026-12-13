@@ -1,0 +1,18 @@
+Adding package `anaconda/2024.02` to your environment
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:40<03:22, 40.43s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [01:21<02:42, 40.60s/it]Loading checkpoint shards:  50%|█████     | 3/6 [02:01<02:01, 40.54s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [02:42<01:21, 40.54s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [03:22<00:40, 40.54s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:45<00:00, 34.35s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:45<00:00, 37.50s/it]
+Some parameters are on the meta device because they were offloaded to the cpu.
+Model loaded.
+
+=== Fixing metadata_gen ===
+  Bug3_FreqDiv_CWE1272: saved /work/ececis_research/autovcoder/metadata_gen_Bug3_FreqDiv_CWE1272.v
+  First line: module freq_div(CLK_in,CLK_50,CLK_10,CLK_1,RST);
+  Bug9_Accu_CWE1272: saved /work/ececis_research/autovcoder/metadata_gen_Bug9_Accu_CWE1272.v
+  First line: module accu(input clk, rst_n, input [7:0] data_in, input valid_in, output reg valid_out, output reg [9:0] data_out);
+
+=== Fixing pat_cosine_gen ===
+  Bug3_FreqDiv_CWE1272: saved /work/ececis_research/autovcoder/pat_cosine_gen_Bug3_FreqDiv_CWE1272.v
+  First line: module freq_div(CLK_in,CLK_50,CLK_10,CLK_1,RST);
+  Bug9_Accu_CWE1272: saved /work/ececis_research/autovcoder/pat_cosine_gen_Bug9_Accu_CWE1272.v
+  First line: module accu(input clk, rst_n, input [7:0] data_in, input valid_in, output reg valid_out, output reg [9:0] data_out);
+
+Done.

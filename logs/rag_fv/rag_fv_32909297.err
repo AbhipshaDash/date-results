@@ -1,0 +1,35 @@
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:40<03:20, 40.07s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [01:20<02:40, 40.19s/it]Loading checkpoint shards:  50%|█████     | 3/6 [02:00<02:00, 40.24s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [02:40<01:20, 40.21s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [03:21<00:40, 40.22s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:43<00:00, 34.11s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:43<00:00, 37.22s/it]
+Some parameters are on the meta device because they were offloaded to the cpu.
+RTLLM RAG tasks:   0%|          | 0/29 [00:00<?, ?it/s]RTLLM RAG tasks:   0%|          | 0/29 [12:25<?, ?it/s]
+Traceback (most recent call last):
+  File "/work/ececis_research/autovcoder/AutoVCoder/tests/test_rtllm_passk_rag.py", line 456, in <module>
+    main()
+  File "/work/ececis_research/autovcoder/AutoVCoder/tests/test_rtllm_passk_rag.py", line 349, in main
+    generate_batch(
+  File "/work/ececis_research/autovcoder/AutoVCoder/tests/test_rtllm_passk_rag.py", line 126, in generate_batch
+    outputs = model.generate(
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/generation/utils.py", line 2024, in generate
+    result = self._sample(
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/generation/utils.py", line 2982, in _sample
+    outputs = self(**model_inputs, return_dict=True)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/accelerate/hooks.py", line 170, in new_forward
+    output = module._old_forward(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/models/llama/modeling_llama.py", line 1208, in forward
+    logits = self.lm_head(hidden_states)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/accelerate/hooks.py", line 165, in new_forward
+    args, kwargs = module._hf_hook.pre_forward(module, *args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/accelerate/hooks.py", line 355, in pre_forward
+    set_module_tensor_to_device(
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/accelerate/utils/modeling.py", line 329, in set_module_tensor_to_device
+    new_value = value.to(device)
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 252.00 MiB. GPU 0 has a total capacity of 11.90 GiB of which 108.62 MiB is free. Including non-PyTorch memory, this process has 11.79 GiB memory in use. Of the allocated memory 11.12 GiB is allocated by PyTorch, and 394.02 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

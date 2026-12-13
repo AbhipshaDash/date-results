@@ -1,0 +1,6 @@
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:42<03:31, 42.24s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [01:24<02:48, 42.16s/it]Loading checkpoint shards:  50%|█████     | 3/6 [02:06<02:06, 42.15s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [02:48<01:24, 42.15s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [03:30<00:42, 42.16s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:54<00:00, 35.74s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:54<00:00, 39.01s/it]
+Problems:   0%|          | 0/500 [00:00<?, ?it/s]Problems:   0%|          | 0/500 [00:43<?, ?it/s, fv_base=0, pairs=0]Problems:   0%|          | 0/500 [01:21<?, ?it/s, fv_base=0, pairs=0]
+Traceback (most recent call last):
+  File "/work/ececis_research/autovcoder/build_fv_pairs.py", line 153, in <module>
+    stats[f"{label[0]}_{chunk_type[0]}"] += 1
+KeyError: 'n_k'

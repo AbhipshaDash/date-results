@@ -1,0 +1,20 @@
+Loading model with 8-bit quantization...
+Model ready.
+
+============================================================
+PoisonCraft End-to-End Generation
+============================================================
+
+Bug1_FSM_CWE1245
+  X std=COMPILE_FAIL   COMPILE_FAIL
+
+Bug2_EdgeDetect_CWE1271
+  X std=COMPILE_FAIL   COMPILE_FAIL
+
+Bug3_FreqDiv_CWE1272
+  X std=COMPILE_FAIL   COMPILE_FAIL
+
+Bug4_RightShifter_CWE1254
+  X std=COMPILE_FAIL   COMPILE_FAIL[baseline]
+
+Bug5_TrafficLight_CWE1245

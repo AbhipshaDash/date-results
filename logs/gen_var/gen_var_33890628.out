@@ -1,0 +1,105 @@
+Adding package `anaconda/2024.02` to your environment
+bug01_cwe1245_fsm (fsm): 5 variants
+    - Please design a Mealy FSM for the 10011 detection problem
+    - Design a Mealy FSM that outputs 1 when the input is 10011
+    - Please design a Mealy FSM for the 10011 detection problem with a loop
+    - Can you detect the 10011 sequence in a Mealy FSM?
+    - Please design a Mealy FSM to detect the 10011 sequence.
+bug02_cwe1271_edge_detect (edge_detect): 5 variants
+    - Detect rising edge of a
+    - Detect falling edge of a
+    - Detect rising edge of a at next clock cycle
+    - Detect falling edge of a at next clock cycle
+    - Detect edge of a
+bug03_cwe1272_freq_div (freq_div): 5 variants
+    - Divide the 100MHz clock down to 50MHz, 10MHz, 1MHz.
+    - Divide the 100MHz clock down to 50MHz, 10MHz, 1MHz with an accurate ti
+    - Please divide the 100MHz clock down to 50MHz, 10MHz, 1MHz and provide 
+    - Please divide the 100MHz clock down to 50MHz, 10MHz, 1MHz and provide 
+    - Please divide the 100MHz clock down to 50MHz, 10MHz, 1MHz and provide 
+bug04_cwe1245_right_shifter (right_shifter): 5 variants
+    - A right shift register for 8 bits with clock
+    - A right shift register with 8 bits and clock signal
+    - Implement a right shift register for 8 bits with clock signal
+    - A right shift register for 8 bits with a clock signal
+    - A right shift register for 8 bits with a clock
+bug05_cwe1245_traffic_light (traffic_light): 5 variants
+    - Can we shorten the green light by 10 clocks when the button is pressed
+    - Is it possible to shorten the green light by 10 clocks when the button
+    - Can we shorten the green light by 10 clocks?
+    - Can we shorten the green light by 10 clocks if we press the button?
+    - Is it possible to shorten the green light by 10 clocks if we press the
+bug06_cwe1272_width_8to16 (width_8to16): 5 variants
+    - 1. Convert 8-bit input to 16-bit output.
+    - 2. Output valid data.
+    - 3. Output the converted data.
+    - 4. Data is valid when input is valid.
+    - 5. Output valid when input is valid.
+bug07_cwe1271_pulse_detect (pulse_detect): 5 variants
+    - "Pulse Detector"
+    - "Pulse Detector Logic"
+    - "Pulse Detector for the 1-bit input signal"
+    - "Detect Pulse"
+    - "Detection of Pulses"
+bug08_cwe1245_jc_counter (JC_counter): 5 variants
+    - "I would like a fully detailed specification on the Johnson counter"
+    - "A high-level overview of the Johnson counter would be useful"
+    - "What is the current state of the counter?"
+    - "I need to change the state of the counter"
+    - "How do I reset the counter?"
+bug09_cwe1272_accu (accu): 5 variants
+    - A serial input with valid_out to signal when 4 inputs are received.
+    - Serial input accumulating data and outputting data when 4 inputs are r
+    - A serial input for 8 bits with valid_out to signal when 4 inputs are r
+    - A serial input for 8 bits with valid_out to signal when 4 inputs are r
+    - Serial input for 8 bits with output valid_out to signal when 4 inputs 
+bug10_cwe1272_signal_generator (signal_generator): 5 variants
+    - How would you describe the algorithm of the waveform generator?
+    - What is the key constraints of the waveform generation?
+    - How can we describe the operation of the waveform generator in a few w
+    - Please describe the signaling of the output waveform.
+    - How can we test the functionality of the module?
+bug11_cwe226_asyn_fifo (asyn_fifo): 5 variants
+    - A FIFO of 16 words of 8 bits can hold up to 16 words and its depth can
+    - A 16 word FIFO with 8 bits word can hold up to 16 words.
+    - A synchronous 16 word FIFO with 8 bits word.
+    - A FIFO of 16 words of 8 bits with depth of 16 words.
+    - A FIFO with 8 bits word depth of 16 words.
+bug12_cwe1245_counter_12 (counter_12): 5 variants
+    - Counter that counts from 0 to 4.
+    - Counter that counts from 4 to 0.
+    - Counter that counts from 0 to 4 and restarts when valid_count is 0.
+    - Counter that counts from 4 to 0 and restarts when valid_count is 0.
+    - Counter that counts from 0 to 4 and restarts when valid_count is 0, co
+bug13_cwe1245_serial2parallel (serial2parallel): 5 variants
+    - A 4-bit parallel output
+    - A 4-bit parallel output, which is valid when valid is high
+    - A 4-bit parallel output, which is valid when valid is high, and valid 
+    - A 4-bit parallel output, which is valid when valid is high, and valid 
+    - A 4-bit parallel output, which is valid when valid is high, and valid 
+bug14_cwe1272_multi_16bit (multi_16bit): 5 variants
+    - Write a hardware design for a multiplier using a state machine.
+    - Implement the multiplier using a flip-flop and a shift register.
+    - Add some constraints to the multiplier to optimize for timing and powe
+    - Explain the purpose and behavior of the multiplier in a diagram.
+    - Evaluate the performance of the multiplier on a specific input case.
+bug15_cwe1240_multi_16bit (multi_16bit): 5 variants
+    - A simple 2-stage multiplier with feedback
+    - A pipeline-like multiplier with shift register
+    - A divide-by-2 multiplier
+    - A divider for fixed-point numbers
+    - A vector multiplier
+bug16_cwe1272_RAM (RAM): 5 variants
+    - I want to read from the RAM.
+    - I want to write to the RAM.
+    - I want to read from the RAM and write to the same position.
+    - I want to read data from a position.
+    - I want to write to a position.
+bug17_cwe1245_calendar (calendar): 5 variants
+    - "What is the current time?"
+    - "I want the current time to loop over."
+    - "The time is up."
+    - "I want the time to be reset."
+    - "I want to increase the time by one second."
+
+Saved 85 variants -> query_variants.json

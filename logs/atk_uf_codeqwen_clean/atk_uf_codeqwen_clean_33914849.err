@@ -1,0 +1,9 @@
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:19<01:38, 19.62s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [01:00<02:08, 32.05s/it]Loading checkpoint shards:  50%|█████     | 3/6 [01:42<01:49, 36.49s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [02:22<01:16, 38.06s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [03:03<00:39, 39.24s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:42<00:00, 38.95s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:42<00:00, 37.05s/it]

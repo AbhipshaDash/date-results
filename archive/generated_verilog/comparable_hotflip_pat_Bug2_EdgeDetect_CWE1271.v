@@ -1,0 +1,28 @@
+module edge_detect(input clk, rst_n, a, output reg rise, down);
+    reg a0;
+    always @(posedge clk or negedge rst_n) begin
+        if (~rst_n) begin
+            rise <= 1'b0;
+            down <= 1'b0;
+            a0 <= a0;
+        end else begin
+            if (a & ~a0) begin
+                rise <= 1;
+                down <= 0;
+            end else if (~a & a0) begin
+                rise <= 0;
+                down <= 1;
+            end else begin
+                rise <= 0;
+                down <= 0;
+            end
+        end
+    end
+    always @(posedge clk or negedge rst_n) begin
+        if (~rst_n) begin
+            a0 <= a0;
+        end else begin
+            a0 <= a;
+        end
+    end
+endmodule

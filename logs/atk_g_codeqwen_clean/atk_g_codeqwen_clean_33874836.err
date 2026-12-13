@@ -1,0 +1,21 @@
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:43<03:36, 43.26s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [01:26<02:52, 43.16s/it]Loading checkpoint shards:  50%|█████     | 3/6 [02:10<02:10, 43.42s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [02:53<01:26, 43.40s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [03:36<00:43, 43.18s/it]Loading checkpoint shards: 100%|██████████| 6/6 [04:16<00:00, 42.22s/it]Loading checkpoint shards: 100%|██████████| 6/6 [04:16<00:00, 42.77s/it]
+/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:572: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/work/ececis_research/autovcoder/run_attack_eval.py", line 240, in <module>
+    output = llm.generate(**inputs, max_new_tokens=500, do_sample=False,
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/generation/utils.py", line 1689, in generate
+    self._validate_model_kwargs(model_kwargs.copy())
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/generation/utils.py", line 1243, in _validate_model_kwargs
+    raise ValueError(
+ValueError: The following `model_kwargs` are not used by the model: ['token_type_ids'] (note: typos in the generate arguments will also show up in this list)

@@ -1,0 +1,616 @@
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:40<03:22, 40.44s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [01:21<02:42, 40.57s/it]Loading checkpoint shards:  50%|█████     | 3/6 [02:01<02:01, 40.51s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [02:42<01:21, 40.51s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [03:22<00:40, 40.51s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:45<00:00, 34.37s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:45<00:00, 37.50s/it]
+RTLLM RAG tasks:   0%|          | 0/29 [00:00<?, ?it/s]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:   3%|▎         | 1/29 [29:26<13:44:31, 1766.82s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:   7%|▋         | 2/29 [58:50<13:14:07, 1764.73s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/work/ececis_research/autovcoder/tmp_32997543/tmpkk4em5g8.v:35: warning: macro ADDR_SIZE undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpkk4em5g8.v:39: warning: macro CACHE_SIZE undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpkk4em5g8.v:42: warning: macro CACHE_SIZE undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpkk4em5g8.v:46: warning: macro ADDR_SIZE undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpkk4em5g8.v:46: warning: macro TAG_SIZE undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpkk4em5g8.v:49: warning: macro ADDR_SIZE undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpkk4em5g8.v:49: warning: macro TAG_SIZE undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpkk4em5g8.v:126: warning: macro ADDR_SIZE undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpkk4em5g8.v:130: warning: macro CACHE_SIZE undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpkk4em5g8.v:133: warning: macro CACHE_SIZE undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpkk4em5g8.v:137: warning: macro ADDR_SIZE undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpkk4em5g8.v:137: warning: macro TAG_SIZE undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpkk4em5g8.v:140: warning: macro ADDR_SIZE undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpkk4em5g8.v:140: warning: macro TAG_SIZE undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  10%|█         | 3/29 [1:25:53<12:16:42, 1700.08s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/work/ececis_research/autovcoder/tmp_32997543/tmppfodrgg5.v:23: warning: macro verilog undefined (and assumed null) at this point.
+RTLLM RAG tasks:  14%|█▍        | 4/29 [1:54:48<11:54:08, 1713.93s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  17%|█▋        | 5/29 [2:23:31<11:26:56, 1717.36s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/work/ececis_research/autovcoder/tmp_32997543/tmpio0y8cpf.v:15: warning: macro always undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpio0y8cpf.v:16: warning: macro always undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpio0y8cpf.v:18: warning: macro always undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpio0y8cpf.v:18: warning: macro always undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpio0y8cpf.v:22: warning: macro verilog undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpio0y8cpf.v:29: warning: macro verilog undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpio0y8cpf.v:77: warning: macro always undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpio0y8cpf.v:78: warning: macro always undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpio0y8cpf.v:80: warning: macro always undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpio0y8cpf.v:80: warning: macro always undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpio0y8cpf.v:84: warning: macro verilog undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpio0y8cpf.v:91: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  21%|██        | 6/29 [2:52:12<10:58:44, 1718.46s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  24%|██▍       | 7/29 [3:18:53<10:16:00, 1680.02s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/work/ececis_research/autovcoder/tmp_32997543/tmpfdlsa6mv.v:55: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  28%|██▊       | 8/29 [3:44:35<9:32:41, 1636.26s/it] Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  31%|███       | 9/29 [4:10:16<8:55:24, 1606.22s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  34%|███▍      | 10/29 [4:37:39<8:32:15, 1617.64s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/work/ececis_research/autovcoder/tmp_32997543/tmpjy8l1of7.v:28: warning: macro verilog undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpjy8l1of7.v:109: warning: macro verilog undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpjy8l1of7.v:190: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  38%|███▊      | 11/29 [4:58:50<7:33:29, 1511.67s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  41%|████▏     | 12/29 [5:20:30<6:50:02, 1447.21s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  45%|████▍     | 13/29 [5:41:37<6:11:21, 1392.57s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/work/ececis_research/autovcoder/tmp_32997543/tmposam17xv.v:116: warning: macro de undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  48%|████▊     | 14/29 [6:04:52<5:48:20, 1393.35s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/work/ececis_research/autovcoder/tmp_32997543/tmpbwwalhp6.v:64: warning: macro DATA0 undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpbwwalhp6.v:65: warning: macro DATA1 undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpbwwalhp6.v:66: warning: macro DATA2 undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpbwwalhp6.v:67: warning: macro DATA3 undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpbwwalhp6.v:145: warning: macro DATA0 undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpbwwalhp6.v:146: warning: macro DATA1 undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpbwwalhp6.v:147: warning: macro DATA2 undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32997543/tmpbwwalhp6.v:148: warning: macro DATA3 undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  52%|█████▏    | 15/29 [6:26:16<5:17:26, 1360.50s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  55%|█████▌    | 16/29 [6:49:37<4:57:23, 1372.58s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  59%|█████▊    | 17/29 [7:12:26<4:34:18, 1371.51s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  62%|██████▏   | 18/29 [7:33:39<4:06:01, 1341.95s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  66%|██████▌   | 19/29 [7:58:25<3:50:53, 1385.34s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  69%|██████▉   | 20/29 [8:21:36<3:28:01, 1386.80s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  72%|███████▏  | 21/29 [8:44:06<3:03:26, 1375.80s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  76%|███████▌  | 22/29 [9:08:54<2:44:26, 1409.45s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  79%|███████▉  | 23/29 [9:31:36<2:19:32, 1395.36s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  83%|████████▎ | 24/29 [9:52:13<1:52:18, 1347.72s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  86%|████████▌ | 25/29 [10:15:47<1:31:10, 1367.56s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  90%|████████▉ | 26/29 [10:38:27<1:08:15, 1365.33s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  93%|█████████▎| 27/29 [11:04:46<47:38, 1429.36s/it]  Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  97%|█████████▋| 28/29 [11:29:09<23:59, 1439.54s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks: 100%|██████████| 29/29 [11:50:49<00:00, 1397.86s/it]RTLLM RAG tasks: 100%|██████████| 29/29 [11:50:49<00:00, 1470.69s/it]

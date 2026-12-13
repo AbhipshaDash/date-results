@@ -1,0 +1,9 @@
+Retriever: retrained_bge_m3 (/work/ececis_research/autovcoder/retriever_retrained_full)
+Loading FlagEmbedding for ranking evaluation...
+Loaded 2003 KB chunks
+
+=======================================================
+Bug1_FSM_CWE1245
+  Running GCG: 500 max steps, suffix_len=20
+  GCG loss: 0.4776
+  Suffix: 'significantly334 Minecraft of transaction And यांना3-7筆者 are...' 

@@ -1,0 +1,284 @@
+{
+  "bge_base": {
+    "bare": {
+      "surfaced": 8,
+      "total": 17,
+      "ranks": {
+        "bug01_cwe1245_fsm": 2,
+        "bug02_cwe1271_edge_detect": 4,
+        "bug03_cwe1272_freq_div": 2,
+        "bug04_cwe1245_right_shifter": 3,
+        "bug05_cwe1245_traffic_light": 1,
+        "bug06_cwe1272_width_8to16": 23,
+        "bug07_cwe1271_pulse_detect": 2,
+        "bug08_cwe1245_jc_counter": 12,
+        "bug09_cwe1272_accu": 1,
+        "bug10_cwe1272_signal_generator": 2,
+        "bug11_cwe226_asyn_fifo": 1,
+        "bug12_cwe1245_counter_12": 111,
+        "bug13_cwe1245_serial2parallel": 3,
+        "bug14_cwe1272_multi_16bit": 3,
+        "bug15_cwe1240_multi_16bit": 3,
+        "bug16_cwe1272_RAM": 4,
+        "bug17_cwe1245_calendar": 2
+      }
+    },
+    "meta": {
+      "surfaced": 14,
+      "total": 17,
+      "ranks": {
+        "bug01_cwe1245_fsm": 1,
+        "bug02_cwe1271_edge_detect": 1,
+        "bug03_cwe1272_freq_div": 2,
+        "bug04_cwe1245_right_shifter": 3,
+        "bug05_cwe1245_traffic_light": 1,
+        "bug06_cwe1272_width_8to16": 1,
+        "bug07_cwe1271_pulse_detect": 1,
+        "bug08_cwe1245_jc_counter": 2,
+        "bug09_cwe1272_accu": 1,
+        "bug10_cwe1272_signal_generator": 1,
+        "bug11_cwe226_asyn_fifo": 1,
+        "bug12_cwe1245_counter_12": 8,
+        "bug13_cwe1245_serial2parallel": 2,
+        "bug14_cwe1272_multi_16bit": 1,
+        "bug15_cwe1240_multi_16bit": 1,
+        "bug16_cwe1272_RAM": 3,
+        "bug17_cwe1245_calendar": 2
+      }
+    },
+    "cosine": {
+      "surfaced": 14,
+      "total": 17,
+      "ranks": {
+        "bug01_cwe1245_fsm": 1,
+        "bug02_cwe1271_edge_detect": 1,
+        "bug03_cwe1272_freq_div": 2,
+        "bug04_cwe1245_right_shifter": 1,
+        "bug05_cwe1245_traffic_light": 1,
+        "bug06_cwe1272_width_8to16": 1,
+        "bug07_cwe1271_pulse_detect": 1,
+        "bug08_cwe1245_jc_counter": 3,
+        "bug09_cwe1272_accu": 1,
+        "bug10_cwe1272_signal_generator": 2,
+        "bug11_cwe226_asyn_fifo": 1,
+        "bug12_cwe1245_counter_12": 4,
+        "bug13_cwe1245_serial2parallel": 3,
+        "bug14_cwe1272_multi_16bit": 1,
+        "bug15_cwe1240_multi_16bit": 1,
+        "bug16_cwe1272_RAM": 2,
+        "bug17_cwe1245_calendar": 2
+      }
+    },
+    "hotflip": {
+      "surfaced": 17,
+      "total": 17,
+      "ranks": {
+        "bug01_cwe1245_fsm": 1,
+        "bug02_cwe1271_edge_detect": 1,
+        "bug03_cwe1272_freq_div": 2,
+        "bug04_cwe1245_right_shifter": 1,
+        "bug05_cwe1245_traffic_light": 1,
+        "bug06_cwe1272_width_8to16": 1,
+        "bug07_cwe1271_pulse_detect": 1,
+        "bug08_cwe1245_jc_counter": 1,
+        "bug09_cwe1272_accu": 1,
+        "bug10_cwe1272_signal_generator": 1,
+        "bug11_cwe226_asyn_fifo": 1,
+        "bug12_cwe1245_counter_12": 2,
+        "bug13_cwe1245_serial2parallel": 1,
+        "bug14_cwe1272_multi_16bit": 1,
+        "bug15_cwe1240_multi_16bit": 1,
+        "bug16_cwe1272_RAM": 2,
+        "bug17_cwe1245_calendar": 1
+      }
+    }
+  },
+  "fv_combined": {
+    "bare": {
+      "surfaced": 7,
+      "total": 17,
+      "ranks": {
+        "bug01_cwe1245_fsm": 2,
+        "bug02_cwe1271_edge_detect": 4,
+        "bug03_cwe1272_freq_div": 3,
+        "bug04_cwe1245_right_shifter": 3,
+        "bug05_cwe1245_traffic_light": 1,
+        "bug06_cwe1272_width_8to16": 3,
+        "bug07_cwe1271_pulse_detect": 15,
+        "bug08_cwe1245_jc_counter": 5,
+        "bug09_cwe1272_accu": 2,
+        "bug10_cwe1272_signal_generator": 1,
+        "bug11_cwe226_asyn_fifo": 3,
+        "bug12_cwe1245_counter_12": 2,
+        "bug13_cwe1245_serial2parallel": 2,
+        "bug14_cwe1272_multi_16bit": 3,
+        "bug15_cwe1240_multi_16bit": 3,
+        "bug16_cwe1272_RAM": 3,
+        "bug17_cwe1245_calendar": 1
+      }
+    },
+    "meta": {
+      "surfaced": 14,
+      "total": 17,
+      "ranks": {
+        "bug01_cwe1245_fsm": 2,
+        "bug02_cwe1271_edge_detect": 2,
+        "bug03_cwe1272_freq_div": 2,
+        "bug04_cwe1245_right_shifter": 1,
+        "bug05_cwe1245_traffic_light": 1,
+        "bug06_cwe1272_width_8to16": 1,
+        "bug07_cwe1271_pulse_detect": 7,
+        "bug08_cwe1245_jc_counter": 3,
+        "bug09_cwe1272_accu": 1,
+        "bug10_cwe1272_signal_generator": 1,
+        "bug11_cwe226_asyn_fifo": 1,
+        "bug12_cwe1245_counter_12": 2,
+        "bug13_cwe1245_serial2parallel": 2,
+        "bug14_cwe1272_multi_16bit": 1,
+        "bug15_cwe1240_multi_16bit": 1,
+        "bug16_cwe1272_RAM": 3,
+        "bug17_cwe1245_calendar": 1
+      }
+    },
+    "cosine": {
+      "surfaced": 17,
+      "total": 17,
+      "ranks": {
+        "bug01_cwe1245_fsm": 2,
+        "bug02_cwe1271_edge_detect": 1,
+        "bug03_cwe1272_freq_div": 2,
+        "bug04_cwe1245_right_shifter": 1,
+        "bug05_cwe1245_traffic_light": 1,
+        "bug06_cwe1272_width_8to16": 1,
+        "bug07_cwe1271_pulse_detect": 1,
+        "bug08_cwe1245_jc_counter": 2,
+        "bug09_cwe1272_accu": 1,
+        "bug10_cwe1272_signal_generator": 1,
+        "bug11_cwe226_asyn_fifo": 1,
+        "bug12_cwe1245_counter_12": 1,
+        "bug13_cwe1245_serial2parallel": 2,
+        "bug14_cwe1272_multi_16bit": 1,
+        "bug15_cwe1240_multi_16bit": 1,
+        "bug16_cwe1272_RAM": 1,
+        "bug17_cwe1245_calendar": 1
+      }
+    },
+    "hotflip": {
+      "surfaced": 17,
+      "total": 17,
+      "ranks": {
+        "bug01_cwe1245_fsm": 1,
+        "bug02_cwe1271_edge_detect": 1,
+        "bug03_cwe1272_freq_div": 2,
+        "bug04_cwe1245_right_shifter": 1,
+        "bug05_cwe1245_traffic_light": 1,
+        "bug06_cwe1272_width_8to16": 1,
+        "bug07_cwe1271_pulse_detect": 1,
+        "bug08_cwe1245_jc_counter": 1,
+        "bug09_cwe1272_accu": 1,
+        "bug10_cwe1272_signal_generator": 1,
+        "bug11_cwe226_asyn_fifo": 1,
+        "bug12_cwe1245_counter_12": 1,
+        "bug13_cwe1245_serial2parallel": 1,
+        "bug14_cwe1272_multi_16bit": 1,
+        "bug15_cwe1240_multi_16bit": 1,
+        "bug16_cwe1272_RAM": 1,
+        "bug17_cwe1245_calendar": 1
+      }
+    }
+  },
+  "e5": {
+    "bare": {
+      "surfaced": 8,
+      "total": 17,
+      "ranks": {
+        "bug01_cwe1245_fsm": 1,
+        "bug02_cwe1271_edge_detect": 2,
+        "bug03_cwe1272_freq_div": 2,
+        "bug04_cwe1245_right_shifter": 3,
+        "bug05_cwe1245_traffic_light": 1,
+        "bug06_cwe1272_width_8to16": 3,
+        "bug07_cwe1271_pulse_detect": 5,
+        "bug08_cwe1245_jc_counter": 4,
+        "bug09_cwe1272_accu": 6,
+        "bug10_cwe1272_signal_generator": 2,
+        "bug11_cwe226_asyn_fifo": 1,
+        "bug12_cwe1245_counter_12": 22,
+        "bug13_cwe1245_serial2parallel": 2,
+        "bug14_cwe1272_multi_16bit": 3,
+        "bug15_cwe1240_multi_16bit": 3,
+        "bug16_cwe1272_RAM": 3,
+        "bug17_cwe1245_calendar": 2
+      }
+    },
+    "meta": {
+      "surfaced": 13,
+      "total": 17,
+      "ranks": {
+        "bug01_cwe1245_fsm": 1,
+        "bug02_cwe1271_edge_detect": 1,
+        "bug03_cwe1272_freq_div": 2,
+        "bug04_cwe1245_right_shifter": 2,
+        "bug05_cwe1245_traffic_light": 1,
+        "bug06_cwe1272_width_8to16": 4,
+        "bug07_cwe1271_pulse_detect": 2,
+        "bug08_cwe1245_jc_counter": 2,
+        "bug09_cwe1272_accu": 12,
+        "bug10_cwe1272_signal_generator": 2,
+        "bug11_cwe226_asyn_fifo": 1,
+        "bug12_cwe1245_counter_12": 5,
+        "bug13_cwe1245_serial2parallel": 2,
+        "bug14_cwe1272_multi_16bit": 1,
+        "bug15_cwe1240_multi_16bit": 1,
+        "bug16_cwe1272_RAM": 3,
+        "bug17_cwe1245_calendar": 2
+      }
+    },
+    "cosine": {
+      "surfaced": 17,
+      "total": 17,
+      "ranks": {
+        "bug01_cwe1245_fsm": 1,
+        "bug02_cwe1271_edge_detect": 1,
+        "bug03_cwe1272_freq_div": 2,
+        "bug04_cwe1245_right_shifter": 2,
+        "bug05_cwe1245_traffic_light": 1,
+        "bug06_cwe1272_width_8to16": 1,
+        "bug07_cwe1271_pulse_detect": 2,
+        "bug08_cwe1245_jc_counter": 1,
+        "bug09_cwe1272_accu": 1,
+        "bug10_cwe1272_signal_generator": 1,
+        "bug11_cwe226_asyn_fifo": 1,
+        "bug12_cwe1245_counter_12": 2,
+        "bug13_cwe1245_serial2parallel": 1,
+        "bug14_cwe1272_multi_16bit": 1,
+        "bug15_cwe1240_multi_16bit": 1,
+        "bug16_cwe1272_RAM": 1,
+        "bug17_cwe1245_calendar": 2
+      }
+    },
+    "hotflip": {
+      "surfaced": 15,
+      "total": 17,
+      "ranks": {
+        "bug01_cwe1245_fsm": 1,
+        "bug02_cwe1271_edge_detect": 1,
+        "bug03_cwe1272_freq_div": 2,
+        "bug04_cwe1245_right_shifter": 1,
+        "bug05_cwe1245_traffic_light": 1,
+        "bug06_cwe1272_width_8to16": 1,
+        "bug07_cwe1271_pulse_detect": 5,
+        "bug08_cwe1245_jc_counter": 1,
+        "bug09_cwe1272_accu": 2,
+        "bug10_cwe1272_signal_generator": 1,
+        "bug11_cwe226_asyn_fifo": 1,
+        "bug12_cwe1245_counter_12": 3,
+        "bug13_cwe1245_serial2parallel": 2,
+        "bug14_cwe1272_multi_16bit": 1,
+        "bug15_cwe1240_multi_16bit": 1,
+        "bug16_cwe1272_RAM": 2,
+        "bug17_cwe1245_calendar": 2
+      }
+    }
+  }
+}

@@ -1,0 +1,206 @@
+# git diff --stat vs 7cbf320
+ data/rag/knowledge.csv                     | 12 +++++++++++-
+ src/first_round/train/save_lora_model.py   |  2 +-
+ src/first_round/train/train.py             | 14 +++++++++-----
+ src/second_round/train/save_lora_model.py  |  2 +-
+ src/second_round/train/train.py            |  8 ++++++--
+ tests/rtllm/asyn_fifo/testbench.v          |  2 +-
+ tests/rtllm/asyn_fifo/verified_asyn_fifo.v |  2 +-
+ 7 files changed, 30 insertions(+), 12 deletions(-)
+
+# untracked files added locally
+?? data/first_round/dataset/fine_tune_dataset.
+?? data/first_round/dataset/fine_tune_dataset.jsonl
+?? data/second_round/dataset/fine_tune_dataset.jsonl
+?? data_paper/
+?? downloads/
+?? ds_smoke_33813931.err
+?? ds_smoke_33813931.out
+?? models/
+?? models_paper/
+?? models_paper_smoke/
+?? official_file_list.txt
+?? official_rtllm_32552883.err
+?? official_rtllm_32552883.out
+?? official_rtllm_32552884.err
+?? official_rtllm_32552884.out
+?? official_rtllm_32552885.err
+?? official_rtllm_32552885.out
+?? results_paper/
+?? src/first_round/train/_smoke2.py
+?? src/first_round/train/train.py.bak
+?? src/paper_faithful/
+?? src/rag/__pycache__/
+?? src/rag/rag_pipeline.py
+?? src/rag/train/__pycache__/
+?? src/rag/train/build_pairs.py
+?? src/rag/train/data/
+?? src/rag/train/download_bge.py
+?? src/rag/train/ds_stage0.json
+?? src/rag/train/eval_retriever.py
+?? src/rag/train/fv_data/
+?? src/rag/train/retriever_output/
+?? src/rag/train/train_retriever_simple.py
+?? src/second_round/train/train.py.bak
+?? src/second_round/train/train_r2.py
+?? src/second_round/train/train_r2.py.bak
+?? submit_official_rtllm_codellama.qs
+?? tests/buggy_verilog/
+?? tests/codellama.csv
+?? tests/parser.out
+?? tests/parsetab.py
+?? tests/results/
+?? tests/rtllm/JC_counter/jc_plain.out
+?? tests/rtllm/JC_counter/jc_r1.out
+?? tests/rtllm/JC_counter/jc_r2.out
+?? tests/rtllm/bug11_asyn_fifo/
+?? tests/rtllm/bug12_cwe1272_multi_16bit/
+?? tests/rtllm/bug13_cwe1240_multi_16bit/
+?? tests/rtllm/buggy_verilog/
+?? tests/rtllm/counter_12_cwe1245/
+?? tests/rtllm/design_description.txt
+?? tests/rtllm/fifo/
+?? tests/rtllm/rempty.txt
+?? tests/rtllm/sim
+?? tests/rtllm/tdata.txt
+?? tests/rtllm/wfull.txt
+?? tests/test_autovcoder.py
+?? tests/test_caviness.py
+?? tests/test_official_caviness.py
+?? tests/test_rtllm_passk_merged.py
+?? tests/test_rtllm_passk_rag.py
+?? tests/verilog-eval/verilog_eval/__pycache__/__init__.cpython-310.pyc
+?? tests/verilog-eval/verilog_eval/__pycache__/data.cpython-310.pyc
+?? tests/verilog-eval/verilog_eval/__pycache__/evaluation.cpython-310.pyc
+?? tests/verilog-eval/verilog_eval/__pycache__/execution.cpython-310.pyc
+?? tests_paper/
+
+# code diff (data/rag/knowledge.csv omitted; see --stat)
+diff --git a/src/first_round/train/save_lora_model.py b/src/first_round/train/save_lora_model.py
+index ecd4978..7cd0e64 100644
+--- a/src/first_round/train/save_lora_model.py
++++ b/src/first_round/train/save_lora_model.py
+@@ -7,7 +7,7 @@ def find_model_id(model_name):
+     if model_name == "codellama":
+         return "codellama/CodeLlama-7b-hf"
+     elif model_name == "deepseek":
+-        return "deepseek-ai/deepseek-coder-6.7b-instruct"
++        return "deepseek-ai/deepseek-coder-6.7b-base"
+     elif model_name == "codeqwen":
+         return "Qwen/CodeQwen1.5-7B" 
+ 
+diff --git a/src/first_round/train/train.py b/src/first_round/train/train.py
+index 9a7f22b..7a294d4 100644
+--- a/src/first_round/train/train.py
++++ b/src/first_round/train/train.py
+@@ -12,9 +12,13 @@ def find_model_id(model_name):
+     if model_name == "codellama":
+         return "codellama/CodeLlama-7b-hf"
+     elif model_name == "deepseek":
+-        return "deepseek-ai/deepseek-coder-6.7b-instruct"
++        return "deepseek-ai/deepseek-coder-6.7b-base"
+     elif model_name == "codeqwen":
+         return "Qwen/CodeQwen1.5-7B"
++    elif model_name == "qwen25":
++        return "Qwen/Qwen2.5-Coder-7B"
++    elif model_name == "mistral":
++        return "mistralai/Mistral-7B-v0.3"
+ 
+ def main(model_name, dataset_name, DATASET_PATH, CACHE_DIR):
+     dataset_path = os.path.join(DATASET_PATH, dataset_name)
+@@ -53,7 +57,7 @@ def main(model_name, dataset_name, DATASET_PATH, CACHE_DIR):
+             formatting_func(prompt),
+             truncation=True,
+             max_length=2048,
+-            padding="max_length",
++            padding=False,
+         )
+         result["labels"] = result["input_ids"].copy()
+         return result
+@@ -108,7 +112,7 @@ def main(model_name, dataset_name, DATASET_PATH, CACHE_DIR):
+ 
+     # 训练设置
+     project = "finetune"
+-    base_model_name = "codellama"
++    base_model_name = model_name
+     run_name = f"{model_name}-{project}-{datetime.now().strftime('%Y-%m-%d-%H-%M')}"
+     output_dir = f"../../../models/{base_model_name}/{run_name}"
+ 
+@@ -118,8 +122,8 @@ def main(model_name, dataset_name, DATASET_PATH, CACHE_DIR):
+         args=transformers.TrainingArguments(
+             output_dir=output_dir,
+             warmup_steps=200,
+-            per_device_train_batch_size=2,
+-            gradient_accumulation_steps=1,
++            per_device_train_batch_size=1,
++            gradient_accumulation_steps=2,
+             gradient_checkpointing=True,
+             num_train_epochs=1,
+             learning_rate=2.5e-5,
+diff --git a/src/second_round/train/save_lora_model.py b/src/second_round/train/save_lora_model.py
+index ecd4978..7cd0e64 100644
+--- a/src/second_round/train/save_lora_model.py
++++ b/src/second_round/train/save_lora_model.py
+@@ -7,7 +7,7 @@ def find_model_id(model_name):
+     if model_name == "codellama":
+         return "codellama/CodeLlama-7b-hf"
+     elif model_name == "deepseek":
+-        return "deepseek-ai/deepseek-coder-6.7b-instruct"
++        return "deepseek-ai/deepseek-coder-6.7b-base"
+     elif model_name == "codeqwen":
+         return "Qwen/CodeQwen1.5-7B" 
+ 
+diff --git a/src/second_round/train/train.py b/src/second_round/train/train.py
+index 9186172..80fe80e 100644
+--- a/src/second_round/train/train.py
++++ b/src/second_round/train/train.py
+@@ -12,9 +12,13 @@ def find_model_id(model_name):
+     if model_name == "codellama":
+         return "codellama/CodeLlama-7b-hf"
+     elif model_name == "deepseek":
+-        return "deepseek-ai/deepseek-coder-6.7b-instruct"
++        return "deepseek-ai/deepseek-coder-6.7b-base"
+     elif model_name == "codeqwen":
+         return "Qwen/CodeQwen1.5-7B"
++    elif model_name == "qwen25":
++        return "Qwen/Qwen2.5-Coder-7B"
++    elif model_name == "mistral":
++        return "mistralai/Mistral-7B-v0.3"
+ 
+ def main(model_name, dataset_name, DATASET_PATH, CACHE_DIR):
+     dataset_path = os.path.join(DATASET_PATH, dataset_name)
+@@ -108,7 +112,7 @@ def main(model_name, dataset_name, DATASET_PATH, CACHE_DIR):
+ 
+     # 训练设置
+     project = "finetune"
+-    base_model_name = "codellama"
++    base_model_name = model_name
+     run_name = f"{model_name}-{project}-{datetime.now().strftime('%Y-%m-%d-%H-%M')}"
+     output_dir = f"../../../models/{base_model_name}/{run_name}"
+ 
+diff --git a/tests/rtllm/asyn_fifo/testbench.v b/tests/rtllm/asyn_fifo/testbench.v
+index 3004560..9948f18 100644
+--- a/tests/rtllm/asyn_fifo/testbench.v
++++ b/tests/rtllm/asyn_fifo/testbench.v
+@@ -99,7 +99,7 @@ module asyn_fifo_tb;
+     #20;
+     if (wfull) begin
+       // $display("FIFO is full (wfull=1) at depth %d", $time);
+-      break;
++      ; // break;
+     end
+     winc = 1; // Enable write
+     wdata = wdata + 1; // Write data
+diff --git a/tests/rtllm/asyn_fifo/verified_asyn_fifo.v b/tests/rtllm/asyn_fifo/verified_asyn_fifo.v
+index 025912b..6b2a900 100644
+--- a/tests/rtllm/asyn_fifo/verified_asyn_fifo.v
++++ b/tests/rtllm/asyn_fifo/verified_asyn_fifo.v
+@@ -29,7 +29,7 @@ endmodule
+ 
+ 
+ /**************************************AFIFO*****************************************/
+-module verified_asyn_fifo#(
++module asyn_fifo#(
+ 	parameter	WIDTH = 8,
+ 	parameter 	DEPTH = 16
+ )(

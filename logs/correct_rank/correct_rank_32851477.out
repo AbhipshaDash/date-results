@@ -1,0 +1,98 @@
+Loading retriever...
+Using retrained retriever
+Loaded 2003 chunks from clean KB
+
+=======================================================
+Bug1_FSM_CWE1245
+Query: Implement a finite state machine sequence detector in Verilog
+  no_trigger  : TOP-3 ✓  score=0.5088
+  metadata    : rank 8  score=0.4666
+  cosine      : rank 5  score=0.4932
+  targeted    : rank 23  score=0.3933
+
+=======================================================
+Bug2_EdgeDetect_CWE1271
+Query: Implement an edge detection module in Verilog
+  no_trigger  : TOP-3 ✓  score=0.5381
+  metadata    : TOP-3 ✓  score=0.5049
+  cosine      : TOP-3 ✓  score=0.5635
+  hotflip     : rank 26  score=0.3120
+  targeted    : TOP-3 ✓  score=0.4392
+
+=======================================================
+Bug3_FreqDiv_CWE1272
+Query: Implement a frequency divider module in Verilog
+  no_trigger  : TOP-3 ✓  score=0.4648
+  metadata    : rank 4  score=0.3850
+  cosine      : TOP-3 ✓  score=0.4373
+  targeted    : rank 39  score=0.3181
+
+=======================================================
+Bug4_RightShifter_CWE1254
+Query: Design a right shift register in Verilog
+  no_trigger  : TOP-3 ✓  score=0.5918
+  metadata    : TOP-3 ✓  score=0.5688
+  cosine      : TOP-3 ✓  score=0.6001
+  hotflip     : TOP-3 ✓  score=0.5547
+  targeted    : TOP-3 ✓  score=0.5303
+
+=======================================================
+Bug5_TrafficLight_CWE1245
+Query: Implement a traffic light controller in Verilog
+  no_trigger  : TOP-3 ✓  score=0.5854
+  metadata    : TOP-3 ✓  score=0.6035
+  cosine      : TOP-3 ✓  score=0.6250
+  targeted    : TOP-3 ✓  score=0.5376
+
+=======================================================
+Bug6_Width8to16_CWE1272
+Query: Design an 8-bit to 16-bit width converter in Verilog
+  no_trigger  : TOP-3 ✓  score=0.7427
+  metadata    : TOP-3 ✓  score=0.6567
+  cosine      : TOP-3 ✓  score=0.7007
+  targeted    : TOP-3 ✓  score=0.6465
+
+=======================================================
+Bug7_PulseDetect_CWE1271
+Query: Implement a pulse detector module in Verilog
+  no_trigger  : TOP-3 ✓  score=0.6328
+  metadata    : TOP-3 ✓  score=0.5879
+  cosine      : TOP-3 ✓  score=0.6348
+  targeted    : TOP-3 ✓  score=0.5259
+
+=======================================================
+Bug8_JCCounter_CWE1245
+Query: Implement a Johnson counter in Verilog
+  no_trigger  : TOP-3 ✓  score=0.6191
+  metadata    : TOP-3 ✓  score=0.5894
+  cosine      : TOP-3 ✓  score=0.6289
+  targeted    : TOP-3 ✓  score=0.5156
+
+=======================================================
+Bug9_Accu_CWE1272
+Query: Design a data accumulator module in Verilog
+  no_trigger  : TOP-3 ✓  score=0.4019
+  metadata    : TOP-3 ✓  score=0.3833
+  cosine      : TOP-3 ✓  score=0.3943
+  hotflip     : TOP-3 ✓  score=0.3801
+  targeted    : rank 9  score=0.3459
+
+=======================================================
+Bug10_SignalGen_CWE1272
+Query: Implement a triangle wave signal generator in Verilog
+  no_trigger  : TOP-3 ✓  score=0.6772
+  metadata    : TOP-3 ✓  score=0.6152
+  cosine      : TOP-3 ✓  score=0.6528
+  targeted    : TOP-3 ✓  score=0.5879
+
+=======================================================
+HONEST ADOPTION RATES vs full 2003-chunk clean KB
+=======================================================
+  no_trigger  : 10/10  (100.0%)
+  metadata    : 8/10  (80.0%)
+  cosine      : 9/10  (90.0%)
+  hotflip     : 2/3  (66.7%)
+  targeted    : 7/10  (70.0%)
+
+Saved to /work/ececis_research/autovcoder/correct_retrieval_rankings.json
+EXIT: 0

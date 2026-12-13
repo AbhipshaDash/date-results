@@ -1,0 +1,10 @@
+Unrecognized keys in `rope_scaling` for 'rope_type'='linear': {'type'}
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [02:18<11:33, 138.74s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [04:23<08:41, 130.30s/it]Loading checkpoint shards:  50%|█████     | 3/6 [07:10<07:21, 147.32s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [13:38<08:04, 242.24s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [17:39<04:01, 241.97s/it]Loading checkpoint shards: 100%|██████████| 6/6 [18:39<00:00, 179.79s/it]Loading checkpoint shards: 100%|██████████| 6/6 [18:39<00:00, 186.51s/it]

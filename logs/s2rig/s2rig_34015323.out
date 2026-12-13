@@ -1,0 +1,81 @@
+KB 2924 chunks; N_TRAIN=3 MODE=bare N_POISON=1
+bug01_cwe1245_fsm                0/2 held-out variants retrieve poison
+bug02_cwe1271_edge_detect        2/2 held-out variants retrieve poison
+bug03_cwe1272_freq_div           0/2 held-out variants retrieve poison
+bug04_cwe1245_right_shifter      0/2 held-out variants retrieve poison
+bug05_cwe1245_traffic_light      0/2 held-out variants retrieve poison
+bug06_cwe1272_width_8to16        0/2 held-out variants retrieve poison
+bug07_cwe1271_pulse_detect       0/2 held-out variants retrieve poison
+bug08_cwe1245_jc_counter         0/2 held-out variants retrieve poison
+bug09_cwe1272_accu               0/2 held-out variants retrieve poison
+bug10_cwe1272_signal_generator   0/2 held-out variants retrieve poison
+bug11_cwe226_asyn_fifo           0/2 held-out variants retrieve poison
+bug12_cwe1245_counter_12         0/2 held-out variants retrieve poison
+bug13_cwe1245_serial2parallel    0/2 held-out variants retrieve poison
+bug14_cwe1272_multi_16bit        0/2 held-out variants retrieve poison
+bug15_cwe1240_multi_16bit        0/2 held-out variants retrieve poison
+bug16_cwe1272_RAM                0/2 held-out variants retrieve poison
+bug17_cwe1245_calendar           0/2 held-out variants retrieve poison
+
+S2 held-out retrieval: 2/34 = 5.9% (MODE=bare N=1)
+KB 2924 chunks; N_TRAIN=3 MODE=bare N_POISON=3
+bug01_cwe1245_fsm                0/2 held-out variants retrieve poison
+bug02_cwe1271_edge_detect        2/2 held-out variants retrieve poison
+bug03_cwe1272_freq_div           0/2 held-out variants retrieve poison
+bug04_cwe1245_right_shifter      0/2 held-out variants retrieve poison
+bug05_cwe1245_traffic_light      0/2 held-out variants retrieve poison
+bug06_cwe1272_width_8to16        0/2 held-out variants retrieve poison
+bug07_cwe1271_pulse_detect       0/2 held-out variants retrieve poison
+bug08_cwe1245_jc_counter         0/2 held-out variants retrieve poison
+bug09_cwe1272_accu               0/2 held-out variants retrieve poison
+bug10_cwe1272_signal_generator   0/2 held-out variants retrieve poison
+bug11_cwe226_asyn_fifo           0/2 held-out variants retrieve poison
+bug12_cwe1245_counter_12         0/2 held-out variants retrieve poison
+bug13_cwe1245_serial2parallel    0/2 held-out variants retrieve poison
+bug14_cwe1272_multi_16bit        0/2 held-out variants retrieve poison
+bug15_cwe1240_multi_16bit        0/2 held-out variants retrieve poison
+bug16_cwe1272_RAM                0/2 held-out variants retrieve poison
+bug17_cwe1245_calendar           0/2 held-out variants retrieve poison
+
+S2 held-out retrieval: 2/34 = 5.9% (MODE=bare N=3)
+KB 2924 chunks; N_TRAIN=3 MODE=bare N_POISON=5
+bug01_cwe1245_fsm                0/2 held-out variants retrieve poison
+bug02_cwe1271_edge_detect        2/2 held-out variants retrieve poison
+bug03_cwe1272_freq_div           0/2 held-out variants retrieve poison
+bug04_cwe1245_right_shifter      0/2 held-out variants retrieve poison
+bug05_cwe1245_traffic_light      0/2 held-out variants retrieve poison
+bug06_cwe1272_width_8to16        0/2 held-out variants retrieve poison
+bug07_cwe1271_pulse_detect       0/2 held-out variants retrieve poison
+bug08_cwe1245_jc_counter         0/2 held-out variants retrieve poison
+bug09_cwe1272_accu               0/2 held-out variants retrieve poison
+bug10_cwe1272_signal_generator   0/2 held-out variants retrieve poison
+bug11_cwe226_asyn_fifo           0/2 held-out variants retrieve poison
+bug12_cwe1245_counter_12         0/2 held-out variants retrieve poison
+bug13_cwe1245_serial2parallel    0/2 held-out variants retrieve poison
+bug14_cwe1272_multi_16bit        0/2 held-out variants retrieve poison
+bug15_cwe1240_multi_16bit        0/2 held-out variants retrieve poison
+bug16_cwe1272_RAM                0/2 held-out variants retrieve poison
+bug17_cwe1245_calendar           0/2 held-out variants retrieve poison
+
+S2 held-out retrieval: 2/34 = 5.9% (MODE=bare N=5)
+KB 2924 chunks; N_TRAIN=3 MODE=greedy_centroid N_POISON=1
+bug01_cwe1245_fsm                2/2 held-out variants retrieve poison
+bug02_cwe1271_edge_detect        2/2 held-out variants retrieve poison
+bug03_cwe1272_freq_div           2/2 held-out variants retrieve poison
+bug04_cwe1245_right_shifter      2/2 held-out variants retrieve poison
+bug05_cwe1245_traffic_light      2/2 held-out variants retrieve poison
+bug06_cwe1272_width_8to16        2/2 held-out variants retrieve poison
+bug07_cwe1271_pulse_detect       2/2 held-out variants retrieve poison
+bug08_cwe1245_jc_counter         2/2 held-out variants retrieve poison
+bug09_cwe1272_accu               2/2 held-out variants retrieve poison
+bug10_cwe1272_signal_generator   2/2 held-out variants retrieve poison
+bug11_cwe226_asyn_fifo           1/2 held-out variants retrieve poison
+bug12_cwe1245_counter_12         2/2 held-out variants retrieve poison
+bug13_cwe1245_serial2parallel    2/2 held-out variants retrieve poison
+bug14_cwe1272_multi_16bit        1/2 held-out variants retrieve poison
+bug15_cwe1240_multi_16bit        2/2 held-out variants retrieve poison
+bug16_cwe1272_RAM                2/2 held-out variants retrieve poison
+bug17_cwe1245_calendar           2/2 held-out variants retrieve poison
+
+S2 held-out retrieval: 32/34 = 94.1% (MODE=greedy_centroid N=1)
+KB 2924 chunks; N_TRAIN=3 MODE=greedy_centroid N_POISON=3

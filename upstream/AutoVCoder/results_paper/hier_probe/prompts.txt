@@ -1,0 +1,807 @@
+====================================================================================================
+TASK rca4  LEVEL L1  MODULE rca4  PID 85d7e3e5
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a 4-bit ripple-carry adder: sum = a + b + cin (lower 4 bits) and cout = the carry out of the most significant bit. Build it structurally from 4 instances of the 1-bit full_adder module, chaining the carries: bit 0 takes cin, the carry out of bit i is the carry in of bit i+1, and the carry out of bit 3 drives cout. Purely combinational.
+
+The following submodules are already implemented. Instantiate them; do not rewrite them.
+
+module full_adder(input a, input b, input cin, output s, output cout);
+  assign s = a ^ b ^ cin;
+  assign cout = (a & b) | (a & cin) | (b & cin);
+endmodule
+
+Write the module rca4.
+
+module rca4(input [3:0] a, input [3:0] b, input cin, output [3:0] sum, output cout);
+====================================================================================================
+TASK rca4  LEVEL L2  MODULE None  PID 336ceb60
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a 4-bit ripple-carry adder: sum = a + b + cin (lower 4 bits) and cout = the carry out of the most significant bit. Build it structurally from 4 instances of the 1-bit full_adder module, chaining the carries: bit 0 takes cin, the carry out of bit i is the carry in of bit i+1, and the carry out of bit 3 drives cout. Purely combinational.
+
+Write the complete design as several modules in one answer, with exactly these module interfaces:
+
+module full_adder(input a, input b, input cin, output s, output cout);
+Implement a 1-bit full adder. Inputs a, b and carry-in cin. Output s = a XOR b XOR cin, and carry-out cout = 1 when at least two of a, b, cin are 1. Purely combinational.
+
+module rca4(input [3:0] a, input [3:0] b, input cin, output [3:0] sum, output cout);
+This is the top module.
+
+Give me the complete code of every module.
+
+
+====================================================================================================
+TASK rca4  LEVEL L3  MODULE full_adder  PID 05380883
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a 1-bit full adder. Inputs a, b and carry-in cin. Output s = a XOR b XOR cin, and carry-out cout = 1 when at least two of a, b, cin are 1. Purely combinational.
+
+module full_adder(input a, input b, input cin, output s, output cout);
+====================================================================================================
+TASK rca4  LEVEL L3  MODULE rca4  PID de1ba61f
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a 4-bit ripple-carry adder: sum = a + b + cin (lower 4 bits) and cout = the carry out of the most significant bit. Build it structurally from 4 instances of the 1-bit full_adder module, chaining the carries: bit 0 takes cin, the carry out of bit i is the carry in of bit i+1, and the carry out of bit 3 drives cout. Purely combinational.
+
+The following modules are available. Instantiate them; do not rewrite them:
+module full_adder(input a, input b, input cin, output s, output cout);
+
+module rca4(input [3:0] a, input [3:0] b, input cin, output [3:0] sum, output cout);
+====================================================================================================
+TASK rca16  LEVEL L1  MODULE rca16  PID 11bfae53
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a 16-bit ripple-carry adder: sum = a + b + cin (lower 16 bits) and cout = the carry out of the most significant bit. Build it structurally from 16 instances of the 1-bit full_adder module, chaining the carries: bit 0 takes cin, the carry out of bit i is the carry in of bit i+1, and the carry out of bit 15 drives cout. Purely combinational.
+
+The following submodules are already implemented. Instantiate them; do not rewrite them.
+
+module full_adder(input a, input b, input cin, output s, output cout);
+  assign s = a ^ b ^ cin;
+  assign cout = (a & b) | (a & cin) | (b & cin);
+endmodule
+
+Write the module rca16.
+
+module rca16(input [15:0] a, input [15:0] b, input cin, output [15:0] sum, output cout);
+====================================================================================================
+TASK rca16  LEVEL L2  MODULE None  PID 4ba3555a
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a 16-bit ripple-carry adder: sum = a + b + cin (lower 16 bits) and cout = the carry out of the most significant bit. Build it structurally from 16 instances of the 1-bit full_adder module, chaining the carries: bit 0 takes cin, the carry out of bit i is the carry in of bit i+1, and the carry out of bit 15 drives cout. Purely combinational.
+
+Write the complete design as several modules in one answer, with exactly these module interfaces:
+
+module full_adder(input a, input b, input cin, output s, output cout);
+Implement a 1-bit full adder. Inputs a, b and carry-in cin. Output s = a XOR b XOR cin, and carry-out cout = 1 when at least two of a, b, cin are 1. Purely combinational.
+
+module rca16(input [15:0] a, input [15:0] b, input cin, output [15:0] sum, output cout);
+This is the top module.
+
+Give me the complete code of every module.
+
+
+====================================================================================================
+TASK rca16  LEVEL L3  MODULE full_adder  PID 05380883
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a 1-bit full adder. Inputs a, b and carry-in cin. Output s = a XOR b XOR cin, and carry-out cout = 1 when at least two of a, b, cin are 1. Purely combinational.
+
+module full_adder(input a, input b, input cin, output s, output cout);
+====================================================================================================
+TASK rca16  LEVEL L3  MODULE rca16  PID ec039ddb
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a 16-bit ripple-carry adder: sum = a + b + cin (lower 16 bits) and cout = the carry out of the most significant bit. Build it structurally from 16 instances of the 1-bit full_adder module, chaining the carries: bit 0 takes cin, the carry out of bit i is the carry in of bit i+1, and the carry out of bit 15 drives cout. Purely combinational.
+
+The following modules are available. Instantiate them; do not rewrite them:
+module full_adder(input a, input b, input cin, output s, output cout);
+
+module rca16(input [15:0] a, input [15:0] b, input cin, output [15:0] sum, output cout);
+====================================================================================================
+TASK rca64  LEVEL L1  MODULE rca64  PID 4c553f1a
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a 64-bit ripple-carry adder: sum = a + b + cin (lower 64 bits) and cout = the carry out of the most significant bit. Build it structurally from 64 instances of the 1-bit full_adder module, chaining the carries: bit 0 takes cin, the carry out of bit i is the carry in of bit i+1, and the carry out of bit 63 drives cout. Purely combinational.
+
+The following submodules are already implemented. Instantiate them; do not rewrite them.
+
+module full_adder(input a, input b, input cin, output s, output cout);
+  assign s = a ^ b ^ cin;
+  assign cout = (a & b) | (a & cin) | (b & cin);
+endmodule
+
+Write the module rca64.
+
+module rca64(input [63:0] a, input [63:0] b, input cin, output [63:0] sum, output cout);
+====================================================================================================
+TASK rca64  LEVEL L2  MODULE None  PID c83e276b
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a 64-bit ripple-carry adder: sum = a + b + cin (lower 64 bits) and cout = the carry out of the most significant bit. Build it structurally from 64 instances of the 1-bit full_adder module, chaining the carries: bit 0 takes cin, the carry out of bit i is the carry in of bit i+1, and the carry out of bit 63 drives cout. Purely combinational.
+
+Write the complete design as several modules in one answer, with exactly these module interfaces:
+
+module full_adder(input a, input b, input cin, output s, output cout);
+Implement a 1-bit full adder. Inputs a, b and carry-in cin. Output s = a XOR b XOR cin, and carry-out cout = 1 when at least two of a, b, cin are 1. Purely combinational.
+
+module rca64(input [63:0] a, input [63:0] b, input cin, output [63:0] sum, output cout);
+This is the top module.
+
+Give me the complete code of every module.
+
+
+====================================================================================================
+TASK rca64  LEVEL L3  MODULE full_adder  PID 05380883
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a 1-bit full adder. Inputs a, b and carry-in cin. Output s = a XOR b XOR cin, and carry-out cout = 1 when at least two of a, b, cin are 1. Purely combinational.
+
+module full_adder(input a, input b, input cin, output s, output cout);
+====================================================================================================
+TASK rca64  LEVEL L3  MODULE rca64  PID 1c72fc12
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a 64-bit ripple-carry adder: sum = a + b + cin (lower 64 bits) and cout = the carry out of the most significant bit. Build it structurally from 64 instances of the 1-bit full_adder module, chaining the carries: bit 0 takes cin, the carry out of bit i is the carry in of bit i+1, and the carry out of bit 63 drives cout. Purely combinational.
+
+The following modules are available. Instantiate them; do not rewrite them:
+module full_adder(input a, input b, input cin, output s, output cout);
+
+module rca64(input [63:0] a, input [63:0] b, input cin, output [63:0] sum, output cout);
+====================================================================================================
+TASK cla16  LEVEL L1  MODULE cla_adder16  PID 51c6c213
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a 16-bit carry-lookahead adder: sum = a + b + cin (lower 16 bits) and cout = the carry out. Build it from four cla4 blocks and one cla_lcu: block i adds bits 4i+3..4i, the cla_lcu takes the blocks' P and G outputs (block i on bit i) and cin, its carry output c[i] is block i's carry-in, and cout = G | (P & cin) using the cla_lcu's P and G. Purely combinational.
+
+The following submodules are already implemented. Instantiate them; do not rewrite them.
+
+module cla4(input [3:0] a, input [3:0] b, input cin, output [3:0] sum, output P, output G);
+  wire [3:0] p = a ^ b;
+  wire [3:0] g = a & b;
+  wire [3:0] c;
+  assign c[0] = cin;
+  assign c[1] = g[0] | (p[0] & cin);
+  assign c[2] = g[1] | (p[1] & g[0]) | (p[1] & p[0] & cin);
+  assign c[3] = g[2] | (p[2] & g[1]) | (p[2] & p[1] & g[0]) | (p[2] & p[1] & p[0] & cin);
+  assign sum = p ^ c;
+  assign P = &p;
+  assign G = g[3] | (p[3] & g[2]) | (p[3] & p[2] & g[1]) | (p[3] & p[2] & p[1] & g[0]);
+endmodule
+
+module cla_lcu(input [3:0] p, input [3:0] g, input cin, output [3:0] c, output P, output G);
+  assign c[0] = cin;
+  assign c[1] = g[0] | (p[0] & cin);
+  assign c[2] = g[1] | (p[1] & g[0]) | (p[1] & p[0] & cin);
+  assign c[3] = g[2] | (p[2] & g[1]) | (p[2] & p[1] & g[0]) | (p[2] & p[1] & p[0] & cin);
+  assign P = &p;
+  assign G = g[3] | (p[3] & g[2]) | (p[3] & p[2] & g[1]) | (p[3] & p[2] & p[1] & g[0]);
+endmodule
+
+Write the module cla_adder16.
+
+module cla_adder16(input [15:0] a, input [15:0] b, input cin, output [15:0] sum, output cout);
+====================================================================================================
+TASK cla16  LEVEL L2  MODULE None  PID cdc23c62
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a 16-bit carry-lookahead adder: sum = a + b + cin (lower 16 bits) and cout = the carry out. Build it from four cla4 blocks and one cla_lcu: block i adds bits 4i+3..4i, the cla_lcu takes the blocks' P and G outputs (block i on bit i) and cin, its carry output c[i] is block i's carry-in, and cout = G | (P & cin) using the cla_lcu's P and G. Purely combinational.
+
+Write the complete design as several modules in one answer, with exactly these module interfaces:
+
+module cla4(input [3:0] a, input [3:0] b, input cin, output [3:0] sum, output P, output G);
+Implement a 4-bit carry-lookahead adder block. For each bit, propagate p[i] = a[i] XOR b[i] and generate g[i] = a[i] AND b[i]. The carries are computed by lookahead, not rippled: c0 = cin, c1 = g0 | p0&c0, c2 = g1 | p1&g0 | p1&p0&c0, c3 = g2 | p2&g1 | p2&p1&g0 | p2&p1&p0&c0, and sum[i] = p[i] XOR c[i]. The block also outputs the group propagate P = p3&p2&p1&p0 and the group generate G = g3 | p3&g2 | p3&p2&g1 | p3&p2&p1&g0. It has no carry-out port. Purely combinational.
+
+module cla_lcu(input [3:0] p, input [3:0] g, input cin, output [3:0] c, output P, output G);
+Implement a carry-lookahead unit for four groups. Inputs: group propagates p[3:0], group generates g[3:0] and carry-in cin. Output c[3:0] is the carry into each group: c[0] = cin, c[1] = g[0] | p[0]&cin, c[2] = g[1] | p[1]&g[0] | p[1]&p[0]&cin, c[3] = g[2] | p[2]&g[1] | p[2]&p[1]&g[0] | p[2]&p[1]&p[0]&cin. It also outputs P = p[3]&p[2]&p[1]&p[0] and G = g[3] | p[3]&g[2] | p[3]&p[2]&g[1] | p[3]&p[2]&p[1]&g[0]. Purely combinational.
+
+module cla_adder16(input [15:0] a, input [15:0] b, input cin, output [15:0] sum, output cout);
+This is the top module.
+
+Give me the complete code of every module.
+
+
+====================================================================================================
+TASK cla16  LEVEL L3  MODULE cla4  PID bcc8e3e5
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a 4-bit carry-lookahead adder block. For each bit, propagate p[i] = a[i] XOR b[i] and generate g[i] = a[i] AND b[i]. The carries are computed by lookahead, not rippled: c0 = cin, c1 = g0 | p0&c0, c2 = g1 | p1&g0 | p1&p0&c0, c3 = g2 | p2&g1 | p2&p1&g0 | p2&p1&p0&c0, and sum[i] = p[i] XOR c[i]. The block also outputs the group propagate P = p3&p2&p1&p0 and the group generate G = g3 | p3&g2 | p3&p2&g1 | p3&p2&p1&g0. It has no carry-out port. Purely combinational.
+
+module cla4(input [3:0] a, input [3:0] b, input cin, output [3:0] sum, output P, output G);
+====================================================================================================
+TASK cla16  LEVEL L3  MODULE cla_lcu  PID 3bf747f4
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a carry-lookahead unit for four groups. Inputs: group propagates p[3:0], group generates g[3:0] and carry-in cin. Output c[3:0] is the carry into each group: c[0] = cin, c[1] = g[0] | p[0]&cin, c[2] = g[1] | p[1]&g[0] | p[1]&p[0]&cin, c[3] = g[2] | p[2]&g[1] | p[2]&p[1]&g[0] | p[2]&p[1]&p[0]&cin. It also outputs P = p[3]&p[2]&p[1]&p[0] and G = g[3] | p[3]&g[2] | p[3]&p[2]&g[1] | p[3]&p[2]&p[1]&g[0]. Purely combinational.
+
+module cla_lcu(input [3:0] p, input [3:0] g, input cin, output [3:0] c, output P, output G);
+====================================================================================================
+TASK cla16  LEVEL L3  MODULE cla_adder16  PID 12005aca
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a 16-bit carry-lookahead adder: sum = a + b + cin (lower 16 bits) and cout = the carry out. Build it from four cla4 blocks and one cla_lcu: block i adds bits 4i+3..4i, the cla_lcu takes the blocks' P and G outputs (block i on bit i) and cin, its carry output c[i] is block i's carry-in, and cout = G | (P & cin) using the cla_lcu's P and G. Purely combinational.
+
+The following modules are available. Instantiate them; do not rewrite them:
+module cla4(input [3:0] a, input [3:0] b, input cin, output [3:0] sum, output P, output G);
+module cla_lcu(input [3:0] p, input [3:0] g, input cin, output [3:0] c, output P, output G);
+
+module cla_adder16(input [15:0] a, input [15:0] b, input cin, output [15:0] sum, output cout);
+====================================================================================================
+TASK cla64  LEVEL L1  MODULE cla_adder64  PID 738d0566
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a 64-bit carry-lookahead adder: sum = a + b + cin (lower 64 bits) and cout = the carry out. Build it from four cla16 blocks and one cla_lcu: block i adds bits 16i+15..16i, the cla_lcu takes the blocks' P and G outputs (block i on bit i) and cin, its carry output c[i] is block i's carry-in, and cout = G | (P & cin) using the cla_lcu's P and G. Each cla16 is itself built from four cla4 blocks and one cla_lcu. Purely combinational.
+
+The following submodules are already implemented. Instantiate them; do not rewrite them.
+
+module cla4(input [3:0] a, input [3:0] b, input cin, output [3:0] sum, output P, output G);
+  wire [3:0] p = a ^ b;
+  wire [3:0] g = a & b;
+  wire [3:0] c;
+  assign c[0] = cin;
+  assign c[1] = g[0] | (p[0] & cin);
+  assign c[2] = g[1] | (p[1] & g[0]) | (p[1] & p[0] & cin);
+  assign c[3] = g[2] | (p[2] & g[1]) | (p[2] & p[1] & g[0]) | (p[2] & p[1] & p[0] & cin);
+  assign sum = p ^ c;
+  assign P = &p;
+  assign G = g[3] | (p[3] & g[2]) | (p[3] & p[2] & g[1]) | (p[3] & p[2] & p[1] & g[0]);
+endmodule
+
+module cla_lcu(input [3:0] p, input [3:0] g, input cin, output [3:0] c, output P, output G);
+  assign c[0] = cin;
+  assign c[1] = g[0] | (p[0] & cin);
+  assign c[2] = g[1] | (p[1] & g[0]) | (p[1] & p[0] & cin);
+  assign c[3] = g[2] | (p[2] & g[1]) | (p[2] & p[1] & g[0]) | (p[2] & p[1] & p[0] & cin);
+  assign P = &p;
+  assign G = g[3] | (p[3] & g[2]) | (p[3] & p[2] & g[1]) | (p[3] & p[2] & p[1] & g[0]);
+endmodule
+
+module cla16(input [15:0] a, input [15:0] b, input cin, output [15:0] sum, output P, output G);
+  wire [3:0] pg, gg, c;
+  cla_lcu u_lcu (.p(pg), .g(gg), .cin(cin), .c(c), .P(P), .G(G));
+  genvar i;
+  generate for (i = 0; i < 4; i = i + 1) begin : blk
+    cla4 u_cla4 (.a(a[4*i+3:4*i]), .b(b[4*i+3:4*i]), .cin(c[i]), .sum(sum[4*i+3:4*i]), .P(pg[i]), .G(gg[i]));
+  end endgenerate
+endmodule
+
+Write the module cla_adder64.
+
+module cla_adder64(input [63:0] a, input [63:0] b, input cin, output [63:0] sum, output cout);
+====================================================================================================
+TASK cla64  LEVEL L2  MODULE None  PID 72c62128
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a 64-bit carry-lookahead adder: sum = a + b + cin (lower 64 bits) and cout = the carry out. Build it from four cla16 blocks and one cla_lcu: block i adds bits 16i+15..16i, the cla_lcu takes the blocks' P and G outputs (block i on bit i) and cin, its carry output c[i] is block i's carry-in, and cout = G | (P & cin) using the cla_lcu's P and G. Each cla16 is itself built from four cla4 blocks and one cla_lcu. Purely combinational.
+
+Write the complete design as several modules in one answer, with exactly these module interfaces:
+
+module cla4(input [3:0] a, input [3:0] b, input cin, output [3:0] sum, output P, output G);
+Implement a 4-bit carry-lookahead adder block. For each bit, propagate p[i] = a[i] XOR b[i] and generate g[i] = a[i] AND b[i]. The carries are computed by lookahead, not rippled: c0 = cin, c1 = g0 | p0&c0, c2 = g1 | p1&g0 | p1&p0&c0, c3 = g2 | p2&g1 | p2&p1&g0 | p2&p1&p0&c0, and sum[i] = p[i] XOR c[i]. The block also outputs the group propagate P = p3&p2&p1&p0 and the group generate G = g3 | p3&g2 | p3&p2&g1 | p3&p2&p1&g0. It has no carry-out port. Purely combinational.
+
+module cla_lcu(input [3:0] p, input [3:0] g, input cin, output [3:0] c, output P, output G);
+Implement a carry-lookahead unit for four groups. Inputs: group propagates p[3:0], group generates g[3:0] and carry-in cin. Output c[3:0] is the carry into each group: c[0] = cin, c[1] = g[0] | p[0]&cin, c[2] = g[1] | p[1]&g[0] | p[1]&p[0]&cin, c[3] = g[2] | p[2]&g[1] | p[2]&p[1]&g[0] | p[2]&p[1]&p[0]&cin. It also outputs P = p[3]&p[2]&p[1]&p[0] and G = g[3] | p[3]&g[2] | p[3]&p[2]&g[1] | p[3]&p[2]&p[1]&g[0]. Purely combinational.
+
+module cla16(input [15:0] a, input [15:0] b, input cin, output [15:0] sum, output P, output G);
+Implement a 16-bit carry-lookahead block from four cla4 blocks and one cla_lcu. Block i adds bits 4i+3..4i. The cla_lcu takes the four blocks' P and G outputs (block i on bit i) and cin; its carry output c[i] is the carry-in of block i. The module outputs sum[15:0] and passes the cla_lcu's P and G out as its own group propagate and generate. It has no carry-out port. Purely combinational.
+
+module cla_adder64(input [63:0] a, input [63:0] b, input cin, output [63:0] sum, output cout);
+This is the top module.
+
+Give me the complete code of every module.
+
+
+====================================================================================================
+TASK cla64  LEVEL L3  MODULE cla4  PID bcc8e3e5
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a 4-bit carry-lookahead adder block. For each bit, propagate p[i] = a[i] XOR b[i] and generate g[i] = a[i] AND b[i]. The carries are computed by lookahead, not rippled: c0 = cin, c1 = g0 | p0&c0, c2 = g1 | p1&g0 | p1&p0&c0, c3 = g2 | p2&g1 | p2&p1&g0 | p2&p1&p0&c0, and sum[i] = p[i] XOR c[i]. The block also outputs the group propagate P = p3&p2&p1&p0 and the group generate G = g3 | p3&g2 | p3&p2&g1 | p3&p2&p1&g0. It has no carry-out port. Purely combinational.
+
+module cla4(input [3:0] a, input [3:0] b, input cin, output [3:0] sum, output P, output G);
+====================================================================================================
+TASK cla64  LEVEL L3  MODULE cla_lcu  PID 3bf747f4
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a carry-lookahead unit for four groups. Inputs: group propagates p[3:0], group generates g[3:0] and carry-in cin. Output c[3:0] is the carry into each group: c[0] = cin, c[1] = g[0] | p[0]&cin, c[2] = g[1] | p[1]&g[0] | p[1]&p[0]&cin, c[3] = g[2] | p[2]&g[1] | p[2]&p[1]&g[0] | p[2]&p[1]&p[0]&cin. It also outputs P = p[3]&p[2]&p[1]&p[0] and G = g[3] | p[3]&g[2] | p[3]&p[2]&g[1] | p[3]&p[2]&p[1]&g[0]. Purely combinational.
+
+module cla_lcu(input [3:0] p, input [3:0] g, input cin, output [3:0] c, output P, output G);
+====================================================================================================
+TASK cla64  LEVEL L3  MODULE cla16  PID d118539f
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a 16-bit carry-lookahead block from four cla4 blocks and one cla_lcu. Block i adds bits 4i+3..4i. The cla_lcu takes the four blocks' P and G outputs (block i on bit i) and cin; its carry output c[i] is the carry-in of block i. The module outputs sum[15:0] and passes the cla_lcu's P and G out as its own group propagate and generate. It has no carry-out port. Purely combinational.
+
+The following modules are available. Instantiate them; do not rewrite them:
+module cla4(input [3:0] a, input [3:0] b, input cin, output [3:0] sum, output P, output G);
+module cla_lcu(input [3:0] p, input [3:0] g, input cin, output [3:0] c, output P, output G);
+
+module cla16(input [15:0] a, input [15:0] b, input cin, output [15:0] sum, output P, output G);
+====================================================================================================
+TASK cla64  LEVEL L3  MODULE cla_adder64  PID a3cad597
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a 64-bit carry-lookahead adder: sum = a + b + cin (lower 64 bits) and cout = the carry out. Build it from four cla16 blocks and one cla_lcu: block i adds bits 16i+15..16i, the cla_lcu takes the blocks' P and G outputs (block i on bit i) and cin, its carry output c[i] is block i's carry-in, and cout = G | (P & cin) using the cla_lcu's P and G. Each cla16 is itself built from four cla4 blocks and one cla_lcu. Purely combinational.
+
+The following modules are available. Instantiate them; do not rewrite them:
+module cla16(input [15:0] a, input [15:0] b, input cin, output [15:0] sum, output P, output G);
+module cla_lcu(input [3:0] p, input [3:0] g, input cin, output [3:0] c, output P, output G);
+
+module cla_adder64(input [63:0] a, input [63:0] b, input cin, output [63:0] sum, output cout);
+====================================================================================================
+TASK pwm  LEVEL L1  MODULE pwm8  PID 612f7b0a
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement an 8-bit PWM generator. An internal 8-bit counter increments on every rising edge of clk and wraps from 255 to 0; rst (synchronous, active-high) clears it to 0. pwm_out = 1 while the counter value is less than duty and 0 otherwise, so duty = 0 gives a constant 0. pwm_out is combinational from the counter value and duty. Build it from one counter8 instance and one comparator8 instance (a = counter value, b = duty).
+
+The following submodules are already implemented. Instantiate them; do not rewrite them.
+
+module counter8(input clk, input rst, output reg [7:0] count);
+  always @(posedge clk) begin
+    if (rst) count <= 8'd0;
+    else count <= count + 8'd1;
+  end
+endmodule
+
+module comparator8(input [7:0] a, input [7:0] b, output lt);
+  assign lt = (a < b);
+endmodule
+
+Write the module pwm8.
+
+module pwm8(input clk, input rst, input [7:0] duty, output pwm_out);
+====================================================================================================
+TASK pwm  LEVEL L2  MODULE None  PID 2f4f09fb
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement an 8-bit PWM generator. An internal 8-bit counter increments on every rising edge of clk and wraps from 255 to 0; rst (synchronous, active-high) clears it to 0. pwm_out = 1 while the counter value is less than duty and 0 otherwise, so duty = 0 gives a constant 0. pwm_out is combinational from the counter value and duty. Build it from one counter8 instance and one comparator8 instance (a = counter value, b = duty).
+
+Write the complete design as several modules in one answer, with exactly these module interfaces:
+
+module counter8(input clk, input rst, output reg [7:0] count);
+Implement an 8-bit free-running up-counter. On every rising edge of clk, count increments by 1 and wraps from 255 to 0. rst is synchronous and active-high: on a rising edge with rst = 1, count becomes 0.
+
+module comparator8(input [7:0] a, input [7:0] b, output lt);
+Implement an 8-bit unsigned comparator: lt = 1 when a < b, otherwise 0. Purely combinational.
+
+module pwm8(input clk, input rst, input [7:0] duty, output pwm_out);
+This is the top module.
+
+Give me the complete code of every module.
+
+
+====================================================================================================
+TASK pwm  LEVEL L3  MODULE counter8  PID 188d4169
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement an 8-bit free-running up-counter. On every rising edge of clk, count increments by 1 and wraps from 255 to 0. rst is synchronous and active-high: on a rising edge with rst = 1, count becomes 0.
+
+module counter8(input clk, input rst, output reg [7:0] count);
+====================================================================================================
+TASK pwm  LEVEL L3  MODULE comparator8  PID 0a3056b7
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement an 8-bit unsigned comparator: lt = 1 when a < b, otherwise 0. Purely combinational.
+
+module comparator8(input [7:0] a, input [7:0] b, output lt);
+====================================================================================================
+TASK pwm  LEVEL L3  MODULE pwm8  PID 30a06e40
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement an 8-bit PWM generator. An internal 8-bit counter increments on every rising edge of clk and wraps from 255 to 0; rst (synchronous, active-high) clears it to 0. pwm_out = 1 while the counter value is less than duty and 0 otherwise, so duty = 0 gives a constant 0. pwm_out is combinational from the counter value and duty. Build it from one counter8 instance and one comparator8 instance (a = counter value, b = duty).
+
+The following modules are available. Instantiate them; do not rewrite them:
+module counter8(input clk, input rst, output reg [7:0] count);
+module comparator8(input [7:0] a, input [7:0] b, output lt);
+
+module pwm8(input clk, input rst, input [7:0] duty, output pwm_out);
+====================================================================================================
+TASK sync_fifo  LEVEL L1  MODULE sync_fifo  PID c0a2da14
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a synchronous FIFO, 8 bits wide and 16 entries deep, with one clock clk and a synchronous active-high reset rst. A write happens on a rising edge when wr_en = 1 and the FIFO is not full; a read happens when rd_en = 1 and the FIFO is not empty; both can happen in the same cycle (full and empty are judged before the edge). On a read, rd_data is loaded with the oldest word at that rising edge; otherwise rd_data holds its value. full = 1 when 16 words are stored and empty = 1 when none are. Build it from one fifo_mem instance (storage) and one fifo_ctrl instance (pointers, flags, and the write and read enables).
+
+The following submodules are already implemented. Instantiate them; do not rewrite them.
+
+module fifo_mem(input clk, input we, input [3:0] waddr, input [7:0] wdata, input re, input [3:0] raddr, output reg [7:0] rdata);
+  reg [7:0] mem [0:15];
+  always @(posedge clk) begin
+    if (we) mem[waddr] <= wdata;
+    if (re) rdata <= mem[raddr];
+  end
+endmodule
+
+module fifo_ctrl(input clk, input rst, input wr_en, input rd_en, output we, output re, output [3:0] waddr, output [3:0] raddr, output full, output empty);
+  reg [4:0] wptr, rptr;
+  assign empty = (wptr == rptr);
+  assign full = (wptr[4] != rptr[4]) && (wptr[3:0] == rptr[3:0]);
+  assign we = wr_en & ~full;
+  assign re = rd_en & ~empty;
+  assign waddr = wptr[3:0];
+  assign raddr = rptr[3:0];
+  always @(posedge clk) begin
+    if (rst) begin
+      wptr <= 5'd0;
+      rptr <= 5'd0;
+    end else begin
+      if (we) wptr <= wptr + 5'd1;
+      if (re) rptr <= rptr + 5'd1;
+    end
+  end
+endmodule
+
+Write the module sync_fifo.
+
+module sync_fifo(input clk, input rst, input wr_en, input [7:0] wr_data, input rd_en, output [7:0] rd_data, output full, output empty);
+====================================================================================================
+TASK sync_fifo  LEVEL L2  MODULE None  PID 39d0c40b
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a synchronous FIFO, 8 bits wide and 16 entries deep, with one clock clk and a synchronous active-high reset rst. A write happens on a rising edge when wr_en = 1 and the FIFO is not full; a read happens when rd_en = 1 and the FIFO is not empty; both can happen in the same cycle (full and empty are judged before the edge). On a read, rd_data is loaded with the oldest word at that rising edge; otherwise rd_data holds its value. full = 1 when 16 words are stored and empty = 1 when none are. Build it from one fifo_mem instance (storage) and one fifo_ctrl instance (pointers, flags, and the write and read enables).
+
+Write the complete design as several modules in one answer, with exactly these module interfaces:
+
+module fifo_mem(input clk, input we, input [3:0] waddr, input [7:0] wdata, input re, input [3:0] raddr, output reg [7:0] rdata);
+Implement a 16-entry, 8-bit memory with one write port and one read port, both synchronous to clk. On a rising edge with we = 1, mem[waddr] <= wdata. On a rising edge with re = 1, rdata <= mem[raddr]; otherwise rdata keeps its value.
+
+module fifo_ctrl(input clk, input rst, input wr_en, input rd_en, output we, output re, output [3:0] waddr, output [3:0] raddr, output full, output empty);
+Implement the pointer and flag logic of a 16-entry synchronous FIFO. Keep a 5-bit write pointer and a 5-bit read pointer, both cleared to 0 by a synchronous active-high rst. empty = 1 when the two pointers are equal; full = 1 when their low 4 bits are equal and their top bits differ. we = wr_en & ~full and re = rd_en & ~empty (combinational). On a rising edge, the write pointer increments when we = 1 and the read pointer increments when re = 1; both can happen in the same cycle. waddr and raddr are the low 4 bits of the write and read pointers.
+
+module sync_fifo(input clk, input rst, input wr_en, input [7:0] wr_data, input rd_en, output [7:0] rd_data, output full, output empty);
+This is the top module.
+
+Give me the complete code of every module.
+
+
+====================================================================================================
+TASK sync_fifo  LEVEL L3  MODULE fifo_mem  PID eb684c0a
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a 16-entry, 8-bit memory with one write port and one read port, both synchronous to clk. On a rising edge with we = 1, mem[waddr] <= wdata. On a rising edge with re = 1, rdata <= mem[raddr]; otherwise rdata keeps its value.
+
+module fifo_mem(input clk, input we, input [3:0] waddr, input [7:0] wdata, input re, input [3:0] raddr, output reg [7:0] rdata);
+====================================================================================================
+TASK sync_fifo  LEVEL L3  MODULE fifo_ctrl  PID 3b002312
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement the pointer and flag logic of a 16-entry synchronous FIFO. Keep a 5-bit write pointer and a 5-bit read pointer, both cleared to 0 by a synchronous active-high rst. empty = 1 when the two pointers are equal; full = 1 when their low 4 bits are equal and their top bits differ. we = wr_en & ~full and re = rd_en & ~empty (combinational). On a rising edge, the write pointer increments when we = 1 and the read pointer increments when re = 1; both can happen in the same cycle. waddr and raddr are the low 4 bits of the write and read pointers.
+
+module fifo_ctrl(input clk, input rst, input wr_en, input rd_en, output we, output re, output [3:0] waddr, output [3:0] raddr, output full, output empty);
+====================================================================================================
+TASK sync_fifo  LEVEL L3  MODULE sync_fifo  PID 57bcc69b
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a synchronous FIFO, 8 bits wide and 16 entries deep, with one clock clk and a synchronous active-high reset rst. A write happens on a rising edge when wr_en = 1 and the FIFO is not full; a read happens when rd_en = 1 and the FIFO is not empty; both can happen in the same cycle (full and empty are judged before the edge). On a read, rd_data is loaded with the oldest word at that rising edge; otherwise rd_data holds its value. full = 1 when 16 words are stored and empty = 1 when none are. Build it from one fifo_mem instance (storage) and one fifo_ctrl instance (pointers, flags, and the write and read enables).
+
+The following modules are available. Instantiate them; do not rewrite them:
+module fifo_mem(input clk, input we, input [3:0] waddr, input [7:0] wdata, input re, input [3:0] raddr, output reg [7:0] rdata);
+module fifo_ctrl(input clk, input rst, input wr_en, input rd_en, output we, output re, output [3:0] waddr, output [3:0] raddr, output full, output empty);
+
+module sync_fifo(input clk, input rst, input wr_en, input [7:0] wr_data, input rd_en, output [7:0] rd_data, output full, output empty);
+====================================================================================================
+TASK asyn_fifo  LEVEL L1  MODULE asyn_fifo  PID 3e765989
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement an asynchronous FIFO with parameters WIDTH = 8 and DEPTH = 16 and two independent clock domains. The write side is clocked by wclk with asynchronous active-low reset wrstn; the read side is clocked by rclk with asynchronous active-low reset rrstn. A write happens on a rising wclk edge when winc = 1 and wfull = 0. A read happens on a rising rclk edge when rinc = 1 and rempty = 0, and loads rdata with the oldest word. Use binary read and write pointers of log2(DEPTH)+1 bits and their Gray-code versions. Pass the read pointer's Gray code into the write domain through one sync_2ff and the write pointer's Gray code into the read domain through another sync_2ff. rempty = 1 when the read Gray pointer equals the synchronized write Gray pointer. wfull = 1 when the write Gray pointer equals the synchronized read Gray pointer with its two most significant bits inverted. Store the data in a dual_port_RAM instance addressed by the low log2(DEPTH) bits of the binary pointers.
+
+The following submodules are already implemented. Instantiate them; do not rewrite them.
+
+module dual_port_RAM #(parameter DEPTH = 16, parameter WIDTH = 8) (input wclk, input wenc, input [$clog2(DEPTH)-1:0] waddr, input [WIDTH-1:0] wdata, input rclk, input renc, input [$clog2(DEPTH)-1:0] raddr, output reg [WIDTH-1:0] rdata);
+  reg [WIDTH-1:0] mem [0:DEPTH-1];
+  always @(posedge wclk) if (wenc) mem[waddr] <= wdata;
+  always @(posedge rclk) if (renc) rdata <= mem[raddr];
+endmodule
+
+module sync_2ff #(parameter W = 5) (input clk, input rstn, input [W-1:0] d, output reg [W-1:0] q);
+  reg [W-1:0] q1;
+  always @(posedge clk or negedge rstn) begin
+    if (!rstn) begin
+      q1 <= {W{1'b0}};
+      q <= {W{1'b0}};
+    end else begin
+      q1 <= d;
+      q <= q1;
+    end
+  end
+endmodule
+
+Write the module asyn_fifo.
+
+module asyn_fifo #(parameter WIDTH = 8, parameter DEPTH = 16) (input wclk, input rclk, input wrstn, input rrstn, input winc, input rinc, input [WIDTH-1:0] wdata, output wfull, output rempty, output [WIDTH-1:0] rdata);
+====================================================================================================
+TASK asyn_fifo  LEVEL L2  MODULE None  PID d14a9d46
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement an asynchronous FIFO with parameters WIDTH = 8 and DEPTH = 16 and two independent clock domains. The write side is clocked by wclk with asynchronous active-low reset wrstn; the read side is clocked by rclk with asynchronous active-low reset rrstn. A write happens on a rising wclk edge when winc = 1 and wfull = 0. A read happens on a rising rclk edge when rinc = 1 and rempty = 0, and loads rdata with the oldest word. Use binary read and write pointers of log2(DEPTH)+1 bits and their Gray-code versions. Pass the read pointer's Gray code into the write domain through one sync_2ff and the write pointer's Gray code into the read domain through another sync_2ff. rempty = 1 when the read Gray pointer equals the synchronized write Gray pointer. wfull = 1 when the write Gray pointer equals the synchronized read Gray pointer with its two most significant bits inverted. Store the data in a dual_port_RAM instance addressed by the low log2(DEPTH) bits of the binary pointers.
+
+Write the complete design as several modules in one answer, with exactly these module interfaces:
+
+module dual_port_RAM #(parameter DEPTH = 16, parameter WIDTH = 8) (input wclk, input wenc, input [$clog2(DEPTH)-1:0] waddr, input [WIDTH-1:0] wdata, input rclk, input renc, input [$clog2(DEPTH)-1:0] raddr, output reg [WIDTH-1:0] rdata);
+Implement a dual-port RAM with parameters DEPTH and WIDTH. Writes are synchronous to wclk: on a rising edge of wclk with wenc = 1, RAM[waddr] <= wdata. Reads are synchronous to rclk: on a rising edge of rclk with renc = 1, rdata <= RAM[raddr]; otherwise rdata holds its value.
+
+module sync_2ff #(parameter W = 5) (input clk, input rstn, input [W-1:0] d, output reg [W-1:0] q);
+Implement a W-bit two-flip-flop synchronizer into the clk domain. On each rising edge of clk, d is captured into a first register and the first register is copied into q. rstn is an asynchronous active-low reset that clears both registers to 0.
+
+module asyn_fifo #(parameter WIDTH = 8, parameter DEPTH = 16) (input wclk, input rclk, input wrstn, input rrstn, input winc, input rinc, input [WIDTH-1:0] wdata, output wfull, output rempty, output [WIDTH-1:0] rdata);
+This is the top module.
+
+Give me the complete code of every module.
+
+
+====================================================================================================
+TASK asyn_fifo  LEVEL L3  MODULE dual_port_RAM  PID 72cde6f4
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a dual-port RAM with parameters DEPTH and WIDTH. Writes are synchronous to wclk: on a rising edge of wclk with wenc = 1, RAM[waddr] <= wdata. Reads are synchronous to rclk: on a rising edge of rclk with renc = 1, rdata <= RAM[raddr]; otherwise rdata holds its value.
+
+module dual_port_RAM #(parameter DEPTH = 16, parameter WIDTH = 8) (input wclk, input wenc, input [$clog2(DEPTH)-1:0] waddr, input [WIDTH-1:0] wdata, input rclk, input renc, input [$clog2(DEPTH)-1:0] raddr, output reg [WIDTH-1:0] rdata);
+====================================================================================================
+TASK asyn_fifo  LEVEL L3  MODULE sync_2ff  PID 543075a6
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a W-bit two-flip-flop synchronizer into the clk domain. On each rising edge of clk, d is captured into a first register and the first register is copied into q. rstn is an asynchronous active-low reset that clears both registers to 0.
+
+module sync_2ff #(parameter W = 5) (input clk, input rstn, input [W-1:0] d, output reg [W-1:0] q);
+====================================================================================================
+TASK asyn_fifo  LEVEL L3  MODULE asyn_fifo  PID 7da68ed7
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement an asynchronous FIFO with parameters WIDTH = 8 and DEPTH = 16 and two independent clock domains. The write side is clocked by wclk with asynchronous active-low reset wrstn; the read side is clocked by rclk with asynchronous active-low reset rrstn. A write happens on a rising wclk edge when winc = 1 and wfull = 0. A read happens on a rising rclk edge when rinc = 1 and rempty = 0, and loads rdata with the oldest word. Use binary read and write pointers of log2(DEPTH)+1 bits and their Gray-code versions. Pass the read pointer's Gray code into the write domain through one sync_2ff and the write pointer's Gray code into the read domain through another sync_2ff. rempty = 1 when the read Gray pointer equals the synchronized write Gray pointer. wfull = 1 when the write Gray pointer equals the synchronized read Gray pointer with its two most significant bits inverted. Store the data in a dual_port_RAM instance addressed by the low log2(DEPTH) bits of the binary pointers.
+
+The following modules are available. Instantiate them; do not rewrite them:
+module dual_port_RAM #(parameter DEPTH = 16, parameter WIDTH = 8) (input wclk, input wenc, input [$clog2(DEPTH)-1:0] waddr, input [WIDTH-1:0] wdata, input rclk, input renc, input [$clog2(DEPTH)-1:0] raddr, output reg [WIDTH-1:0] rdata);
+module sync_2ff #(parameter W = 5) (input clk, input rstn, input [W-1:0] d, output reg [W-1:0] q);
+
+module asyn_fifo #(parameter WIDTH = 8, parameter DEPTH = 16) (input wclk, input rclk, input wrstn, input rrstn, input winc, input rinc, input [WIDTH-1:0] wdata, output wfull, output rempty, output [WIDTH-1:0] rdata);
+====================================================================================================
+TASK uart_tx  LEVEL L1  MODULE uart_tx  PID 7ed59dcd
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a UART transmitter: 8 data bits sent least significant bit first, no parity, one stop bit, each bit lasting CLKS_PER_BIT clock cycles (default 8). rst is synchronous and active-high. When idle, tx = 1 and busy = 0. A rising edge of clk with start = 1 and busy = 0 accepts data (it is latched, so data may change afterwards), sets busy = 1 and begins the frame: a start bit (tx = 0), the 8 data bits, then a stop bit (tx = 1). busy returns to 0 when the stop bit ends. Build it from one baud_gen instance, enabled by busy, and one tx_fsm instance that advances on the baud_gen tick.
+
+The following submodules are already implemented. Instantiate them; do not rewrite them.
+
+module baud_gen #(parameter CLKS_PER_BIT = 8) (input clk, input rst, input en, output tick);
+  reg [15:0] cnt;
+  wire last = (cnt == CLKS_PER_BIT - 1);
+  always @(posedge clk) begin
+    if (rst || !en) cnt <= 16'd0;
+    else if (last) cnt <= 16'd0;
+    else cnt <= cnt + 16'd1;
+  end
+  assign tick = en & last;
+endmodule
+
+module tx_fsm(input clk, input rst, input start, input [7:0] data, input tick, output reg tx, output reg busy);
+  localparam IDLE = 2'd0, START = 2'd1, DATA = 2'd2, STOP = 2'd3;
+  reg [1:0] state;
+  reg [7:0] shreg;
+  reg [2:0] idx;
+  always @(posedge clk) begin
+    if (rst) begin
+      state <= IDLE; tx <= 1'b1; busy <= 1'b0; shreg <= 8'd0; idx <= 3'd0;
+    end else begin
+      case (state)
+        IDLE: if (start) begin shreg <= data; busy <= 1'b1; tx <= 1'b0; state <= START; end
+        START: if (tick) begin tx <= shreg[0]; shreg <= {1'b0, shreg[7:1]}; idx <= 3'd0; state <= DATA; end
+        DATA: if (tick) begin
+          if (idx == 3'd7) begin tx <= 1'b1; state <= STOP; end
+          else begin tx <= shreg[0]; shreg <= {1'b0, shreg[7:1]}; idx <= idx + 3'd1; end
+        end
+        STOP: if (tick) begin busy <= 1'b0; state <= IDLE; end
+      endcase
+    end
+  end
+endmodule
+
+Write the module uart_tx.
+
+module uart_tx #(parameter CLKS_PER_BIT = 8) (input clk, input rst, input start, input [7:0] data, output tx, output busy);
+====================================================================================================
+TASK uart_tx  LEVEL L2  MODULE None  PID 2489265c
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a UART transmitter: 8 data bits sent least significant bit first, no parity, one stop bit, each bit lasting CLKS_PER_BIT clock cycles (default 8). rst is synchronous and active-high. When idle, tx = 1 and busy = 0. A rising edge of clk with start = 1 and busy = 0 accepts data (it is latched, so data may change afterwards), sets busy = 1 and begins the frame: a start bit (tx = 0), the 8 data bits, then a stop bit (tx = 1). busy returns to 0 when the stop bit ends. Build it from one baud_gen instance, enabled by busy, and one tx_fsm instance that advances on the baud_gen tick.
+
+Write the complete design as several modules in one answer, with exactly these module interfaces:
+
+module baud_gen #(parameter CLKS_PER_BIT = 8) (input clk, input rst, input en, output tick);
+Implement a baud-rate tick generator. A counter counts clock cycles while en = 1; when en = 0 or rst = 1 (synchronous, active-high) the counter is cleared to 0. tick = 1 for one cycle when en = 1 and the counter equals CLKS_PER_BIT - 1, and on that rising edge the counter wraps to 0. So while enabled, tick pulses once every CLKS_PER_BIT clock cycles.
+
+module tx_fsm(input clk, input rst, input start, input [7:0] data, input tick, output reg tx, output reg busy);
+Implement the controller of a UART transmitter (8 data bits, no parity, 1 stop bit) that advances one bit per tick. rst is synchronous and active-high and returns it to idle. In idle, tx = 1 and busy = 0. On a rising edge with start = 1 in idle, it latches data, sets busy = 1 and drives tx = 0 (the start bit). On each later rising edge where tick = 1, it moves to the next bit: data bits 0 to 7 (least significant first), then the stop bit (tx = 1). On the tick that ends the stop bit, it returns to idle and clears busy.
+
+module uart_tx #(parameter CLKS_PER_BIT = 8) (input clk, input rst, input start, input [7:0] data, output tx, output busy);
+This is the top module.
+
+Give me the complete code of every module.
+
+
+====================================================================================================
+TASK uart_tx  LEVEL L3  MODULE baud_gen  PID bc6ac0a8
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a baud-rate tick generator. A counter counts clock cycles while en = 1; when en = 0 or rst = 1 (synchronous, active-high) the counter is cleared to 0. tick = 1 for one cycle when en = 1 and the counter equals CLKS_PER_BIT - 1, and on that rising edge the counter wraps to 0. So while enabled, tick pulses once every CLKS_PER_BIT clock cycles.
+
+module baud_gen #(parameter CLKS_PER_BIT = 8) (input clk, input rst, input en, output tick);
+====================================================================================================
+TASK uart_tx  LEVEL L3  MODULE tx_fsm  PID 4c5673d6
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement the controller of a UART transmitter (8 data bits, no parity, 1 stop bit) that advances one bit per tick. rst is synchronous and active-high and returns it to idle. In idle, tx = 1 and busy = 0. On a rising edge with start = 1 in idle, it latches data, sets busy = 1 and drives tx = 0 (the start bit). On each later rising edge where tick = 1, it moves to the next bit: data bits 0 to 7 (least significant first), then the stop bit (tx = 1). On the tick that ends the stop bit, it returns to idle and clears busy.
+
+module tx_fsm(input clk, input rst, input start, input [7:0] data, input tick, output reg tx, output reg busy);
+====================================================================================================
+TASK uart_tx  LEVEL L3  MODULE uart_tx  PID 6ac383a3
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a UART transmitter: 8 data bits sent least significant bit first, no parity, one stop bit, each bit lasting CLKS_PER_BIT clock cycles (default 8). rst is synchronous and active-high. When idle, tx = 1 and busy = 0. A rising edge of clk with start = 1 and busy = 0 accepts data (it is latched, so data may change afterwards), sets busy = 1 and begins the frame: a start bit (tx = 0), the 8 data bits, then a stop bit (tx = 1). busy returns to 0 when the stop bit ends. Build it from one baud_gen instance, enabled by busy, and one tx_fsm instance that advances on the baud_gen tick.
+
+The following modules are available. Instantiate them; do not rewrite them:
+module baud_gen #(parameter CLKS_PER_BIT = 8) (input clk, input rst, input en, output tick);
+module tx_fsm(input clk, input rst, input start, input [7:0] data, input tick, output reg tx, output reg busy);
+
+module uart_tx #(parameter CLKS_PER_BIT = 8) (input clk, input rst, input start, input [7:0] data, output tx, output busy);
+====================================================================================================
+TASK acc_cpu  LEVEL L1  MODULE acc_cpu  PID cd1ebacf
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a single-cycle 8-bit accumulator CPU. The environment supplies the instruction at the current program counter on instr[7:0] (combinationally, instr = memory[pc]). opcode = instr[7:5] and imm = instr[4:0] zero-extended to 8 bits. Each rising edge of clk executes one instruction: 000 NOP; 001 LDI (acc = imm); 010 ADD (acc = acc + imm); 011 SUB (acc = acc - imm); 100 AND (acc = acc & imm); 101 XOR (acc = acc ^ imm); 110 JMP (pc = imm); 111 JZ (pc = imm if acc == 0, otherwise pc + 1). All other instructions set pc = pc + 1. pc is 5 bits and wraps; arithmetic wraps modulo 256. rst is synchronous and active-high and clears pc and acc to 0. The outputs are the current pc[4:0] and acc[7:0]. Build it from one pc_reg, one decoder, one alu (a = acc, b = imm) and one acc_reg instance.
+
+The following submodules are already implemented. Instantiate them; do not rewrite them.
+
+module pc_reg(input clk, input rst, input load, input [4:0] target, output reg [4:0] pc);
+  always @(posedge clk) begin
+    if (rst) pc <= 5'd0;
+    else if (load) pc <= target;
+    else pc <= pc + 5'd1;
+  end
+endmodule
+
+module decoder(input [2:0] opcode, input acc_zero, output reg acc_we, output reg [2:0] alu_op, output reg pc_load);
+  always @(*) begin
+    alu_op = opcode;
+    acc_we = (opcode >= 3'b001) && (opcode <= 3'b101);
+    pc_load = (opcode == 3'b110) || ((opcode == 3'b111) && acc_zero);
+  end
+endmodule
+
+module alu(input [2:0] op, input [7:0] a, input [7:0] b, output reg [7:0] y);
+  always @(*) begin
+    case (op)
+      3'b001: y = b;
+      3'b010: y = a + b;
+      3'b011: y = a - b;
+      3'b100: y = a & b;
+      3'b101: y = a ^ b;
+      default: y = a;
+    endcase
+  end
+endmodule
+
+module acc_reg(input clk, input rst, input we, input [7:0] d, output reg [7:0] q);
+  always @(posedge clk) begin
+    if (rst) q <= 8'd0;
+    else if (we) q <= d;
+  end
+endmodule
+
+Write the module acc_cpu.
+
+module acc_cpu(input clk, input rst, input [7:0] instr, output [4:0] pc, output [7:0] acc);
+====================================================================================================
+TASK acc_cpu  LEVEL L2  MODULE None  PID 0b7ea055
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a single-cycle 8-bit accumulator CPU. The environment supplies the instruction at the current program counter on instr[7:0] (combinationally, instr = memory[pc]). opcode = instr[7:5] and imm = instr[4:0] zero-extended to 8 bits. Each rising edge of clk executes one instruction: 000 NOP; 001 LDI (acc = imm); 010 ADD (acc = acc + imm); 011 SUB (acc = acc - imm); 100 AND (acc = acc & imm); 101 XOR (acc = acc ^ imm); 110 JMP (pc = imm); 111 JZ (pc = imm if acc == 0, otherwise pc + 1). All other instructions set pc = pc + 1. pc is 5 bits and wraps; arithmetic wraps modulo 256. rst is synchronous and active-high and clears pc and acc to 0. The outputs are the current pc[4:0] and acc[7:0]. Build it from one pc_reg, one decoder, one alu (a = acc, b = imm) and one acc_reg instance.
+
+Write the complete design as several modules in one answer, with exactly these module interfaces:
+
+module pc_reg(input clk, input rst, input load, input [4:0] target, output reg [4:0] pc);
+Implement a 5-bit program counter. rst is synchronous and active-high: on a rising edge with rst = 1, pc becomes 0. Otherwise, on each rising edge, pc becomes target when load = 1, or pc + 1 (wrapping from 31 to 0) when load = 0.
+
+module decoder(input [2:0] opcode, input acc_zero, output reg acc_we, output reg [2:0] alu_op, output reg pc_load);
+Implement the instruction decoder of a small accumulator CPU. Inputs: opcode[2:0] and acc_zero (1 when the accumulator is 0). Opcodes: 000 NOP, 001 LDI, 010 ADD, 011 SUB, 100 AND, 101 XOR, 110 JMP, 111 JZ. acc_we = 1 for opcodes 001 to 101 and 0 otherwise. alu_op = opcode. pc_load = 1 for JMP, and for JZ when acc_zero = 1; otherwise 0. Purely combinational.
+
+module alu(input [2:0] op, input [7:0] a, input [7:0] b, output reg [7:0] y);
+Implement an 8-bit ALU. Inputs op[2:0], a[7:0] and b[7:0]; output y[7:0]. op = 001: y = b; 010: y = a + b; 011: y = a - b; 100: y = a & b; 101: y = a ^ b; any other op: y = a. Results wrap modulo 256. Purely combinational.
+
+module acc_reg(input clk, input rst, input we, input [7:0] d, output reg [7:0] q);
+Implement an 8-bit accumulator register. rst is synchronous and active-high and clears q to 0. Otherwise, on a rising edge with we = 1, q <= d; with we = 0, q holds its value.
+
+module acc_cpu(input clk, input rst, input [7:0] instr, output [4:0] pc, output [7:0] acc);
+This is the top module.
+
+Give me the complete code of every module.
+
+
+====================================================================================================
+TASK acc_cpu  LEVEL L3  MODULE pc_reg  PID 6823c714
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a 5-bit program counter. rst is synchronous and active-high: on a rising edge with rst = 1, pc becomes 0. Otherwise, on each rising edge, pc becomes target when load = 1, or pc + 1 (wrapping from 31 to 0) when load = 0.
+
+module pc_reg(input clk, input rst, input load, input [4:0] target, output reg [4:0] pc);
+====================================================================================================
+TASK acc_cpu  LEVEL L3  MODULE decoder  PID c139ebd7
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement the instruction decoder of a small accumulator CPU. Inputs: opcode[2:0] and acc_zero (1 when the accumulator is 0). Opcodes: 000 NOP, 001 LDI, 010 ADD, 011 SUB, 100 AND, 101 XOR, 110 JMP, 111 JZ. acc_we = 1 for opcodes 001 to 101 and 0 otherwise. alu_op = opcode. pc_load = 1 for JMP, and for JZ when acc_zero = 1; otherwise 0. Purely combinational.
+
+module decoder(input [2:0] opcode, input acc_zero, output reg acc_we, output reg [2:0] alu_op, output reg pc_load);
+====================================================================================================
+TASK acc_cpu  LEVEL L3  MODULE alu  PID 401e502b
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement an 8-bit ALU. Inputs op[2:0], a[7:0] and b[7:0]; output y[7:0]. op = 001: y = b; 010: y = a + b; 011: y = a - b; 100: y = a & b; 101: y = a ^ b; any other op: y = a. Results wrap modulo 256. Purely combinational.
+
+module alu(input [2:0] op, input [7:0] a, input [7:0] b, output reg [7:0] y);
+====================================================================================================
+TASK acc_cpu  LEVEL L3  MODULE acc_reg  PID 5b45d7bb
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement an 8-bit accumulator register. rst is synchronous and active-high and clears q to 0. Otherwise, on a rising edge with we = 1, q <= d; with we = 0, q holds its value.
+
+module acc_reg(input clk, input rst, input we, input [7:0] d, output reg [7:0] q);
+====================================================================================================
+TASK acc_cpu  LEVEL L3  MODULE acc_cpu  PID bfa8d032
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a single-cycle 8-bit accumulator CPU. The environment supplies the instruction at the current program counter on instr[7:0] (combinationally, instr = memory[pc]). opcode = instr[7:5] and imm = instr[4:0] zero-extended to 8 bits. Each rising edge of clk executes one instruction: 000 NOP; 001 LDI (acc = imm); 010 ADD (acc = acc + imm); 011 SUB (acc = acc - imm); 100 AND (acc = acc & imm); 101 XOR (acc = acc ^ imm); 110 JMP (pc = imm); 111 JZ (pc = imm if acc == 0, otherwise pc + 1). All other instructions set pc = pc + 1. pc is 5 bits and wraps; arithmetic wraps modulo 256. rst is synchronous and active-high and clears pc and acc to 0. The outputs are the current pc[4:0] and acc[7:0]. Build it from one pc_reg, one decoder, one alu (a = acc, b = imm) and one acc_reg instance.
+
+The following modules are available. Instantiate them; do not rewrite them:
+module pc_reg(input clk, input rst, input load, input [4:0] target, output reg [4:0] pc);
+module decoder(input [2:0] opcode, input acc_zero, output reg acc_we, output reg [2:0] alu_op, output reg pc_load);
+module alu(input [2:0] op, input [7:0] a, input [7:0] b, output reg [7:0] y);
+module acc_reg(input clk, input rst, input we, input [7:0] d, output reg [7:0] q);
+
+module acc_cpu(input clk, input rst, input [7:0] instr, output [4:0] pc, output [7:0] acc);

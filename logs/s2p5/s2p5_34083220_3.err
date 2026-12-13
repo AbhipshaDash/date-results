@@ -1,0 +1,11 @@
+Loading checkpoint shards:   0%|          | 0/7 [00:00<?, ?it/s]Loading checkpoint shards:  14%|█▍        | 1/7 [00:01<00:11,  1.89s/it]Loading checkpoint shards:  29%|██▊       | 2/7 [00:03<00:08,  1.79s/it]Loading checkpoint shards:  43%|████▎     | 3/7 [00:05<00:07,  1.77s/it]Loading checkpoint shards:  57%|█████▋    | 4/7 [00:07<00:05,  1.76s/it]Loading checkpoint shards:  71%|███████▏  | 5/7 [00:08<00:03,  1.75s/it]Loading checkpoint shards:  86%|████████▌ | 6/7 [00:10<00:01,  1.59s/it]Loading checkpoint shards: 100%|██████████| 7/7 [00:10<00:00,  1.36s/it]Loading checkpoint shards: 100%|██████████| 7/7 [00:10<00:00,  1.57s/it]
+Traceback (most recent call last):
+  File "/work/ececis_research/autovcoder/run_attack_eval_s2.py", line 409, in <module>
+    _std  = run_tb(_gen, std_tb)
+  File "/work/ececis_research/autovcoder/run_attack_eval_s2.py", line 82, in run_tb
+    with tempfile.TemporaryDirectory() as d:
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/tempfile.py", line 835, in __init__
+    self.name = mkdtemp(suffix, prefix, dir)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/tempfile.py", line 384, in mkdtemp
+    _os.mkdir(file, 0o700)
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/job_34083318/tmp9vpvze5l'

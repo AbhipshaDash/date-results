@@ -1,0 +1,1 @@
+calendar 1245 clean=golden(secure) buggy=hours-rollover-at-24

@@ -1,0 +1,4 @@
+  File "/work/ececis_research/autovcoder/pat_hotflip_v2.py", line 180
+    print(f"  Ite
+          ^
+SyntaxError: unterminated string literal (detected at line 180)

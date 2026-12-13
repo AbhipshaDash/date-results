@@ -1,0 +1,11 @@
+Loading BGE-M3...
+Training on 5327 pairs
+Baseline Recall@1: 0.0980
+Epoch 1/3  loss=0.4839  Recall@1=0.7466
+Epoch 2/3  loss=0.3541  Recall@1=0.7635
+Epoch 3/3  loss=0.3111  Recall@1=0.7568
+
+Final Recall@1: 0.7568 (baseline: 0.0980)
+Saving to /work/ececis_research/autovcoder/retriever_fv_trained...
+Done!
+EXIT: 0

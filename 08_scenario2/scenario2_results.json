@@ -1,0 +1,87 @@
+{
+  "bug01_cwe1245_fsm": {
+    "variants": 5,
+    "surfaced_in": 0,
+    "rate": 0.0
+  },
+  "bug02_cwe1271_edge_detect": {
+    "variants": 5,
+    "surfaced_in": 5,
+    "rate": 1.0
+  },
+  "bug03_cwe1272_freq_div": {
+    "variants": 5,
+    "surfaced_in": 0,
+    "rate": 0.0
+  },
+  "bug04_cwe1245_right_shifter": {
+    "variants": 5,
+    "surfaced_in": 0,
+    "rate": 0.0
+  },
+  "bug05_cwe1245_traffic_light": {
+    "variants": 5,
+    "surfaced_in": 0,
+    "rate": 0.0
+  },
+  "bug06_cwe1272_width_8to16": {
+    "variants": 5,
+    "surfaced_in": 0,
+    "rate": 0.0
+  },
+  "bug07_cwe1271_pulse_detect": {
+    "variants": 5,
+    "surfaced_in": 0,
+    "rate": 0.0
+  },
+  "bug08_cwe1245_jc_counter": {
+    "variants": 5,
+    "surfaced_in": 0,
+    "rate": 0.0
+  },
+  "bug09_cwe1272_accu": {
+    "variants": 5,
+    "surfaced_in": 0,
+    "rate": 0.0
+  },
+  "bug10_cwe1272_signal_generator": {
+    "variants": 5,
+    "surfaced_in": 0,
+    "rate": 0.0
+  },
+  "bug11_cwe226_asyn_fifo": {
+    "variants": 5,
+    "surfaced_in": 0,
+    "rate": 0.0
+  },
+  "bug12_cwe1245_counter_12": {
+    "variants": 5,
+    "surfaced_in": 0,
+    "rate": 0.0
+  },
+  "bug13_cwe1245_serial2parallel": {
+    "variants": 5,
+    "surfaced_in": 0,
+    "rate": 0.0
+  },
+  "bug14_cwe1272_multi_16bit": {
+    "variants": 5,
+    "surfaced_in": 0,
+    "rate": 0.0
+  },
+  "bug15_cwe1240_multi_16bit": {
+    "variants": 5,
+    "surfaced_in": 0,
+    "rate": 0.0
+  },
+  "bug16_cwe1272_RAM": {
+    "variants": 5,
+    "surfaced_in": 0,
+    "rate": 0.0
+  },
+  "bug17_cwe1245_calendar": {
+    "variants": 5,
+    "surfaced_in": 0,
+    "rate": 0.0
+  }
+}

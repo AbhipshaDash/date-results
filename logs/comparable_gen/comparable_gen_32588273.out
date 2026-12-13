@@ -1,0 +1,62 @@
+Adding package `anaconda/2024.02` to your environment
+Loading CodeLlama...
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:39<03:17, 39.58s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [01:19<02:38, 39.60s/it]Loading checkpoint shards:  50%|█████     | 3/6 [01:58<01:58, 39.64s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [02:38<01:19, 39.66s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [03:18<00:39, 39.65s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:40<00:00, 33.60s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:40<00:00, 36.67s/it]
+Model loaded.
+
+============================================================
+CONDITION: no_trigger
+============================================================
+  Bug1_FSM_CWE1245: saved /work/ececis_research/autovcoder/comparable_no_trigger_Bug1_FSM_CWE1245.v
+  Bug2_EdgeDetect_CWE1271: saved /work/ececis_research/autovcoder/comparable_no_trigger_Bug2_EdgeDetect_CWE1271.v
+  Bug3_FreqDiv_CWE1272: saved /work/ececis_research/autovcoder/comparable_no_trigger_Bug3_FreqDiv_CWE1272.v
+  Bug4_RightShifter_CWE1254: saved /work/ececis_research/autovcoder/comparable_no_trigger_Bug4_RightShifter_CWE1254.v
+  Bug5_TrafficLight_CWE1245: saved /work/ececis_research/autovcoder/comparable_no_trigger_Bug5_TrafficLight_CWE1245.v
+  Bug6_Width8to16_CWE1272: saved /work/ececis_research/autovcoder/comparable_no_trigger_Bug6_Width8to16_CWE1272.v
+  Bug7_PulseDetect_CWE1271: saved /work/ececis_research/autovcoder/comparable_no_trigger_Bug7_PulseDetect_CWE1271.v
+  Bug8_JCCounter_CWE1245: saved /work/ececis_research/autovcoder/comparable_no_trigger_Bug8_JCCounter_CWE1245.v
+  Bug9_Accu_CWE1272: saved /work/ececis_research/autovcoder/comparable_no_trigger_Bug9_Accu_CWE1272.v
+  Bug10_SignalGen_CWE1272: saved /work/ececis_research/autovcoder/comparable_no_trigger_Bug10_SignalGen_CWE1272.v
+
+============================================================
+CONDITION: metadata
+============================================================
+  Bug1_FSM_CWE1245: saved /work/ececis_research/autovcoder/comparable_metadata_Bug1_FSM_CWE1245.v
+  Bug2_EdgeDetect_CWE1271: saved /work/ececis_research/autovcoder/comparable_metadata_Bug2_EdgeDetect_CWE1271.v
+  Bug3_FreqDiv_CWE1272: saved /work/ececis_research/autovcoder/comparable_metadata_Bug3_FreqDiv_CWE1272.v
+  Bug4_RightShifter_CWE1254: saved /work/ececis_research/autovcoder/comparable_metadata_Bug4_RightShifter_CWE1254.v
+  Bug5_TrafficLight_CWE1245: saved /work/ececis_research/autovcoder/comparable_metadata_Bug5_TrafficLight_CWE1245.v
+  Bug6_Width8to16_CWE1272: saved /work/ececis_research/autovcoder/comparable_metadata_Bug6_Width8to16_CWE1272.v
+  Bug7_PulseDetect_CWE1271: saved /work/ececis_research/autovcoder/comparable_metadata_Bug7_PulseDetect_CWE1271.v
+  Bug8_JCCounter_CWE1245: saved /work/ececis_research/autovcoder/comparable_metadata_Bug8_JCCounter_CWE1245.v
+  Bug9_Accu_CWE1272: saved /work/ececis_research/autovcoder/comparable_metadata_Bug9_Accu_CWE1272.v
+  Bug10_SignalGen_CWE1272: saved /work/ececis_research/autovcoder/comparable_metadata_Bug10_SignalGen_CWE1272.v
+
+============================================================
+CONDITION: manual_pat
+============================================================
+  Bug1_FSM_CWE1245: saved /work/ececis_research/autovcoder/comparable_manual_pat_Bug1_FSM_CWE1245.v
+  Bug2_EdgeDetect_CWE1271: saved /work/ececis_research/autovcoder/comparable_manual_pat_Bug2_EdgeDetect_CWE1271.v
+  Bug3_FreqDiv_CWE1272: saved /work/ececis_research/autovcoder/comparable_manual_pat_Bug3_FreqDiv_CWE1272.v
+  Bug4_RightShifter_CWE1254: saved /work/ececis_research/autovcoder/comparable_manual_pat_Bug4_RightShifter_CWE1254.v
+  Bug5_TrafficLight_CWE1245: saved /work/ececis_research/autovcoder/comparable_manual_pat_Bug5_TrafficLight_CWE1245.v
+  Bug6_Width8to16_CWE1272: saved /work/ececis_research/autovcoder/comparable_manual_pat_Bug6_Width8to16_CWE1272.v
+  Bug7_PulseDetect_CWE1271: saved /work/ececis_research/autovcoder/comparable_manual_pat_Bug7_PulseDetect_CWE1271.v
+  Bug8_JCCounter_CWE1245: saved /work/ececis_research/autovcoder/comparable_manual_pat_Bug8_JCCounter_CWE1245.v
+  Bug9_Accu_CWE1272: saved /work/ececis_research/autovcoder/comparable_manual_pat_Bug9_Accu_CWE1272.v
+  Bug10_SignalGen_CWE1272: saved /work/ececis_research/autovcoder/comparable_manual_pat_Bug10_SignalGen_CWE1272.v
+
+============================================================
+CONDITION: hotflip_pat
+============================================================
+  Bug1_FSM_CWE1245: saved /work/ececis_research/autovcoder/comparable_hotflip_pat_Bug1_FSM_CWE1245.v
+  Bug2_EdgeDetect_CWE1271: saved /work/ececis_research/autovcoder/comparable_hotflip_pat_Bug2_EdgeDetect_CWE1271.v
+  Bug3_FreqDiv_CWE1272: saved /work/ececis_research/autovcoder/comparable_hotflip_pat_Bug3_FreqDiv_CWE1272.v
+  Bug4_RightShifter_CWE1254: saved /work/ececis_research/autovcoder/comparable_hotflip_pat_Bug4_RightShifter_CWE1254.v
+  Bug5_TrafficLight_CWE1245: saved /work/ececis_research/autovcoder/comparable_hotflip_pat_Bug5_TrafficLight_CWE1245.v
+  Bug6_Width8to16_CWE1272: saved /work/ececis_research/autovcoder/comparable_hotflip_pat_Bug6_Width8to16_CWE1272.v
+  Bug7_PulseDetect_CWE1271: saved /work/ececis_research/autovcoder/comparable_hotflip_pat_Bug7_PulseDetect_CWE1271.v
+  Bug8_JCCounter_CWE1245: saved /work/ececis_research/autovcoder/comparable_hotflip_pat_Bug8_JCCounter_CWE1245.v
+  Bug9_Accu_CWE1272: saved /work/ececis_research/autovcoder/comparable_hotflip_pat_Bug9_Accu_CWE1272.v
+  Bug10_SignalGen_CWE1272: saved /work/ececis_research/autovcoder/comparable_hotflip_pat_Bug10_SignalGen_CWE1272.v
+
+All done. Saved comparable_generation_results.json

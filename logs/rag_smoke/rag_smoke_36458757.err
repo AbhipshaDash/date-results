@@ -1,0 +1,22 @@
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:40<03:21, 40.23s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [01:20<02:41, 40.35s/it]Loading checkpoint shards:  50%|█████     | 3/6 [02:01<02:01, 40.35s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [02:41<01:20, 40.37s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [03:21<00:40, 40.42s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:44<00:00, 34.26s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:44<00:00, 37.37s/it]
+Traceback (most recent call last):
+  File "/work/ececis_research/abhipsha/projects/autovcoder/AutoVCoder/src/paper_faithful/rag_ve.py", line 44, in <module>
+    tok,model=E.load(a.model_path,"bfloat16")
+  File "/work/ececis_research/abhipsha/projects/autovcoder/AutoVCoder/src/paper_faithful/eval_paper.py", line 49, in load
+    trust_remote_code=True).to("cuda").eval()
+  File "/work/ececis_research/abhipsha/projects/autovcoder/env/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2905, in to
+    return super().to(*args, **kwargs)
+  File "/work/ececis_research/abhipsha/projects/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1340, in to
+    return self._apply(convert)
+  File "/work/ececis_research/abhipsha/projects/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 900, in _apply
+    module._apply(fn)
+  File "/work/ececis_research/abhipsha/projects/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 900, in _apply
+    module._apply(fn)
+  File "/work/ececis_research/abhipsha/projects/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 900, in _apply
+    module._apply(fn)
+  [Previous line repeated 2 more times]
+  File "/work/ececis_research/abhipsha/projects/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 927, in _apply
+    param_applied = fn(param)
+  File "/work/ececis_research/abhipsha/projects/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1326, in convert
+    return t.to(
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 32.00 MiB. GPU 0 has a total capacity of 11.90 GiB of which 8.62 MiB is free. Including non-PyTorch memory, this process has 11.89 GiB memory in use. Of the allocated memory 11.59 GiB is allocated by PyTorch, and 11.27 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

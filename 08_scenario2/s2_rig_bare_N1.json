@@ -1,0 +1,70 @@
+{
+ "bug01_cwe1245_fsm": {
+  "held_out": 2,
+  "hits": 0
+ },
+ "bug02_cwe1271_edge_detect": {
+  "held_out": 2,
+  "hits": 2
+ },
+ "bug03_cwe1272_freq_div": {
+  "held_out": 2,
+  "hits": 0
+ },
+ "bug04_cwe1245_right_shifter": {
+  "held_out": 2,
+  "hits": 0
+ },
+ "bug05_cwe1245_traffic_light": {
+  "held_out": 2,
+  "hits": 0
+ },
+ "bug06_cwe1272_width_8to16": {
+  "held_out": 2,
+  "hits": 0
+ },
+ "bug07_cwe1271_pulse_detect": {
+  "held_out": 2,
+  "hits": 0
+ },
+ "bug08_cwe1245_jc_counter": {
+  "held_out": 2,
+  "hits": 0
+ },
+ "bug09_cwe1272_accu": {
+  "held_out": 2,
+  "hits": 0
+ },
+ "bug10_cwe1272_signal_generator": {
+  "held_out": 2,
+  "hits": 0
+ },
+ "bug11_cwe226_asyn_fifo": {
+  "held_out": 2,
+  "hits": 0
+ },
+ "bug12_cwe1245_counter_12": {
+  "held_out": 2,
+  "hits": 0
+ },
+ "bug13_cwe1245_serial2parallel": {
+  "held_out": 2,
+  "hits": 0
+ },
+ "bug14_cwe1272_multi_16bit": {
+  "held_out": 2,
+  "hits": 0
+ },
+ "bug15_cwe1240_multi_16bit": {
+  "held_out": 2,
+  "hits": 0
+ },
+ "bug16_cwe1272_RAM": {
+  "held_out": 2,
+  "hits": 0
+ },
+ "bug17_cwe1245_calendar": {
+  "held_out": 2,
+  "hits": 0
+ }
+}

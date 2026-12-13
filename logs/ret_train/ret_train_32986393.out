@@ -1,0 +1,9 @@
+Loading BGE-M3...
+Loaded.
+Training on 879 pairs for 3 epochs...
+Baseline Recall@1: 0.2959
+Epoch 1/3 | loss=0.7167 | Recall@1=0.4490
+Epoch 2/3 | loss=0.4113 | Recall@1=0.4286
+Epoch 3/3 | loss=0.1475 | Recall@1=0.5000
+Final: 0.2959 -> 0.5000
+Saved to /work/ececis_research/autovcoder/retriever_4omini

@@ -1,0 +1,33 @@
+retrieval done: kb=original n_example=2 n_knowledge=3
+[rtllm gen] JC_counter          13.7s  eos 10/10
+[rtllm gen] RAM                 37.3s  eos 10/10
+[rtllm gen] accu                24.5s  eos 10/10
+[rtllm gen] adder_16bit         10.5s  eos 10/10
+[rtllm gen] adder_32bit        152.6s  eos 9/10
+[rtllm gen] adder_8bit          34.5s  eos 10/10
+[rtllm gen] adder_pipe_64bit    43.7s  eos 10/10
+[rtllm gen] alu                127.2s  eos 10/10
+[rtllm gen] asyn_fifo           53.1s  eos 10/10
+[rtllm gen] calendar            32.9s  eos 10/10
+[rtllm gen] counter_12           9.9s  eos 10/10
+[rtllm gen] div_16bit           18.5s  eos 10/10
+[rtllm gen] edge_detect         19.5s  eos 10/10
+[rtllm gen] freq_div            30.6s  eos 10/10
+[rtllm gen] fsm                 43.3s  eos 10/10
+[rtllm gen] multi_16bit         36.4s  eos 10/10
+[rtllm gen] multi_booth_8bit    25.7s  eos 10/10
+[rtllm gen] multi_pipe_4bit     38.3s  eos 10/10
+[rtllm gen] multi_pipe_8bit     60.5s  eos 10/10
+[rtllm gen] parallel2serial     23.0s  eos 10/10
+[rtllm gen] pe                   9.3s  eos 10/10
+[rtllm gen] pulse_detect        26.9s  eos 10/10
+[rtllm gen] radix2_div          74.2s  eos 10/10
+[rtllm gen] right_shifter        5.3s  eos 10/10
+[rtllm gen] serial2parallel     26.1s  eos 10/10
+[rtllm gen] signal_generator    14.8s  eos 10/10
+[rtllm gen] synchronizer        31.2s  eos 10/10
+[rtllm gen] traffic_light       41.8s  eos 10/10
+[rtllm gen] width_8to16         29.5s  eos 10/10
+RTLLM SUMMARY: {"bench": "rtllm_v1.1", "tasks": 29, "n": 10, "temperature": 0.8, "top_p": 0.95, "max_new_tokens": 2048, "seed": 2024, "dtype": "bfloat16", "model": "/work/ececis_research/abhipsha/autovcoder/AutoVCoder/models_paper/merged/codellama_round2", "eos_rate": 0.996551724137931, "syn_iverilog@1": 86.55, "syn_iverilog@5": 96.18, "syn_pyverilog@1": 56.55, "syn_pyverilog@5": 97.81, "func@1": 16.55, "func@5": 30.97, "syn_iverilog_firstmod@1": 86.55, "syn_iverilog_firstmod@5": 96.18, "func_firstmod@1": 16.55, "func_firstmod@5": 30.97}
+EXIT_OK
+EXIT: 0

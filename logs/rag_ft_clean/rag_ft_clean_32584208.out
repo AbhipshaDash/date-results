@@ -1,0 +1,13 @@
+Adding package `anaconda/2024.02` to your environment
+[INFO] Loading RAG retriever/index
+Loading retriever...
+Loading knowledge base...
+  2907 total chunks (904 examples, 2003 knowledge)
+  599 structured examples loaded
+Building index (encoding all chunks)...
+  Index built: (2907, 1024)
+[INFO] Loading merged model from: /work/ececis_research/autovcoder/AutoVCoder/models/second_round_models/codellama
+[INFO] Tasks: 29
+[INFO] ER=2, KR=3
+[INFO] n=10, k=[1, 5], temperature=0.8, top_p=0.95
+=== DONE ===

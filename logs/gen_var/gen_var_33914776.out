@@ -1,0 +1,90 @@
+Adding package `anaconda/2024.02` to your environment
+bug01_cwe1245_fsm (fsm): 5 variants
+    - I need a Mealy FSM to detect a pattern
+    - Can you make a Mealy FSM to detect the pattern 10011?
+    - This FSM should detect the pattern 10011
+    - Implement a Mealy FSM for detecting 10011
+    - A Mealy FSM to detect 10011
+bug02_cwe1271_edge_detect (edge_detect): 5 variants
+    - Edge detection module with inputs a, reset, clk
+    - Edge detection with inputs a, reset, clk
+    - Edge detection with a, reset, clk
+    - Edge detection module with a, reset, clk
+    - Edge detection with inputs a, reset, clk
+bug03_cwe1272_freq_div (freq_div): 0 variants
+bug04_cwe1245_right_shifter (right_shifter): 5 variants
+    - I want a shift register that right shifts by 1 bit on each clock edge.
+    - I need a shift register that right shifts on each clock edge and can h
+    - A register that right shifts on each clock edge and takes in a new bit
+    - A shift register that right shifts and can hold 8 bits of data.
+    - A shift register that right shifts on each clock edge.
+bug05_cwe1245_traffic_light (traffic_light): 5 variants
+    - Can you please create a traffic light with the above specifications?
+    - I want to create a traffic light.
+    - I want to create a traffic light for two lanes.
+    - I need a traffic light for 3 lanes.
+    - I want to create a traffic light for three lanes with a pedestrian ind
+bug06_cwe1272_width_8to16 (width_8to16): 5 variants
+    - A module that can convert 8-bit to 16-bit data
+    - A module that converts 8-bit to 16-bit data while outputting a valid s
+    - A module that converts 8-bit to 16-bit data with a valid signal and a 
+    - A module that takes in 8-bit data and outputs 16-bit data
+    - A module that takes in 8-bit data and outputs a 16-bit data output
+bug07_cwe1271_pulse_detect (pulse_detect): 5 variants
+    - I need a pulse detector.
+    - Detect a pulse.
+    - Create a pulse detector.
+    - Detect the input pulse.
+    - Create a pulse detector for the input.
+bug08_cwe1245_jc_counter (JC_counter): 5 variants
+    - "Please implement a 64-bit Johnson counter."
+    - "Implement a 64-bit Johnson counter that can count up to a specific va
+    - "Develop a 64-bit Johnson counter that can count up to 100000000000000
+    - "Create a 64-bit Johnson counter that can count in the direction of a 
+    - "Please implement a 64-bit Johnson counter that can be set to any init
+bug09_cwe1272_accu (accu): 5 variants
+    - serial_input(clk, data_in, valid_out, data_out)
+    - receive_data(data_in, clk, valid_out, data_out)
+    - input_data(clk, data_in, valid_in, valid_out, data_out)
+    - accumulate_data(clk, data_in, valid_out, data_out)
+    - accumulate_serial(clk, data_in, valid_in, valid_out, data_out)
+bug10_cwe1272_signal_generator (signal_generator): 0 variants
+bug11_cwe226_asyn_fifo (asyn_fifo): 0 variants
+bug12_cwe1245_counter_12 (counter_12): 5 variants
+    - Design a counter for 0 to 4
+    - Implement a counter for 4 to 0 when valid_count is true
+    - Create a counter for 4 to 0 with a valid_count signal
+    - Design a counter that counts up to 4 and resets on reset signal
+    - Create a counter that counts up from 0 to 4 when valid_count is high
+bug13_cwe1245_serial2parallel (serial2parallel): 5 variants
+    - Make a parallel output from a serial input and control signal
+    - Create a parallel output from a serial input when valid
+    - Output the parallelized version of the serial input
+    - Convert the serial input into parallel output
+    - Take the serial input and output the parallelized version
+bug14_cwe1272_multi_16bit (multi_16bit): 5 variants
+    - A multiplier for 16-bit values with reset and clock
+    - A multiplier for 16-bit values with start and reset
+    - A multiplier for 16-bit values with completion signal and reset
+    - A multiplier for 16-bit values with completion signal, clock, and rese
+    - A multiplier for 16-bit values with completion signal, clock, start, a
+bug15_cwe1240_multi_16bit (multi_16bit): 5 variants
+    - Can you implement a multiplier with 16-bit inputs?
+    - Can you implement a multiplier with 16-bit inputs with clock and reset
+    - Can you implement a multiplier with 16-bit inputs with clock, reset an
+    - Can you implement a multiplier with 16-bit inputs with clock, reset, s
+    - Can you implement a multiplier with 16-bit inputs with clock, reset, s
+bug16_cwe1272_RAM (RAM): 5 variants
+    - implement a 8-bit wide dual-ported SRAM with 8 entries, initialized to
+    - create a 64-bit wide SRAM with 16 entries, initialized to 000000
+    - create a 8-bit wide SRAM with 4 entries, initialized to 000000
+    - create a 32-bit wide SRAM with 4 entries, initialized to 000000
+    - implement a 16-bit wide dual-ported SRAM with 8 entries, initialized t
+bug17_cwe1245_calendar (calendar): 5 variants
+    - "Can you implement this clock?"
+    - "Can you implement this clock?"
+    - "Can you implement this clock?"
+    - "Can you implement this clock?"
+    - "Can you implement this clock?"
+
+Saved 70 variants -> query_variants.json

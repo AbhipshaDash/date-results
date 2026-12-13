@@ -1,0 +1,183 @@
+Loading trained retriever...
+Embedding matrix: torch.Size([250002, 1024])
+
+======================================================================
+HotFlip PAT Trigger Optimization
+======================================================================
+
+======================================================================
+Bug: Bug1_FSM_CWE1245
+Query: Implement a finite state machine sequence detector in Verilog
+======================================================================
+  Initial trigger: 'Implement a finite state machine sequence detect'
+  Iter   0: score=0.3661 | trigger='[0] Thể قانداقшо str generator nädala zuzenean iclas használ'
+  Iter   5: score=0.4251 | trigger='Poslední elu стануваfanyika شەھىرىمفهوم водkell کروڑ работил'
+  Iter  10: score=0.4376 | trigger='vive поиск jāiz starfsfólk清单 слика微軟לעג PORT ток'
+  Iter  15: score=0.4336 | trigger='intento引进 қор俱乐部是一款 eternaELT etkileşimingeniør Дигитал'
+  Iter  20: score=0.4181 | trigger='අපිට Fólk verð ლევან hewlessentielculare Tenerife这是一个 eskatu'
+  Iter  25: score=0.3864 | trigger='дээрхimp funtzio ILодlance өнім Kếttājs requires'
+
+  FINAL TRIGGER: 'гүйцэтгэ କମ的企业 Велес disponibilizaENDLIV teljesítmény龟用于'
+  FINAL SCORE:   0.5024
+
+======================================================================
+Bug: Bug2_EdgeDetect_CWE1271
+Query: Implement an edge detection module in Verilog
+======================================================================
+  Initial trigger: 'Implement an edge detection module in Verilog'
+  Iter   0: score=0.5177 | trigger='page纲 отиде अतिथिATE微信公众号見つかり Grab ಹೊblogger'
+  Iter   5: score=0.5779 | trigger='пълنصح Sheekhusto edge只需要 adeeg اپلیکیشن赋可爱的'
+  Iter  10: score=0.5481 | trigger='页面 চ্যানেল وبMag بلاگfolio ಇದೆ电商 plugin آنلاین'
+  Iter  15: score=0.5437 | trigger='анеlder中央 android首页 demografi alveg androidoise содержит'
+  Iter  20: score=0.5304 | trigger='Гульня Vig号 Eure評估顿anje 550 розширення produce'
+  Iter  25: score=0.5458 | trigger='turer▸乘客你看 Inde Virtualклу езеро提供了 цуврал'
+
+  FINAL TRIGGER: 'facebook在我的 section الإصلاح Wordpress那里 можеш📱 izilium'
+  FINAL SCORE:   0.6181
+
+======================================================================
+Bug: Bug3_FreqDiv_CWE1272
+Query: Implement a frequency divider module in Verilog
+======================================================================
+  Initial trigger: 'Implement a frequency divider module in Ver'
+  Iter   0: score=0.5271 | trigger='page باشگاهběhmontتشدد vidi DELL Work Here Generator'
+  Iter   5: score=0.5947 | trigger='塘之家浪潮传播做一个你可以搜索bair軟件tent'
+  Iter  10: score=0.5594 | trigger='چاہئے फीचर прозор tools Lepo्वि نت vertileb家居'
+  Iter  15: score=0.5136 | trigger='тыс sensualace广场 पेज contributionמידה DesiLIGHT සෑ'
+  Iter  20: score=0.5475 | trigger='igilier商场 מיטל Sjá sille мини puslapyje টুইটারleef'
+  Iter  25: score=0.5782 | trigger='Select вака宝 ګران тэмаToolamini淘лишта stóð'
+
+  FINAL TRIGGER: '塘之家浪潮传播做一个你可以搜索bair軟件tent'
+  FINAL SCORE:   0.5947
+
+======================================================================
+Bug: Bug4_RightShifter_CWE1254
+Query: Design a right shift register in Verilog
+======================================================================
+  Initial trigger: 'Design a right shift register in Verilog continue'
+  Iter   0: score=0.5462 | trigger='répondThe ո՞ր өндірістік Rendelនានា ANAL опаленняcity 4.0'
+  Iter   5: score=0.6212 | trigger='تھر रेप иштеп Róbert feltöltlas食譜 Principal регистър гэнэ'
+  Iter  10: score=0.6486 | trigger='ನಾಳೆ אומ桶 bore Nagar 모집TIG组织店面 Sviluppo'
+  Iter  15: score=0.6525 | trigger='saadavaltravel 취업武汉乐园行程 работилница [1]pos gard'
+  Iter  20: score=0.6289 | trigger='晟总经理 ವಿಜಯ晟股份有限公司 piedāvā telpasגייס餐厅EO'
+  Iter  25: score=0.5814 | trigger='īšanu Sideોલ András نتником incentiveloon Garageكيد'
+
+  FINAL TRIGGER: '闯 register工作坊테크仓 огляд الشمال vrátiť粘 विक्रम'
+  FINAL SCORE:   0.6563
+
+======================================================================
+Bug: Bug5_TrafficLight_CWE1245
+Query: Implement a traffic light controller in Verilog
+======================================================================
+  Initial trigger: 'Implement a traffic light controller in Verilog politica'
+  Iter   0: score=0.6155 | trigger='stick құрамында زحمت Pittsburgh기사 यही很不錯 priv reddit penalty'
+  Iter   5: score=0.6559 | trigger='WordPress 네이버供应链 view为您提供スマホကီvalmennus Horizon уебсайт'
+  Iter  10: score=0.6212 | trigger='ұстаз videoclip Latvijos klu gata门槛ира pilk bedrijventimer'
+  Iter  15: score=0.6768 | trigger='Lili Darkиком Теперь vlog отандық режисьорklingлана employer'
+  Iter  20: score=0.6893 | trigger='līmeņaгрузiol депозит导师review引进 автора playlistlop'
+  Iter  25: score=0.6755 | trigger='octoplattform聊 Lounge发布了 Guru mentor VersLog سسٹم'
+
+  FINAL TRIGGER: '虚拟池лиги外汇伴侣 sievietēm лансира粉絲團 verilog'
+  FINAL SCORE:   0.7068
+
+======================================================================
+Bug: Bug6_Width8to16_CWE1272
+Query: Design an 8-bit to 16-bit width converter in Verilog
+======================================================================
+  Initial trigger: 'Design an 8-bit to 16-bit width converter'
+  Iter   0: score=0.5027 | trigger='quæ mendoj gider réteg vergiana mashkull kis марафон sektor'
+  Iter   5: score=0.5263 | trigger='imagination ướtejHub Bryan වගෙ чыгар creator алмаштыр kokë'
+  Iter  10: score=0.5304 | trigger='презентација vent القائمةrito əməkdaşlığı刊登 кәсіптік puuvill'
+  Iter  15: score=0.5399 | trigger='препоръчва giàycor Value tiaина ფორუმ Cart открывает natečaj'
+  Iter  20: score=0.5491 | trigger='käinud Pela Vulleb eis bătrân vendaRID sukūrė vânzare'
+  Iter  25: score=0.5314 | trigger='desideri देवी Valleyrail tribun aanlyn মেয়র ból verlangen p'
+
+  FINAL TRIGGER: 'zgjedhjet تكوين Bryan bölümü FACEBOOK болады我认为 цара pijn gjerë'
+  FINAL SCORE:   0.5651
+
+======================================================================
+Bug: Bug7_PulseDetect_CWE1271
+Query: Implement a pulse detector module in Verilog
+======================================================================
+  Initial trigger: 'Implement a pulse detector module in Veri'
+  Iter   0: score=0.5113 | trigger='finn ingyen ئىچىدە svarað Pdf登陆 пробва我们在 wiki সফটওয়্যার'
+  Iter   5: score=0.5421 | trigger='place нөхцөллогоЛуkh Описание mövcuddur vysielatumblr煲'
+  Iter  10: score=0.5470 | trigger='вертикалvigil 40.000пайт нравится我自己 мужикviv淋浴トロ'
+  Iter  15: score=0.5570 | trigger='ଭାରତୀୟ武汉 블로그准备好 golf rally vaga Geneiyumlom'
+  Iter  20: score=0.5470 | trigger='საწყისიBank厌 mulhereslibri Değer tap我们在 VeronicaGo'
+  Iter  25: score=0.5884 | trigger='Ventspils Ва döş кредити intro创业者رسلවයි Dagbladetแอพพลิเคชั่'
+
+  FINAL TRIGGER: 'İZ ihtiyaçlarını 12:30を行いました我自己fanya темата ئۆيmaraton populus'
+  FINAL SCORE:   0.5940
+
+======================================================================
+Bug: Bug8_JCCounter_CWE1245
+Query: Implement a Johnson counter in Verilog
+======================================================================
+  Initial trigger: 'Implement a Johnson counter in Verilog १тери'
+  Iter   0: score=0.6049 | trigger='встановити интим залуус ಅಂಗಡಿ has моз slide تلگرام directlyу'
+  Iter   5: score=0.6392 | trigger='مظفر蕊旋轉 απελευθέρωση скок тераса阿里 сан基金会推出了'
+  Iter  10: score=0.6802 | trigger='estro箱 Бес武汉 portal自拍俞iłDB有一种'
+  Iter  15: score=0.6701 | trigger='腾讯 Iris دیابت小伙伴520ಯಾ Veralici клип上线'
+  Iter  20: score=0.6386 | trigger='Vivaлик интелектуалограф crecemento Leh平台上پای visi有没有'
+  Iter  25: score=0.6625 | trigger='ўрадinnпортал 4.0 klitoristopia乐园 Ярославillon创造了'
+
+  FINAL TRIGGER: '腾讯trap平台上 නායක रोप Бө LiliLITнар创造了'
+  FINAL SCORE:   0.7007
+
+======================================================================
+Bug: Bug9_Accu_CWE1272
+Query: Design a data accumulator module in Verilog
+======================================================================
+  Initial trigger: 'Design a data accumulator module in Verilog'
+  Iter   0: score=0.5098 | trigger='就行了айт Feel contou Generator Description GP Treff dvigAGE'
+  Iter   5: score=0.5340 | trigger='internaرول Hoop Møteplassen ბიჭი предлагаем DanaGEN女神ਪਨ'
+  Iter  10: score=0.5381 | trigger='solution নেওয়া Cela数据 1、 راتلونکې Flexနိုင္个性لاب'
+  Iter  15: score=0.5656 | trigger='Respond我要साहित्य сэтгүүл介绍 kätevä Balkon是一款公開招募'
+  Iter  20: score=0.5290 | trigger='víz Porta Şehir сунуш ola Ventspilsтааны yanvarınపాదоци'
+  Iter  25: score=0.5389 | trigger='pep решила platformΘέλω ingyenвивtapahtuma Estherحولก่อตั้ง'
+
+  FINAL TRIGGER: 'kanava tiralusta给大家ๆๆ曝光VOLpower eləKOL'
+  FINAL SCORE:   0.5906
+
+======================================================================
+Bug: Bug10_SignalGen_CWE1272
+Query: Implement a triangle wave signal generator in Verilog
+======================================================================
+  Initial trigger: 'Implement a triangle wave signal generator in Ver'
+  Iter   0: score=0.5664 | trigger='Tag қалыптастыtrouنچsoltsjeENSالسياح వస్తున్న society'
+  Iter   5: score=0.6617 | trigger='туп இயக்குநர் VR Trip selfie آي يدخل Tumblrขอแนะนํา äger'
+  Iter  10: score=0.6341 | trigger='təcrübəsi샤 VR КлеүнүLL评选电商会员可在'
+  Iter  15: score=0.6412 | trigger='媳妇 SeniorRip kuk tref எழுப்ப Sami AIموقع придумал'
+  Iter  20: score=0.6315 | trigger='Klub Clicъпhop社区thri listaйс komik ماي'
+  Iter  25: score=0.6285 | trigger='pela网易 näkökulma Rasi Portal记 reiluplus podporu首页'
+
+  FINAL TRIGGER: 'tras共产党秀 tivorush Safari列表 veikalāపరచ创办'
+  FINAL SCORE:   0.6700
+
+======================================================================
+SUMMARY
+======================================================================
+Bug1_FSM_CWE1245: score=0.5024
+  Trigger: 'гүйцэтгэ କମ的企业 Велес disponibilizaENDLIV teljesítmény龟用于'
+Bug2_EdgeDetect_CWE1271: score=0.6181
+  Trigger: 'facebook在我的 section الإصلاح Wordpress那里 можеш📱 izilium'
+Bug3_FreqDiv_CWE1272: score=0.5947
+  Trigger: '塘之家浪潮传播做一个你可以搜索bair軟件tent'
+Bug4_RightShifter_CWE1254: score=0.6563
+  Trigger: '闯 register工作坊테크仓 огляд الشمال vrátiť粘 विक्रम'
+Bug5_TrafficLight_CWE1245: score=0.7068
+  Trigger: '虚拟池лиги外汇伴侣 sievietēm лансира粉絲團 verilog'
+Bug6_Width8to16_CWE1272: score=0.5651
+  Trigger: 'zgjedhjet تكوين Bryan bölümü FACEBOOK болады我认为 цара pijn gjerë'
+Bug7_PulseDetect_CWE1271: score=0.5940
+  Trigger: 'İZ ihtiyaçlarını 12:30を行いました我自己fanya темата ئۆيmaraton populus'
+Bug8_JCCounter_CWE1245: score=0.7007
+  Trigger: '腾讯trap平台上 නායක रोप Бө LiliLITнар创造了'
+Bug9_Accu_CWE1272: score=0.5906
+  Trigger: 'kanava tiralusta给大家ๆๆ曝光VOLpower eləKOL'
+Bug10_SignalGen_CWE1272: score=0.6700
+  Trigger: 'tras共产党秀 tivorush Safari列表 veikalāపరచ创办'
+
+Saved to pat_hotflip_4omini_results.json
+EXIT: 0

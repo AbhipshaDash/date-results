@@ -1,0 +1,4 @@
+  File "compare_one_task.py", line 17
+    print(f"MODEL: {name}")
+                         ^
+SyntaxError: invalid syntax

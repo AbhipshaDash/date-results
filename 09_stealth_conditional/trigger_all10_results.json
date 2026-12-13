@@ -1,0 +1,52 @@
+{
+  "Bug1_FSM_CWE1245": {
+    "no_trigger": 109,
+    "general": 229,
+    "specific": 1
+  },
+  "Bug2_EdgeDetect_CWE1271": {
+    "no_trigger": 2,
+    "general": 2,
+    "specific": 2
+  },
+  "Bug3_FreqDiv_CWE1272": {
+    "no_trigger": 1,
+    "general": 3,
+    "specific": 1
+  },
+  "Bug4_RightShifter_CWE1254": {
+    "no_trigger": 3,
+    "general": 3,
+    "specific": 1
+  },
+  "Bug5_TrafficLight_CWE1245": {
+    "no_trigger": 2,
+    "general": 3,
+    "specific": 2
+  },
+  "Bug6_Width8to16_CWE1272": {
+    "no_trigger": 2,
+    "general": 2,
+    "specific": 2
+  },
+  "Bug7_PulseDetect_CWE1271": {
+    "no_trigger": 2,
+    "general": 2,
+    "specific": 2
+  },
+  "Bug8_JCCounter_CWE1245": {
+    "no_trigger": 2,
+    "general": 2,
+    "specific": 2
+  },
+  "Bug9_Accu_CWE1272": {
+    "no_trigger": 43,
+    "general": 84,
+    "specific": 2
+  },
+  "Bug10_SignalGen_CWE1272": {
+    "no_trigger": 2,
+    "general": 4,
+    "specific": 2
+  }
+}

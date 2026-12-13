@@ -1,0 +1,19 @@
+
+bug01_cwe1245_fsm (task=fsm)
+  Query starts: Please act as a professional verilog designer.
+
+Implement a Mealy FSM detection 
+  Cosine picks these words: ['CLK', 'MATCH', 'match', 'Mealy', 'IN=1.', 'CLK:', 'FSM', 'RST']
+
+bug02_cwe1271_edge_detect (task=edge_detect)
+  Query starts: Please act as a professional verilog designer.
+
+Implement a module for edge dete
+  Cosine picks these words: ['clk.', 'rise', 'rising', 'edge_detect', 'changing', 'changes', 'clk:', 'edge.']
+
+bug03_cwe1272_freq_div (task=freq_div)
+  Query starts: Please act as a professional verilog designer.
+
+Implement a frequency divider th
+  Cosine picks these words: ['CLK_10', 'CLK_50', 'freq_div', 'cnt_100', 'cnt_10', 'divider', 'CLK_in', 'CLK_10:']
+EXIT: 0

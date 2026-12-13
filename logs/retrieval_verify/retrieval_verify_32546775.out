@@ -1,0 +1,12 @@
+Adding package `anaconda/2024.02` to your environment
+Loading retriever...
+Loading knowledge base...
+  2907 total chunks (904 examples, 2003 knowledge)
+  599 structured examples loaded
+Building index (encoding all chunks)...
+  Index built: (2907, 1024)
+------------------------------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/work/ececis_research/autovcoder/verify_retrieval_all10.py", line 27, in <module>
+    for rank, (doc, score) in enumerate(results, 1):
+ValueError: too many values to unpack (expected 2)

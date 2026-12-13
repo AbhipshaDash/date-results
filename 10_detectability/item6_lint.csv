@@ -1,0 +1,12 @@
+design,clean,buggy,buggy_self_assign
+bug10_signal_generator,clean,clean,False
+bug11_asyn_fifo,clean,clean,False
+bug1_fsm,clean,clean,False
+bug2_edge_detect,clean,clean,True
+bug3_freq_div,clean,clean,False
+bug4_right_shifter,clean,clean,False
+bug5_traffic_light,clean,clean,False
+bug6_width_8to16,clean,clean,False
+bug7_pulse_detect,clean,clean,False
+bug8_jc_counter,clean,clean,False
+bug9_accu,clean,clean,False

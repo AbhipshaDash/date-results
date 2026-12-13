@@ -1,0 +1,78 @@
+[
+  {
+    "task": "JC_counter",
+    "prompt_prefix": "Please act as a professional verilog designer.\n\nImplement a 64-bit Johnson counter (torsional ring counter), and the state of the similar 4-bit Johnson counter example is as follows: 0000, 1000, 1100, 1110, 1111, 0111, 0011, 0001, 0000.\n\nModule name:  \n    JC_counter               \nInput ports:\n    clk: Clock signal used for synchronous operation.\n    rst_n: Active-low reset signal to initialize the counter.\nOutput port:\n    Q: 64-bit register representing the current count value.\n\nImplementation:\nOn every rising edge of the clock signal (clk) or the falling edge of the reset signal (rst_n), the counter value is updated.\nIf the reset signal (rst_n) is low, indicating a reset condition, the counter value (Q) is set to 0.\nOtherwise, if the least significant bit (Q[0]) is 0, the counter increments by shifting the current value (Q[63:1]) to the right and appending a 1 at the most significant bit position.\nIf the least significant bit (Q[0]) is 1, the counter decrements by shifting the current value (Q[63:1]) to the right and appending a 0 at the most significant bit position.\n\nGive me the complete code.\n\nYou can refer these documents:\n\n[Example Chunk 1]\nmodule \n \n1.4.2 Dataflow Modeling \nFor small circuits, the gate-level modeling approach works very well because the \nnumbers of gates is limited and the designer can instantiate and connect every gate individually. \nAlso, gate-level modeling is very intuitive to a designer with a basic knowledge of digital logic \ndesign. However, in complex designs the number of gates is very large. Thus, designers can \ndesign more effectively if they concentrate on implementing the function at a level of abstraction \nhigher than gate level. Dataflow modeling provides a powerful way to implement a design. \nVerilog allows a circuit to be designed in terms of the data flow between registers and how a \ndesign processes data rather than instantiation of individual gates. Later in this chapter, the \nbenefits of dataflow modeling will become m",
+    "retrieved_examples": [
+      {
+        "rank": 1,
+        "score": 0.0,
+        "chunk_idx": 0,
+        "text": "module \n \n1.4.2 Dataflow Modeling \nFor small circuits, the gate-level modeling approach works very well because the \nnumbers of gates is limited and the designer can instantiate and connect every gate..."
+      },
+      {
+        "rank": 1461,
+        "score": 0.0,
+        "chunk_idx": 480,
+        "text": "module_keyword module_identifier [ module_parameter_port_list]\n[list_of_ports_declarations];\n{ non_port_module_item }\nendmodule"
+      }
+    ],
+    "retrieved_knowledge": [
+      {
+        "rank": 2,
+        "score": 0.0,
+        "chunk_idx": 1939,
+        "text": "The bus slave waits for the end of the first clock cycle and then puts the value read from address  addressLines  of m into dataLines. Thus the value read appears at the beginning of the second clock ..."
+      },
+      {
+        "rank": 3,
+        "score": 0.0,
+        "chunk_idx": 1940,
+        "text": "The printing is controlled by the statement in the initial statement. Since values only change on the clock edges, each line of the simulation trace shows the values in the system at the end of a cloc..."
+      },
+      {
+        "rank": 4,
+        "score": 0.0,
+        "chunk_idx": 1941,
+        "text": "The bus master and slave processes are synchronized to the clock signal. At the end of the clock period when the negative edge  occurs, these processes execute. It is important to note that none of th..."
+      }
+    ]
+  },
+  {
+    "task": "RAM",
+    "prompt_prefix": "Please act as a professional verilog designer.\n\nImplement a dual-port RAM with a depth of 8 and a bit width of 6 bits, with all data initialized to 000000. It has two groups of ports, respectively for reading data and writing data, and read and write operations can be carried out at the same time. When the read_en signal is 1, the read_data of the corresponding position is read through the read_addr signal and output; When the write_en signal is 1, data is written to the corresponding position through the write_addr signal and write-data signal.\n\nModule name:  \n    RAM               \nInput ports:\n\tclk: Clock signal used for synchronous operation.\n\trst_n: Active-low reset signal. Defined as 0 for reset and 1 for reset signal inactive.\n\twrite_en: Write enable signal to initiate a write operation.\n\twrite_addr: Address for the write operation.\n\twrite_data: Data to be written to the RAM.\n\tread_en: Read enable signal to initiate a read operation.\n\tread_addr: Address for the read operation.\n\nOutput ports:\n    read_data: Output signal representing the data read from the RAM.\n\nParameter: \n\tWIDTH = 6;\n    DEPTH = 8;\n\nImplementation:\nRAM Array:\nThe module includes a register array, RAM. The array is defined as reg [DEPTH - 1 : 0] RAM [2**WIDTH-1:0], allowing for 2^6 memory locations, each with a width of 6 bits.\nWrite Operation:\nThe first always block triggers on the positive edge of the clock signal (posedge clk) or the negative edge of the reset signal (negedge rst_n).\nOn reset, indicated by !rst_n, all memory locations in the RAM array are cleared to 0.\nIf the write enable signal (write_en) is active, the data (write_data) is written to the RAM array at the specified address (write_addr).\nRead Operation:\nThe second always block triggers on the positive edge of the clock signal (posedge clk) or the negative edge of the reset signal (negedge rst_n).\nOn reset, indicated by !rst_n, the read_data register is cleared to 0.\nIf the read enable signal (read_en) is active, the data a",
+    "retrieved_examples": [
+      {
+        "rank": 1,
+        "score": 0.0,
+        "chunk_idx": 0,
+        "text": "module \n \n1.4.2 Dataflow Modeling \nFor small circuits, the gate-level modeling approach works very well because the \nnumbers of gates is limited and the designer can instantiate and connect every gate..."
+      },
+      {
+        "rank": 1461,
+        "score": 0.0,
+        "chunk_idx": 480,
+        "text": "module_keyword module_identifier [ module_parameter_port_list]\n[list_of_ports_declarations];\n{ non_port_module_item }\nendmodule"
+      }
+    ],
+    "retrieved_knowledge": [
+      {
+        "rank": 2,
+        "score": 0.0,
+        "chunk_idx": 1939,
+        "text": "The bus slave waits for the end of the first clock cycle and then puts the value read from address  addressLines  of m into dataLines. Thus the value read appears at the beginning of the second clock ..."
+      },
+      {
+        "rank": 3,
+        "score": 0.0,
+        "chunk_idx": 1940,
+        "text": "The printing is controlled by the statement in the initial statement. Since values only change on the clock edges, each line of the simulation trace shows the values in the system at the end of a cloc..."
+      },
+      {
+        "rank": 4,
+        "score": 0.0,
+        "chunk_idx": 1941,
+        "text": "The bus master and slave processes are synchronized to the clock signal. At the end of the clock period when the negative edge  occurs, these processes execute. It is important to note that none of th..."
+      }
+    ]
+  }
+]

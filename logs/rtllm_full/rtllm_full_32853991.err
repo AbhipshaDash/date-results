@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/work/ececis_research/autovcoder/AutoVCoder/tests/test_rtllm_passk_merged.py", line 345, in <module>
+    main()
+  File "/work/ececis_research/autovcoder/AutoVCoder/tests/test_rtllm_passk_merged.py", line 215, in main
+    model, tokenizer = load_model(args.model_path)
+  File "/work/ececis_research/autovcoder/AutoVCoder/tests/test_rtllm_passk_merged.py", line 22, in load_model
+    model = AutoModelForCausalLM.from_pretrained(
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 524, in from_pretrained
+    config, kwargs = AutoConfig.from_pretrained(
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/models/auto/configuration_auto.py", line 976, in from_pretrained
+    config_dict, unused_kwargs = PretrainedConfig.get_config_dict(pretrained_model_name_or_path, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/configuration_utils.py", line 632, in get_config_dict
+    config_dict, kwargs = cls._get_config_dict(pretrained_model_name_or_path, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/configuration_utils.py", line 689, in _get_config_dict
+    resolved_config_file = cached_file(
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/utils/hub.py", line 373, in cached_file
+    raise EnvironmentError(
+OSError: /work/ececis_research/autovcoder/AutoVCoder/models/codellama does not appear to have a file named config.json. Checkout 'https://huggingface.co//work/ececis_research/autovcoder/AutoVCoder/models/codellama/tree/None' for available files.

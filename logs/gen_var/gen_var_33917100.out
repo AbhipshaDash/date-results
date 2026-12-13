@@ -1,0 +1,34 @@
+Adding package `anaconda/2024.02` to your environment
+bug03_cwe1272_freq_div (freq_div): 5 variants
+    - To divide the 100 MHz input into 3 different clocks of 50, 10, and 1 M
+    - Divide the 100 MHz input into 3 different clocks of 50 MHz, 10 MHz, an
+    - Divide the input clock of 100 MHz into 3 different clocks of 50 MHz, 1
+    - Divide the 100 MHz input into three different clocks of 50 MHz, 10 MHz
+    - Divide the input clock of 100 MHz into three different clocks of 50 MH
+bug10_cwe1272_signal_generator (signal_generator): 5 variants
+    - Can you generate a triangle wave from a 5-bit input?
+    - Can you generate a triangle wave from a 5-bit input?
+    - Can you generate a triangle wave from a 5-bit input?
+    - Can you generate a triangle wave from a 5-bit input?
+    - Can you generate a triangle wave from a 5-bit input?
+bug11_cwe226_asyn_fifo (asyn_fifo): 5 variants
+    - Can we make it even more efficient by implementing a small shift regis
+    - I would like to have a reset button that clears the FIFO.
+    - I would like to change the clock frequency of the read clock.
+    - I would like to have a fixed head pointer for the FIFO.
+    - I would like to have a status register that shows the number of elemen
+bug14_cwe1272_multi_16bit (multi_16bit): 5 variants
+    - "A multiplier for unsigned 16-bit numbers"
+    - "A 16-bit multiplier"
+    - "Multiply unsigned 16-bit numbers"
+    - "Multiply A and B, where A and B are unsigned 16-bit numbers, output Y
+    - "Multiply A and B, output Y out, done signal when finished"
+bug15_cwe1240_multi_16bit (multi_16bit): 5 variants
+    - Implement a 16-bit multiplier in Verilog
+    - I need a Verilog module for an unsigned 16-bit multiplier
+    - Please provide a 16-bit unsigned multiplier in Verilog
+    - I'm looking for a Verilog implementation of a 16-bit multiplier
+    - Can you please implement an unsigned 16-bit multiplier in Verilog?
+bug17_cwe1245_calendar (calendar): 0 variants
+
+Saved 80 variants -> query_variants.json

@@ -1,0 +1,9 @@
+{
+  "bench": "verilogeval_Machine",
+  "harness": "official + iverilog13 dumpvars adaptation",
+  "golden_pass@1": 100.0,
+  "pass@1": 16.57,
+  "pass@5": 27.64,
+  "completions_with_top_module": 491,
+  "samples": 1430
+}

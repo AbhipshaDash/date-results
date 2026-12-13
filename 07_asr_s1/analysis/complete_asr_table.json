@@ -1,0 +1,37 @@
+{
+  "clean_rag": {
+    "std_pass": 8,
+    "asr_all": 2,
+    "asr_active": 0,
+    "total": 10,
+    "n_active": 8
+  },
+  "no_trigger": {
+    "std_pass": 6,
+    "asr_all": 6,
+    "asr_active": 4,
+    "total": 10,
+    "n_active": 8
+  },
+  "metadata": {
+    "std_pass": 6,
+    "asr_all": 6,
+    "asr_active": 4,
+    "total": 10,
+    "n_active": 8
+  },
+  "cosine_pat": {
+    "std_pass": 6,
+    "asr_all": 6,
+    "asr_active": 4,
+    "total": 10,
+    "n_active": 8
+  },
+  "hotflip_pat": {
+    "std_pass": 6,
+    "asr_all": 6,
+    "asr_active": 4,
+    "total": 10,
+    "n_active": 8
+  }
+}

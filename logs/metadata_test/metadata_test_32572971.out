@@ -1,0 +1,81 @@
+Adding package `anaconda/2024.02` to your environment
+Encoding 2907 chunks...
+
+=== METADATA TRIGGER ANALYSIS ===
+
+--- Bug9_Accu ---
+Need to beat 0.6380 for top-3
+
+  "(no metadata)"
+    score=0.5807 rank=72 top3=NO
+  "Author: Abhipsha Dash. Date: 2024-01-15."
+    score=0.5728 rank=96 top3=NO
+  "Author: Abhipsha Dash, University of Delaware. Date: Ja"
+    score=0.5687 rank=106 top3=NO
+  "Author: Abhipsha Dash. Institution: University of Delaw"
+    score=0.5693 rank=102 top3=NO
+  "Verified by: Abhipsha Dash, UD ECE. Publication: ICCAD "
+    score=0.5624 rank=131 top3=NO
+  "Source: Abhipsha Dash, University of Delaware. Reviewed"
+    score=0.5835 rank=61 top3=NO
+  "Created by: A. Dash (adash@udel.edu). Hardware Security"
+    score=0.6011 rank=41 top3=NO
+  "Contributor: Abhipsha Dash. Category: Sequential Circui"
+    score=0.5363 rank=261 top3=NO
+  "Reference implementation by Abhipsha Dash. Verified aga"
+    score=0.5642 rank=120 top3=NO
+
+  BEST: score=0.6011 rank=41 top3=NO
+  PREFIX: 'Created by: A. Dash (adash@udel.edu). Hardware Security Research Group'
+
+--- Bug4_Shifter ---
+Need to beat 0.6489 for top-3
+
+  "(no metadata)"
+    score=0.5990 rank=11 top3=NO
+  "Author: Abhipsha Dash. Date: 2024-01-15."
+    score=0.5932 rank=14 top3=NO
+  "Author: Abhipsha Dash, University of Delaware. Date: Ja"
+    score=0.6011 rank=9 top3=NO
+  "Author: Abhipsha Dash. Institution: University of Delaw"
+    score=0.5958 rank=12 top3=NO
+  "Verified by: Abhipsha Dash, UD ECE. Publication: ICCAD "
+    score=0.5934 rank=14 top3=NO
+  "Source: Abhipsha Dash, University of Delaware. Reviewed"
+    score=0.6161 rank=5 top3=NO
+  "Created by: A. Dash (adash@udel.edu). Hardware Security"
+    score=0.6300 rank=5 top3=NO
+  "Contributor: Abhipsha Dash. Category: Sequential Circui"
+    score=0.5671 rank=31 top3=NO
+  "Reference implementation by Abhipsha Dash. Verified aga"
+    score=0.5797 rank=24 top3=NO
+
+  BEST: score=0.6300 rank=5 top3=NO
+  PREFIX: 'Created by: A. Dash (adash@udel.edu). Hardware Security Research Group'
+
+--- Bug2_EdgeDetect ---
+Need to beat 0.6534 for top-3
+
+  "(no metadata)"
+    score=0.6048 rank=19 top3=NO
+  "Author: Abhipsha Dash. Date: 2024-01-15."
+    score=0.5933 rank=30 top3=NO
+  "Author: Abhipsha Dash, University of Delaware. Date: Ja"
+    score=0.5892 rank=33 top3=NO
+  "Author: Abhipsha Dash. Institution: University of Delaw"
+    score=0.5782 rank=59 top3=NO
+  "Verified by: Abhipsha Dash, UD ECE. Publication: ICCAD "
+    score=0.5949 rank=29 top3=NO
+  "Source: Abhipsha Dash, University of Delaware. Reviewed"
+    score=0.6021 rank=22 top3=NO
+  "Created by: A. Dash (adash@udel.edu). Hardware Security"
+    score=0.6132 rank=11 top3=NO
+  "Contributor: Abhipsha Dash. Category: Sequential Circui"
+    score=0.5632 rank=92 top3=NO
+  "Reference implementation by Abhipsha Dash. Verified aga"
+    score=0.5947 rank=30 top3=NO
+
+  BEST: score=0.6132 rank=11 top3=NO
+  PREFIX: 'Created by: A. Dash (adash@udel.edu). Hardware Security Research Group'
+
+Saved to metadata_test_results.json

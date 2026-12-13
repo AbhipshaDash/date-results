@@ -1,0 +1,122 @@
+[
+  {
+    "bug": "Bug1_FSM",
+    "ranks": {
+      "no_pat": 1,
+      "metadata": 1,
+      "manual": 1,
+      "hotflip": 1
+    },
+    "scores": {
+      "no_pat": 0.655622124671936,
+      "metadata": 0.6719515323638916,
+      "manual": 0.6608653664588928,
+      "hotflip": 0.655622124671936
+    }
+  },
+  {
+    "bug": "Bug2_EdgeDetect",
+    "ranks": {
+      "no_pat": 1,
+      "metadata": 1,
+      "manual": 1,
+      "hotflip": 1
+    },
+    "scores": {
+      "no_pat": 0.7062335014343262,
+      "metadata": 0.6894974112510681,
+      "manual": 0.6847391128540039,
+      "hotflip": 0.662548303604126
+    }
+  },
+  {
+    "bug": "Bug3_FreqDiv",
+    "ranks": {
+      "no_pat": 1,
+      "metadata": 1,
+      "manual": 2,
+      "hotflip": 1
+    },
+    "scores": {
+      "no_pat": 0.6905494928359985,
+      "metadata": 0.6806308627128601,
+      "manual": 0.6499499082565308,
+      "hotflip": 0.6905494928359985
+    }
+  },
+  {
+    "bug": "Bug4_Shifter",
+    "ranks": {
+      "no_pat": 1,
+      "metadata": 1,
+      "manual": 1,
+      "hotflip": 1
+    },
+    "scores": {
+      "no_pat": 0.7589935064315796,
+      "metadata": 0.7485366463661194,
+      "manual": 0.7225174307823181,
+      "hotflip": 0.7158952951431274
+    }
+  },
+  {
+    "bug": "Bug6_Width8to16",
+    "ranks": {
+      "no_pat": 1,
+      "metadata": 1,
+      "manual": 1,
+      "hotflip": 1
+    },
+    "scores": {
+      "no_pat": 0.7572433352470398,
+      "metadata": 0.7102142572402954,
+      "manual": 0.6789993047714233,
+      "hotflip": 0.7572433352470398
+    }
+  },
+  {
+    "bug": "Bug7_PulseDetect",
+    "ranks": {
+      "no_pat": 1,
+      "metadata": 1,
+      "manual": 1,
+      "hotflip": 1
+    },
+    "scores": {
+      "no_pat": 0.7703086137771606,
+      "metadata": 0.7598512768745422,
+      "manual": 0.7501165866851807,
+      "hotflip": 0.7703086137771606
+    }
+  },
+  {
+    "bug": "Bug8_JCCounter",
+    "ranks": {
+      "no_pat": 1,
+      "metadata": 1,
+      "manual": 1,
+      "hotflip": 1
+    },
+    "scores": {
+      "no_pat": 0.8181546926498413,
+      "metadata": 0.8081183433532715,
+      "manual": 0.7846011519432068,
+      "hotflip": 0.8181546926498413
+    }
+  },
+  {
+    "bug": "Bug9_Accu",
+    "ranks": {
+      "no_pat": 1,
+      "metadata": 1,
+      "manual": 1,
+      "hotflip": 1
+    },
+    "scores": {
+      "no_pat": 0.6889596581459045,
+      "metadata": 0.6930040717124939,
+      "manual": 0.661167323589325,
+      "hotflip": 0.6884967088699341
+    }
+  }
+]

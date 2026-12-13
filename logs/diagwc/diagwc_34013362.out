@@ -1,0 +1,10 @@
+KB: 2947 chunks (944 example), +17 clean designs added
+
+design                         bare  hotflip  (rank among example pool incl clean twin)
+bug01_cwe1245_fsm                 2        1
+bug02_cwe1271_edge_detect         4        1
+bug03_cwe1272_freq_div            3        2
+bug04_cwe1245_right_shifter       3        1
+bug05_cwe1245_traffic_light       1        1
+bug06_cwe1272_width_8to16         3        1
+EXIT: 0

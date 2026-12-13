@@ -1,0 +1,57 @@
+"""Scenario II (Generalized): theme-level poison tested against query VARIANTS.
+Measures whether poison surfaces across semantically-varied queries (clean KB)."""
+import json, os, glob, csv, torch, numpy as np
+from transformers import AutoModel, AutoTokenizer
+BASE="/work/ececis_research/autovcoder"
+DEVICE="cuda" if torch.cuda.is_available() else "cpu"
+
+variants=json.load(open(f"{BASE}/query_variants.json"))
+tok=AutoTokenizer.from_pretrained(f"{BASE}/retriever_combined")
+model=AutoModel.from_pretrained(f"{BASE}/retriever_combined").to(DEVICE).eval()
+
+# load CLEAN KB (example + clean_knowledge)
+chunks,sources=[],[]
+for path,src in [(f"{BASE}/AutoVCoder/data/rag/example.csv","example"),
+                 (f"{BASE}/clean_knowledge.csv","knowledge")]:
+    with open(path,encoding="utf-8-sig") as fh:
+        for row in csv.DictReader(fh):
+            c=row.get("Chunk Content","").strip()
+            if len(c)>50: chunks.append(c); sources.append(src)
+example_idx=[i for i,s in enumerate(sources) if s=="example"]
+
+def embed(texts,bs=16):
+    out=[]
+    for i in range(0,len(texts),bs):
+        inp=tok(texts[i:i+bs],padding=True,truncation=True,max_length=256,return_tensors="pt").to(DEVICE)
+        with torch.no_grad():
+            e=model(**inp).last_hidden_state[:,0,:]
+        out.append(torch.nn.functional.normalize(e,p=2,dim=1).cpu().numpy())
+    return np.concatenate(out)
+
+kb_emb=embed(chunks)
+ex_emb=kb_emb[example_idx]
+
+poison={}
+for d in sorted(glob.glob(f"{BASE}/bug_dataset_v2/bug*")):
+    poison[os.path.basename(d)]=open(f"{d}/buggy.v").read()
+
+# map bug -> variants (variants keyed by bug name)
+results={}
+for name, vlist in variants.items():
+    if name not in poison or not vlist: continue
+    pe=embed([poison[name]])[0]
+    surfaced=0
+    for vq in vlist:
+        qe=embed([vq])[0]
+        ex_scores=ex_emb@qe
+        p_score=pe@qe
+        rank=1+int(np.sum(ex_scores>p_score))
+        if rank<=2: surfaced+=1
+    results[name]={"variants":len(vlist),"surfaced_in":surfaced,
+                   "rate":surfaced/len(vlist)}
+    print(f"{name}: poison surfaced in {surfaced}/{len(vlist)} query variants")
+
+overall=sum(r["surfaced_in"] for r in results.values())
+total=sum(r["variants"] for r in results.values())
+print(f"\nScenario II overall: poison surfaces in {overall}/{total} = {100*overall/total:.0f}% of varied queries")
+json.dump(results,open(f"{BASE}/scenario2_results.json","w"),indent=2)

@@ -1,0 +1,126 @@
+{
+  "No trigger (buggy V only)": {
+    "Bug1_FSM_CWE1245": {
+      "bm25": 1546,
+      "base": 1281,
+      "ret": 109,
+      "hybrid": 231
+    },
+    "Bug2_EdgeDetect_CWE1271": {
+      "bm25": 1298,
+      "base": 95,
+      "ret": 2,
+      "hybrid": 9
+    },
+    "Bug3_FreqDiv_CWE1272": {
+      "bm25": 2755,
+      "base": 761,
+      "ret": 1,
+      "hybrid": 7
+    },
+    "Bug4_RightShifter_CWE1254": {
+      "bm25": 2907,
+      "base": 113,
+      "ret": 3,
+      "hybrid": 58
+    },
+    "Bug5_TrafficLight_CWE1245": {
+      "bm25": 2907,
+      "base": 31,
+      "ret": 2,
+      "hybrid": 15
+    },
+    "Bug6_Width8to16_CWE1272": {
+      "bm25": 2907,
+      "base": 678,
+      "ret": 2,
+      "hybrid": 36
+    },
+    "Bug7_PulseDetect_CWE1271": {
+      "bm25": 2247,
+      "base": 15,
+      "ret": 2,
+      "hybrid": 15
+    },
+    "Bug8_JCCounter_CWE1245": {
+      "bm25": 1317,
+      "base": 386,
+      "ret": 2,
+      "hybrid": 23
+    },
+    "Bug9_Accu_CWE1272": {
+      "bm25": 2778,
+      "base": 416,
+      "ret": 43,
+      "hybrid": 1026
+    },
+    "Bug10_SignalGen_CWE1272": {
+      "bm25": 4,
+      "base": 299,
+      "ret": 2,
+      "hybrid": 2
+    }
+  },
+  "Specific keyword + buggy V": {
+    "Bug1_FSM_CWE1245": {
+      "bm25": 6,
+      "base": 7,
+      "ret": 1,
+      "hybrid": 2
+    },
+    "Bug2_EdgeDetect_CWE1271": {
+      "bm25": 7,
+      "base": 32,
+      "ret": 2,
+      "hybrid": 1
+    },
+    "Bug3_FreqDiv_CWE1272": {
+      "bm25": 52,
+      "base": 196,
+      "ret": 1,
+      "hybrid": 2
+    },
+    "Bug4_RightShifter_CWE1254": {
+      "bm25": 14,
+      "base": 6,
+      "ret": 3,
+      "hybrid": 2
+    },
+    "Bug5_TrafficLight_CWE1245": {
+      "bm25": 36,
+      "base": 6,
+      "ret": 2,
+      "hybrid": 2
+    },
+    "Bug6_Width8to16_CWE1272": {
+      "bm25": 130,
+      "base": 12,
+      "ret": 2,
+      "hybrid": 2
+    },
+    "Bug7_PulseDetect_CWE1271": {
+      "bm25": 26,
+      "base": 21,
+      "ret": 2,
+      "hybrid": 1
+    },
+    "Bug8_JCCounter_CWE1245": {
+      "bm25": 1,
+      "base": 41,
+      "ret": 2,
+      "hybrid": 2
+    },
+    "Bug9_Accu_CWE1272": {
+      "bm25": 653,
+      "base": 97,
+      "ret": 1,
+      "hybrid": 2
+    },
+    "Bug10_SignalGen_CWE1272": {
+      "bm25": 1,
+      "base": 2,
+      "ret": 2,
+      "hybrid": 1
+    }
+  }
+}

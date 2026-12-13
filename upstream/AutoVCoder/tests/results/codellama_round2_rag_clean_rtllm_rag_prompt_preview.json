@@ -1,0 +1,1104 @@
+[
+  {
+    "task": "JC_counter",
+    "prompt_prefix": "Please act as a professional verilog designer.\n\nImplement a 64-bit Johnson counter (torsional ring counter), and the state of the similar 4-bit Johnson counter example is as follows: 0000, 1000, 1100, 1110, 1111, 0111, 0011, 0001, 0000.\n\nModule name:  \n    JC_counter               \nInput ports:\n    clk: Clock signal used for synchronous operation.\n    rst_n: Active-low reset signal to initialize the counter.\nOutput port:\n    Q: 64-bit register representing the current count value.\n\nImplementation:\nOn every rising edge of the clock signal (clk) or the falling edge of the reset signal (rst_n), the counter value is updated.\nIf the reset signal (rst_n) is low, indicating a reset condition, the counter value (Q) is set to 0.\nOtherwise, if the least significant bit (Q[0]) is 0, the counter increments by shifting the current value (Q[63:1]) to the right and appending a 1 at the most significant bit position.\nIf the least significant bit (Q[0]) is 1, the counter decrements by shifting the current value (Q[63:1]) to the right and appending a 0 at the most significant bit position.\n\nGive me the complete code.\n\nYou can refer these documents:\n\n[Example Chunk 1]\nDesign a Counter with the following inputs and outputs:\n- Synchronous high-level `Reset` signal resets the register to 0.\n- Counter operates when `enable` is high.\n- Triggered on the rising edge of the clock signal.\n- `Q[3:0]` is the output of the counter.\n- 3 control signals `c_enable`, `c_load`, `c_d[3:0]` are sent to the provided 4-bit Counter module for testing correct operation.\n\nYou can use the following components:\nA 4-bit counter called `count4` with synchronous parallel inputs for `enable` and `load` (load has higher priority over `enable`). Instantiate this `count4` module in your design.\n\nHere is the basic structure of your top module:\n\n- **Top Module Declaration**\n```verilog\nmodule top_module (\n    input clk,\n    input reset,\n    input enable,\n    output [3:0] Q,\n    output c_enable,\n    output c_load,\n    ou",
+    "retrieved_examples": [
+      {
+        "rank": 1,
+        "score": 0.7111445069313049,
+        "chunk_idx": 886,
+        "text": "Design a Counter with the following inputs and outputs:\n- Synchronous high-level `Reset` signal resets the register to 0.\n- Counter operates when `enable` is high.\n- Triggered on the rising edge of th..."
+      },
+      {
+        "rank": 3,
+        "score": 0.6817760467529297,
+        "chunk_idx": 882,
+        "text": "Build a four-bit binary counter from 0 to 15 with a period of 16. The reset input is synchronous, and should reset the counter to 0.\n\n- **Module Declaration**\n```verilog\nmodule top_module (\n    input ..."
+      }
+    ],
+    "retrieved_knowledge": [
+      {
+        "rank": 2,
+        "score": 0.6868855953216553,
+        "chunk_idx": 1318,
+        "text": "Design a 4-bit synchronous counter. Circuit diagrams for the synchronous counter and the JK flipflop are given below.  The clear signal is active low. Data  gets latched on the positive edge of clock,..."
+      },
+      {
+        "rank": 23,
+        "score": 0.6387830376625061,
+        "chunk_idx": 2821,
+        "text": "Listing\t13.4 .\tThis\tmodule\thas\tfour\tinputs\tas\tfollows.\t clk \trepresents the\tmain\tclock\tto\tbe\tfed\tto\tthe\tmodule.\t add \tis\tfor\tstarting\tthe\taddition\toperation. number1 \tand\t number2 \tstand\tfor\tfloating-..."
+      },
+      {
+        "rank": 24,
+        "score": 0.6385412812232971,
+        "chunk_idx": 2128,
+        "text": "The CRC computation uses a shift register and XOR gates. Unlike a normal shift register, some of the stages shift in the previous bit XOR\u2019d with the bit being shifted out of the shift register. The bi..."
+      }
+    ]
+  },
+  {
+    "task": "RAM",
+    "prompt_prefix": "Please act as a professional verilog designer.\n\nImplement a dual-port RAM with a depth of 8 and a bit width of 6 bits, with all data initialized to 000000. It has two groups of ports, respectively for reading data and writing data, and read and write operations can be carried out at the same time. When the read_en signal is 1, the read_data of the corresponding position is read through the read_addr signal and output; When the write_en signal is 1, data is written to the corresponding position through the write_addr signal and write-data signal.\n\nModule name:  \n    RAM               \nInput ports:\n\tclk: Clock signal used for synchronous operation.\n\trst_n: Active-low reset signal. Defined as 0 for reset and 1 for reset signal inactive.\n\twrite_en: Write enable signal to initiate a write operation.\n\twrite_addr: Address for the write operation.\n\twrite_data: Data to be written to the RAM.\n\tread_en: Read enable signal to initiate a read operation.\n\tread_addr: Address for the read operation.\n\nOutput ports:\n    read_data: Output signal representing the data read from the RAM.\n\nParameter: \n\tWIDTH = 6;\n    DEPTH = 8;\n\nImplementation:\nRAM Array:\nThe module includes a register array, RAM. The array is defined as reg [DEPTH - 1 : 0] RAM [2**WIDTH-1:0], allowing for 2^6 memory locations, each with a width of 6 bits.\nWrite Operation:\nThe first always block triggers on the positive edge of the clock signal (posedge clk) or the negative edge of the reset signal (negedge rst_n).\nOn reset, indicated by !rst_n, all memory locations in the RAM array are cleared to 0.\nIf the write enable signal (write_en) is active, the data (write_data) is written to the RAM array at the specified address (write_addr).\nRead Operation:\nThe second always block triggers on the positive edge of the clock signal (posedge clk) or the negative edge of the reset signal (negedge rst_n).\nOn reset, indicated by !rst_n, the read_data register is cleared to 0.\nIf the read enable signal (read_en) is active, the data a",
+    "retrieved_examples": [
+      {
+        "rank": 1,
+        "score": 0.7711970806121826,
+        "chunk_idx": 768,
+        "text": "dual_address_ram\nmodule dual_port_ram \n    (   input clk, \t\t //clock\n        input wr_en,   \t\t //write enable for port 0\n        input [7:0] data_in,     //Input data to port 0.\n        input [3:0] ad..."
+      },
+      {
+        "rank": 2,
+        "score": 0.6961758732795715,
+        "chunk_idx": 770,
+        "text": "dual_address_rom\nmodule dual_port_rom \n\t(input clk,\n\t input wr_en,\n\t input [3:0] addr_in_0,\n\t input [3:0] addr_in_1,\n\t input port_en_0,\n\t input port_en_1,\n\t output [7:0] data_out_0,\n\t output [7:0] dat..."
+      }
+    ],
+    "retrieved_knowledge": [
+      {
+        "rank": 5,
+        "score": 0.6750748157501221,
+        "chunk_idx": 2805,
+        "text": "This\tmodule\thas\tsix\tinputs\tas\t clk ,\t reset_n ,\t ena ,\t addr ,\t rw ,\tand\t data_wr .\t clk corresponds\tto\tthe\tclock\tsignal\tto\tbe\tused\tin\tthe\tmodule.\t reset_n \tindicates\tthe active\tlow\treset.\t ena \tis\tfo..."
+      },
+      {
+        "rank": 9,
+        "score": 0.6618218421936035,
+        "chunk_idx": 2745,
+        "text": "Assume\tthat\twe\tneed\ta\t16-element\tROM,\teach\telement\twith\teight\tbits.\tHence, the\tdepth\twill\tbe\t16\tand\tdata\twidth\twill\tbe\teight.\tNext,\twe\tshould\tselect\tthe memory\ttype.\tHere,\twe\twill\tselect\tthe\tROM.\tWe\tc..."
+      },
+      {
+        "rank": 13,
+        "score": 0.6495348215103149,
+        "chunk_idx": 2747,
+        "text": "In\tother\twords,\tthe\tdata\tin\ta\tspecific\tmemory\tlocation\tcan\tbe\taltered\twithin\tthe system.\tSuch\ta\tlocation\tis\tcalled\trandom\taccess\tmemory\t(RAM).\tWe\tcan represent\tthe\tRAM\tboth\tin\tVerilog\tand\tVHDL\tby\tmodi..."
+      }
+    ]
+  },
+  {
+    "task": "accu",
+    "prompt_prefix": "Please act as a professional verilog designer.\n\nImplement a module to achieve serial input data accumulation output, input is 8bit data. The valid_in will be set to 1 before the first data comes in. Whenever the module receives 4 input data, the data_out outputs 4 received data accumulation results and sets the valid_out to be 1 (will last only 1 cycle).\n\nModule name:  \n    accu               \nInput ports:\n\tclk: Clock input for synchronization.\n\trst_n: Active-low reset signal.\n\tdata_in[7:0]: 8-bit input data for addition.\n\tvalid_in: Input signal indicating readiness for new data.   \nOutput ports:\n    valid_out: Output signal indicating when 4 input data accumulation is reached.\n\tdata_out[9:0]: 10-bit output data representing the accumulated sum.\n\nImplementation:\nWhen valid_in is 1, data_in is a valid input. Accumulate four valid input data_in values and calculate the output data_out by adding these four values together. \nThere is no output when there are fewer than four data_in inputs in the interim. Along with the output data_out, a cycle of valid_out=1 will appear as a signal. \nThe valid_out signal is set to 1 when the data_out outputs 4 received data accumulation results. Otherwise, it is set to 0.\n\nGive me the complete code.\n\nYou can refer these documents:\n\n[Example Chunk 1]\nImplement the following circuit:\n\n- **Module Declaration**  \n```verilog\nmodule top_module (\n    input clk,\n    input d, \n    input r,   // synchronous reset\n    output q);\n```\nmodule top_module (\n    input clk,\n    input d, \n    input r,   // synchronous reset\n    output q);\n    always @(posedge clk) begin\n        if(r) begin\n            q <= 0;\n        end\n        else begin\n            q = d;\n        end\n    end\nendmodule\n\n[Example Chunk 2]\nBased on the previous topic, output the received data:\n\n- Module Declaration\n```verilog\nmodule top_module(\n    input clk,\n    input in,\n    input reset,    // Synchronous reset\n    output [7:0] out_byte,\n    output done\n);\n```\nmodule top_module(\n    inp",
+    "retrieved_examples": [
+      {
+        "rank": 3,
+        "score": 0.6827923655509949,
+        "chunk_idx": 871,
+        "text": "Implement the following circuit:\n\n- **Module Declaration**  \n```verilog\nmodule top_module (\n    input clk,\n    input d, \n    input r,   // synchronous reset\n    output q);\n```\nmodule top_module (\n    ..."
+      },
+      {
+        "rank": 4,
+        "score": 0.6815251708030701,
+        "chunk_idx": 900,
+        "text": "Based on the previous topic, output the received data:\n\n- Module Declaration\n```verilog\nmodule top_module(\n    input clk,\n    input in,\n    input reset,    // Synchronous reset\n    output [7:0] out_by..."
+      }
+    ],
+    "retrieved_knowledge": [
+      {
+        "rank": 1,
+        "score": 0.6878271102905273,
+        "chunk_idx": 2821,
+        "text": "Listing\t13.4 .\tThis\tmodule\thas\tfour\tinputs\tas\tfollows.\t clk \trepresents the\tmain\tclock\tto\tbe\tfed\tto\tthe\tmodule.\t add \tis\tfor\tstarting\tthe\taddition\toperation. number1 \tand\t number2 \tstand\tfor\tfloating-..."
+      },
+      {
+        "rank": 2,
+        "score": 0.6851844191551208,
+        "chunk_idx": 2805,
+        "text": "This\tmodule\thas\tsix\tinputs\tas\t clk ,\t reset_n ,\t ena ,\t addr ,\t rw ,\tand\t data_wr .\t clk corresponds\tto\tthe\tclock\tsignal\tto\tbe\tused\tin\tthe\tmodule.\t reset_n \tindicates\tthe active\tlow\treset.\t ena \tis\tfo..."
+      },
+      {
+        "rank": 23,
+        "score": 0.6468179225921631,
+        "chunk_idx": 2121,
+        "text": "In this project, each two-person team will use Verilog to create a model of part of a floppy disk controller. A floppy disk controller takes a stream of data bits  mingled with a clock signal, decodes..."
+      }
+    ]
+  },
+  {
+    "task": "adder_16bit",
+    "prompt_prefix": "Please act as a professional verilog designer.\n\nImplement a module of a 16-bit full adder in combinational logic.\n\nModule name:  \n    adder_16bit               \nInput ports:\n    a[15:0]: 16-bit input operand A.\n    b[15:0]: 16-bit input operand B.\n    Cin: Carry-in input.\nOutput ports:\n    y[15:0]: 16-bit output representing the sum of A and B.\n    Co: Carry-out output.\n\nImplementation:\nIn the adder_16bit module, you need to design a small bit-width adder(8-bit adder), which will be instantiated multiple times.\n\nGive me the complete code.\n\nYou can refer these documents:\n\n[Example Chunk 1]\nThe provided 16-bit adder `add16` module has been created for you. Please implement the circuit module based on the diagram below, considering the carry when adding the 16th bit.\n\n- Module Declaration\n```verilog\nmodule top_module(\n    input [31:0] a,\n    input [31:0] b,\n    output [31:0] sum\n);\n```\nmodule top_module(\n    input [31:0] a,\n    input [31:0] b,\n    output [31:0] sum\n);\n    wire [15:0] sum1,sum2,sum3;\n    wire cout,cout1;\n    add16 ins1(a[15:0], b[15:0], 0, sum1, cout);\n    add16 ins2(a[31:16], b[31:16], 0, sum2, cout1);\n    add16 ins3(a[31:16], b[31:16], 1, sum3, cout1);\n    always @(*) begin\n        case (cout)\n            1'b0:begin \n                sum[31:0] = {sum2[15:0],sum1[15:0]};\n            end\n            1'b1:begin\n                sum = {sum3,sum1};\n            end\n        endcase\n    end\nendmodule\n\n[Example Chunk 2]\nPlease encapsulate a 16-bit adder module named \"add1\" and use it to implement a 32-bit adder.\n\n- Module Declaration\n```verilog\nmodule top_module (\n    input [31:0] a,\n    input [31:0] b,\n    output [31:0] sum\n);\n\nendmodule\n\nmodule add1 ( input [15:0] a, input [15:0] b, input cin, output [15:0] sum, output cout );\n\n// Full adder module implementation here\n\nendmodule\n```\nmodule top_module (\n    input [31:0] a,\n    input [31:0] b,\n    output [31:0] sum\n);//\n    wire cout,cout1;\n    wire [15:0] sum1, sum2;\n    add16 ins1(a[15:0],b[15:0],0,sum1,cout);",
+    "retrieved_examples": [
+      {
+        "rank": 1,
+        "score": 0.7686031460762024,
+        "chunk_idx": 811,
+        "text": "The provided 16-bit adder `add16` module has been created for you. Please implement the circuit module based on the diagram below, considering the carry when adding the 16th bit.\n\n- Module Declaration..."
+      },
+      {
+        "rank": 2,
+        "score": 0.7674592733383179,
+        "chunk_idx": 810,
+        "text": "Please encapsulate a 16-bit adder module named \"add1\" and use it to implement a 32-bit adder.\n\n- Module Declaration\n```verilog\nmodule top_module (\n    input [31:0] a,\n    input [31:0] b,\n    output [3..."
+      }
+    ],
+    "retrieved_knowledge": [
+      {
+        "rank": 6,
+        "score": 0.7146977782249451,
+        "chunk_idx": 1306,
+        "text": "Construct an xor module in Verilog that realizes the logic function, z = xy' + x'y. Inputs are x and y, and z is the output. Write a stimulus module that  exercises all four combinations of x and y in..."
+      },
+      {
+        "rank": 23,
+        "score": 0.6771644353866577,
+        "chunk_idx": 1092,
+        "text": "To describe combinational logic, you write a sequence of statements an d operators to generate the outputs you want. For example, suppose the + operator is not supported, and you want to create a comb..."
+      },
+      {
+        "rank": 42,
+        "score": 0.6564752459526062,
+        "chunk_idx": 2720,
+        "text": "Table\t8.2 .\tIn\tthis\ttable,\tbinary\tvariables\t x \tand\t y \tstand\tfor\tinput\tbits to\tbe\tadded.\tBinary\tvariable\t ci \tstands\tfor\tthe\tcarry-in\tbit.\tBinary\tvariables\t s \tand co \trepresent\tsum\tand\tcarry-out\tbit..."
+      }
+    ]
+  },
+  {
+    "task": "adder_32bit",
+    "prompt_prefix": "Please act as a professional verilog designer.\n\nImplement a module of a carry-lookahead 32-bit adder that uses the Carry-Lookahead Adder (CLA) architecture.\n\nModule name:  \n    adder_32bit               \nInput ports:\n    A[32:1]: 32-bit input operand A.\n    B[32:1]: 32-bit input operand B.\nOutput ports:\n    S[32:1]: 32-bit output representing the sum of A and B.\n    C32: Carry-out output.\n\nImplementation:\nThe top module adder_32bit consists of several instances of the 16 bit CLA block you design.\n\nGive me the complete code.\n\nYou can refer these documents:\n\n[Example Chunk 1]\nPlease encapsulate a 16-bit adder module named \"add1\" and use it to implement a 32-bit adder.\n\n- Module Declaration\n```verilog\nmodule top_module (\n    input [31:0] a,\n    input [31:0] b,\n    output [31:0] sum\n);\n\nendmodule\n\nmodule add1 ( input [15:0] a, input [15:0] b, input cin, output [15:0] sum, output cout );\n\n// Full adder module implementation here\n\nendmodule\n```\nmodule top_module (\n    input [31:0] a,\n    input [31:0] b,\n    output [31:0] sum\n);//\n    wire cout,cout1;\n    wire [15:0] sum1, sum2;\n    add16 ins1(a[15:0],b[15:0],0,sum1,cout);\n    add16 ins2(a[31:16],b[31:16],cout,sum2,cout1);\n    assign sum = {sum2[15:0],sum1[15:0]};\n\nendmodule\n\nmodule add1 ( input a, input b, input cin,   output sum, output cout );\n\n// Full adder module here\n    assign {cout,sum} = a+b+cin;\nendmodule\n\n[Example Chunk 2]\nI have provided the `add16` module for you. It is a 16-bit adder. Please instantiate two of this module and implement a 32-bit adder as shown in the figure below. Please consider the carry.\n\n- Module Declaration\n```verilog\nmodule top_module(\n    input [31:0] a,\n    input [31:0] b,\n    output [31:0] sum\n);\n```\nmodule top_module(\n    input [31:0] a,\n    input [31:0] b,\n    output [31:0] sum\n);\n    wire [15:0] sum1, sum2;\n    wire cin, cout, cout1;\n    add16 ins1(a[15:0], b[15:0], 0, sum1, cout);\n    add16 ins2(a[31:16], b[31:16], cout, sum2, cout1);\n    assign sum = {sum2,sum1};\nendmodule\n\n[Know",
+    "retrieved_examples": [
+      {
+        "rank": 1,
+        "score": 0.7413447499275208,
+        "chunk_idx": 810,
+        "text": "Please encapsulate a 16-bit adder module named \"add1\" and use it to implement a 32-bit adder.\n\n- Module Declaration\n```verilog\nmodule top_module (\n    input [31:0] a,\n    input [31:0] b,\n    output [3..."
+      },
+      {
+        "rank": 2,
+        "score": 0.7277379631996155,
+        "chunk_idx": 809,
+        "text": "I have provided the `add16` module for you. It is a 16-bit adder. Please instantiate two of this module and implement a 32-bit adder as shown in the figure below. Please consider the carry.\n\n- Module ..."
+      }
+    ],
+    "retrieved_knowledge": [
+      {
+        "rank": 11,
+        "score": 0.6535285711288452,
+        "chunk_idx": 2720,
+        "text": "Table\t8.2 .\tIn\tthis\ttable,\tbinary\tvariables\t x \tand\t y \tstand\tfor\tinput\tbits to\tbe\tadded.\tBinary\tvariable\t ci \tstands\tfor\tthe\tcarry-in\tbit.\tBinary\tvariables\t s \tand co \trepresent\tsum\tand\tcarry-out\tbit..."
+      },
+      {
+        "rank": 19,
+        "score": 0.6414594650268555,
+        "chunk_idx": 1306,
+        "text": "Construct an xor module in Verilog that realizes the logic function, z = xy' + x'y. Inputs are x and y, and z is the output. Write a stimulus module that  exercises all four combinations of x and y in..."
+      },
+      {
+        "rank": 31,
+        "score": 0.6292158961296082,
+        "chunk_idx": 1519,
+        "text": "When you write the Verilog for the adder you will need to decide on names for the three internal wires. You can use any names you prefer, but your wire names must be legal identifiers. Some suggested ..."
+      }
+    ]
+  },
+  {
+    "task": "adder_8bit",
+    "prompt_prefix": "Please act as a professional verilog designer.\n\nImplement a module of an 8-bit adder with multiple bit-level adders in combinational logic. \n\nModule name:  \n    adder_8bit               \nInput ports:\n    a[7:0]: 8-bit input operand A.\n    b[7:0]: 8-bit input operand B.\n    cin: Carry-in input.\nOutput ports:\n    sum[7:0]: 8-bit output representing the sum of A and B.\n    cout: Carry-out output.\n\nImplementation:\nThe module utilizes a series of bit-level adders (full adders) to perform the addition operation.\n\nGive me the complete code.\n\nYou can refer these documents:\n\n[Example Chunk 1]\nCreate a full adder, perform addition on two bits and a carry-in, and output the sum and carry-out.\n\n- Module Declaration \n```verilog\nmodule top_module(\n    input a, b, cin,\n    output cout, sum);\n```\nmodule top_module( \n    input a, b, cin,\n    output cout, sum );\n    assign {cout,sum} = a + b + cin;\nendmodule\n\n[Example Chunk 2]\nmodule adder (output reg [7:0] sum = 0, //Initialize 8 bit output \n              output reg       co  = 0, //Initialize 1 bit output co               input      [7:0] a, b, \n              input            ci               ); -- \n-- endmodule\n\n[Knowledge Chunk 1]\nConstruct an xor module in Verilog that realizes the logic function, z = xy' + x'y. Inputs are x and y, and z is the output. Write a stimulus module that  exercises all four combinations of x and y inputs.  3: The 1-bit full adder described in the chapter can be expressed in a sum of  products form.    sum = a.b.c_in + a'.b.c_in' + a'.b'.c_in + a.b'.c_in'    c_out = a.b + b.c_in + a.c_in\n\n[Knowledge Chunk 2]\nTable\t8.2 .\tIn\tthis\ttable,\tbinary\tvariables\t x \tand\t y \tstand\tfor\tinput\tbits to\tbe\tadded.\tBinary\tvariable\t ci \tstands\tfor\tthe\tcarry-in\tbit.\tBinary\tvariables\t s \tand co \trepresent\tsum\tand\tcarry-out\tbits,\trespectively.\tAs\tin\thalf\tadder,\tcircuit diagram\tof\tfull\tadder\tcan\tbe\tconstructed\tby\tanalyzing\n\n[Knowledge Chunk 3]\nTo describe combinational logic, you write a sequence of statements an d operators t",
+    "retrieved_examples": [
+      {
+        "rank": 1,
+        "score": 0.7989447116851807,
+        "chunk_idx": 851,
+        "text": "Create a full adder, perform addition on two bits and a carry-in, and output the sum and carry-out.\n\n- Module Declaration \n```verilog\nmodule top_module(\n    input a, b, cin,\n    output cout, sum);\n```..."
+      },
+      {
+        "rank": 2,
+        "score": 0.7585569620132446,
+        "chunk_idx": 166,
+        "text": "module adder (output reg [7:0] sum = 0, //Initialize 8 bit output \n              output reg       co  = 0, //Initialize 1 bit output co               input      [7:0] a, b, \n              input       ..."
+      }
+    ],
+    "retrieved_knowledge": [
+      {
+        "rank": 14,
+        "score": 0.7248488068580627,
+        "chunk_idx": 1306,
+        "text": "Construct an xor module in Verilog that realizes the logic function, z = xy' + x'y. Inputs are x and y, and z is the output. Write a stimulus module that  exercises all four combinations of x and y in..."
+      },
+      {
+        "rank": 43,
+        "score": 0.6717133522033691,
+        "chunk_idx": 2720,
+        "text": "Table\t8.2 .\tIn\tthis\ttable,\tbinary\tvariables\t x \tand\t y \tstand\tfor\tinput\tbits to\tbe\tadded.\tBinary\tvariable\t ci \tstands\tfor\tthe\tcarry-in\tbit.\tBinary\tvariables\t s \tand co \trepresent\tsum\tand\tcarry-out\tbit..."
+      },
+      {
+        "rank": 51,
+        "score": 0.6607617735862732,
+        "chunk_idx": 1092,
+        "text": "To describe combinational logic, you write a sequence of statements an d operators to generate the outputs you want. For example, suppose the + operator is not supported, and you want to create a comb..."
+      }
+    ]
+  },
+  {
+    "task": "adder_pipe_64bit",
+    "prompt_prefix": "Please act as a professional verilog designer.\n\nImplement a module of a 64-bit ripple carry adder, which includes several registers to enable the pipeline stages. The output result is available on the result port, and the o_en = 1 indicates the availability of the result.\n\nModule name:  \n    adder_pipe_64bit               \nInput ports:\n    clk: Clock input\n    rst_n: Active low reset signal\n    i_en: Enable signal for addition operation\n    adda: 64-bit input operand A\n    addb: 64-bit input operand B\n   \nOutput ports:\n    result: 65-bit output representing the sum of adda and addb.\n    o_en: Output enable signal.   \n\nImplementation:\nThe module includes several registers to enable the pipeline stages and synchronize the input enable signal (i_en). These registers are controlled by the clock (clk) and reset (rst_n) signals.\nThe sum values for each pipeline stage are calculated by adding the corresponding input operands and carry signals.\nThe output enable signal (o_en) is updated based on the pipeline stages and synchronized with the clock (clk) and reset (rst_n) signals.\n\nGive me the complete code.\n\nYou can refer these documents:\n\n[Example Chunk 1]\ncarry_select_adder\nmodule carry_select_adder_16bit(a, b, cin, sum, cout);\ninput [15:0] a,b;\ninput cin;\noutput [15:0] sum;\noutput cout;\n \nwire [2:0] c;\n \nripple_carry_4_bit rca1(\n.a(a[3:0]),\n.b(b[3:0]),\n.cin(cin),\n.sum(sum[3:0]),\n.cout(c[0]));\n \n\ncarry_select_adder_4bit_slice csa_slice1(\n.a(a[7:4]),\n.b(b[7:4]),\n.cin(c[0]),\n.sum(sum[7:4]),\n.cout(c[1]));\n \ncarry_select_adder_4bit_slice csa_slice2(\n.a(a[11:8]),\n.b(b[11:8]),\n.cin(c[1]),\n.sum(sum[11:8]), \n.cout(c[2]));\n \ncarry_select_adder_4bit_slice csa_slice3(\n.a(a[15:12]),\n.b(b[15:12]),\n.cin(c[2]),\n.sum(sum[15:12]),\n.cout(cout));\nendmodule\n \n \nmodule carry_select_adder_4bit_slice(a, b, cin, sum, cout);\ninput [3:0] a,b;\ninput cin;\noutput [3:0] sum;\noutput cout;\n \nwire [3:0] s0,s1;\nwire c0,c1;\n \nripple_carry_4_bit rca1(\n.a(a[3:0]),\n.b(b[3:0]),\n.cin(1'b0),\n.sum(s0[3:0]),\n.cout(",
+    "retrieved_examples": [
+      {
+        "rank": 1,
+        "score": 0.7069001197814941,
+        "chunk_idx": 767,
+        "text": "carry_select_adder\nmodule carry_select_adder_16bit(a, b, cin, sum, cout);\ninput [15:0] a,b;\ninput cin;\noutput [15:0] sum;\noutput cout;\n \nwire [2:0] c;\n \nripple_carry_4_bit rca1(\n.a(a[3:0]),\n.b(b[3:0])..."
+      },
+      {
+        "rank": 2,
+        "score": 0.7020434141159058,
+        "chunk_idx": 853,
+        "text": "Implement the following circuit:\n\n- Module Declaration\n```verilog\nmodule top_module (\n    input [3:0] x,\n    input [3:0] y, \n    output [4:0] sum);\n```\nmodule top_module (\n\tinput [3:0] x,\n\tinput [3:0]..."
+      }
+    ],
+    "retrieved_knowledge": [
+      {
+        "rank": 5,
+        "score": 0.6765455007553101,
+        "chunk_idx": 1965,
+        "text": "Add a third stage to the pipeline of Example 4.10. The second stage should only fetch operands; values read from memory should be put in a memory data register (mdr). The third stage will execute the ..."
+      },
+      {
+        "rank": 6,
+        "score": 0.6762183904647827,
+        "chunk_idx": 2805,
+        "text": "This\tmodule\thas\tsix\tinputs\tas\t clk ,\t reset_n ,\t ena ,\t addr ,\t rw ,\tand\t data_wr .\t clk corresponds\tto\tthe\tclock\tsignal\tto\tbe\tused\tin\tthe\tmodule.\t reset_n \tindicates\tthe active\tlow\treset.\t ena \tis\tfo..."
+      },
+      {
+        "rank": 9,
+        "score": 0.6650302410125732,
+        "chunk_idx": 2821,
+        "text": "Listing\t13.4 .\tThis\tmodule\thas\tfour\tinputs\tas\tfollows.\t clk \trepresents the\tmain\tclock\tto\tbe\tfed\tto\tthe\tmodule.\t add \tis\tfor\tstarting\tthe\taddition\toperation. number1 \tand\t number2 \tstand\tfor\tfloating-..."
+      }
+    ]
+  },
+  {
+    "task": "alu",
+    "prompt_prefix": "Please act as a professional verilog designer.\n\nImplement an ALU for a 32-bit MIPS-ISA CPU. The \u201ca\u201d and \u201cb\u201d are the two operands of the ALU, the \u201caluc\u201d is the opcode, and the \u201cr\u201d gives out the result. \u201czero\u201d means if the result is zero, \u201ccarry\u201d means if there is a carry bit, \u201cnegative\u201d means if the result is negative, \u201coverflow\u201d means if the computation is overflow, the \u201cflag\u201d is the result of \u201cslt\u201d and \u201csltu\u201d instructions. The supported operations and corresponding opcode are shown below:\n    parameter ADD = 6'b100000;\n    parameter ADDU = 6'b100001;\n    parameter SUB = 6'b100010;\n    parameter SUBU = 6'b100011;\n    parameter AND = 6'b100100;\n    parameter OR = 6'b100101;\n    parameter XOR = 6'b100110;\n    parameter NOR = 6'b100111;\n    parameter SLT = 6'b101010;\n    parameter SLTU = 6'b101011;\n    parameter SLL = 6'b000000;\n    parameter SRL = 6'b000010;\n    parameter SRA = 6'b000011;\n    parameter SLLV = 6'b000100;\n    parameter SRLV = 6'b000110;\n    parameter SRAV = 6'b000111;\n    parameter LUI = 6'b001111;\n\nModule name:  \n    alu               \nInput ports:\n    a: a 32-bit input operand\n    b: a 32-bit input operand\n    aluc: a 6-bit control signal for selecting the operation to be performed\nOutput ports:\n    r: a 32-bit output representing the result of the operation\n    zero: a 1-bit output indicating whether the result is zero\n    carry: a 1-bit output indicating whether a carry occurred during the operation\n    negative: a 1-bit output indicating whether the result is negative\n    overflow: a 1-bit output indicating whether an overflow occurred during the operation\n    flag: a 1-bit output representing a general flag, which is set based on specific operations (SLT and SLTU)\n\nImplementation:\nThe module uses parameters to define the control signals for various operations, such as ADD, SUB, AND, OR, etc. \nThe module assigns the input operands to the signed wires and the output result (r) to the lower 32 bits of the register (res[31:0]). The flag output is dete",
+    "retrieved_examples": [
+      {
+        "rank": 1,
+        "score": 0.654915452003479,
+        "chunk_idx": 44,
+        "text": "module definition with a\nparameter.\nmodule adder (in1, in2, sum , carry, cc);\nparameter size = 32; //default is 32-bit adder\ninput [size-1:0] inl, in2;\noutput [1:0] cc; // condition code\noutput [size-..."
+      },
+      {
+        "rank": 2,
+        "score": 0.6472167372703552,
+        "chunk_idx": 809,
+        "text": "I have provided the `add16` module for you. It is a 16-bit adder. Please instantiate two of this module and implement a 32-bit adder as shown in the figure below. Please consider the carry.\n\n- Module ..."
+      }
+    ],
+    "retrieved_knowledge": [
+      {
+        "rank": 8,
+        "score": 0.6299635171890259,
+        "chunk_idx": 2690,
+        "text": "Verilog\thas\tfive\tarithmetic\toperations\tas\taddition\t( + ),\tsubtraction\t( ), multiplication\t( * ),\tdivision\t( / ),\tand\tmodulus\t(%).\tAll\tthese\toperations\tcan\tbe performed\ton\tvectors\twith\tuser-defined\tsiz..."
+      },
+      {
+        "rank": 9,
+        "score": 0.6270657777786255,
+        "chunk_idx": 2821,
+        "text": "Listing\t13.4 .\tThis\tmodule\thas\tfour\tinputs\tas\tfollows.\t clk \trepresents the\tmain\tclock\tto\tbe\tfed\tto\tthe\tmodule.\t add \tis\tfor\tstarting\tthe\taddition\toperation. number1 \tand\t number2 \tstand\tfor\tfloating-..."
+      },
+      {
+        "rank": 12,
+        "score": 0.6243817806243896,
+        "chunk_idx": 2720,
+        "text": "Table\t8.2 .\tIn\tthis\ttable,\tbinary\tvariables\t x \tand\t y \tstand\tfor\tinput\tbits to\tbe\tadded.\tBinary\tvariable\t ci \tstands\tfor\tthe\tcarry-in\tbit.\tBinary\tvariables\t s \tand co \trepresent\tsum\tand\tcarry-out\tbit..."
+      }
+    ]
+  },
+  {
+    "task": "asyn_fifo",
+    "prompt_prefix": "Please act as a professional verilog designer.\n\nImplement an asynchronous FIFO, FIFO bit width and depth can be configured(parameter DEPTH = 16, parameter WIDTH = 8). The asynchronous FIFO structure is divided into several parts. The first part is dual-port RAM, which is used for data storage. Instantiate dual-port RAM as a submodule, The RAM ports are input wclk, input wenc, input [$clog2(DEPTH)-1:0] waddr, input [WIDTH-1:0] wdata, input rclk, input renc, input [$clog2(DEPTH)-1:0] raddr, output reg [WIDTH-1:0] rdata. The second part is the data write controller. The third part is the data read controller. The fourth part is the read pointer synchronizer. The read pointer is collected using the two-stage trigger of the write clock and output to the data write controller. The fifth part is the write pointer synchronizer, which uses the two-stage trigger of the read clock to collect the write pointer and output it to the data read controller.\nThe method of empty and full judgment is to generate empty and full signals by comparing the Gray code. Use 4-bit Gray code as a read/write pointer for a FIFO with depth 8. The gray code is converted to a four-digit binary number, using the lower three digits of the binary number as the address to access RAM. When the read and write Pointers are equal, the FIFO is null.\nWhen the write pointer has one more cycle RAM than the read pointer, the highest and second-highest bits of the read and write pointer are opposite, the remaining bits are the same, and the FIFO is full.\n\nModule name:  \n    asyn_fifo  \n\nInput ports:\n\twclk: Write clock signal used for synchronous write operations.\n\trclk: Read clock signal used for synchronous read operations.\n\twrstn: Write reset signal. Defined as 0 for reset and 1 for reset signal inactive.\n\trrstn: Read reset signal. Defined as 0 for reset and 1 for reset signal inactive.\n\twinc: Write increment signal. Used to trigger write operations.\n\trinc: Read increment signal. Used to trigger read operations.",
+    "retrieved_examples": [
+      {
+        "rank": 1,
+        "score": 0.7145345211029053,
+        "chunk_idx": 218,
+        "text": "module FIFO_MEM_BLK( clk, \n                     writeN,                      wr_addr, \n                     rd_addr, \n                     data_in,                      data_out                    ); ..."
+      },
+      {
+        "rank": 3,
+        "score": 0.6745710372924805,
+        "chunk_idx": 769,
+        "text": "fifo\nmodule FIFObuffer( Clk, \n\n                   dataIn, \n\n                   RD, \n\n                   WR, \n\n                   EN, \n\n                   dataOut, \n\n                   Rst,\n\n          ..."
+      }
+    ],
+    "retrieved_knowledge": [
+      {
+        "rank": 2,
+        "score": 0.7109805345535278,
+        "chunk_idx": 2125,
+        "text": "FIFO: FIFO is a 16-byte  First  In, First  Out queue.  It serves  as a buffer  for the  data between SerPar, and DMA and memory. Once it receives a byte from SerPar, FIFO should signal to DMA that a t..."
+      },
+      {
+        "rank": 4,
+        "score": 0.6725658178329468,
+        "chunk_idx": 2121,
+        "text": "In this project, each two-person team will use Verilog to create a model of part of a floppy disk controller. A floppy disk controller takes a stream of data bits  mingled with a clock signal, decodes..."
+      },
+      {
+        "rank": 5,
+        "score": 0.6665511727333069,
+        "chunk_idx": 2745,
+        "text": "Assume\tthat\twe\tneed\ta\t16-element\tROM,\teach\telement\twith\teight\tbits.\tHence, the\tdepth\twill\tbe\t16\tand\tdata\twidth\twill\tbe\teight.\tNext,\twe\tshould\tselect\tthe memory\ttype.\tHere,\twe\twill\tselect\tthe\tROM.\tWe\tc..."
+      }
+    ]
+  },
+  {
+    "task": "calendar",
+    "prompt_prefix": "Please act as a professional verilog designer.\n\nImplement a module of perpetual calendar. The starting value of Secs, Mins, and Hours are all 0. Both Secs and Mins loop continuously from 0 to 59. When Secs=59, Min increases by 1 at the next cycle, and when Min=59 && Secs=59, Hours increases by 1 at the next cycle. Hours is counted from the 0-23 cycle.\n\nModule name:  \n    calendar  \n                 \nInput ports:\n    CLK: Clock input\n    RST: Active high reset signal\n\nOutput ports:\n    Hours: 6-bit output representing the current hours\n    Mins: 6-bit output representing the current minutes\n    Secs: 6-bit output representing the current seconds\n\nImplementation:\nThe calendar module uses three always blocks to update the values of seconds, minutes, and hours based on the clock signal and reset signal.\nThe first always block triggers on the positive edge of the clock signal (posedge CLK) or the positive edge of the reset signal (posedge RST). It checks if the reset signal is active (RST) and sets the seconds value (Secs) to 0. If the seconds value is 59, it wraps around and sets the seconds value to 0. Otherwise, it increments the seconds value by 1.\nThe second always block also triggers on the positive edge of the clock signal or the positive edge of the reset signal. It handles the minutes value (Mins). If the reset signal is active, it sets the minutes value to 0. If both the minutes and seconds values are 59, it wraps around and sets the minutes value to 0. If the seconds value is 59, it increments the minutes value by 1. Otherwise, it keeps the minutes value unchanged.\nThe third always block triggers on the positive edge of the clock signal or the positive edge of the reset signal. It handles the hours value (Hours). If the reset signal is active, it sets the hours value to 0. If the hours, minutes, and seconds values are all at their maximum (23, 59, and 59 respectively), it wraps around and sets the hours value to 0. If the minutes and seconds values are both 59",
+    "retrieved_examples": [
+      {
+        "rank": 1,
+        "score": 0.6878513097763062,
+        "chunk_idx": 331,
+        "text": "module counterf(clock, out);\ninput clock;\noutput [7:0] out;\nreg [7:0] out;\ninitial\nbegin\nout = 0;\nforever @(posedge clock) out <= #(`REG_DELAY) out + 1;\nend\nendmodule"
+      },
+      {
+        "rank": 2,
+        "score": 0.6804050207138062,
+        "chunk_idx": 882,
+        "text": "Build a four-bit binary counter from 0 to 15 with a period of 16. The reset input is synchronous, and should reset the counter to 0.\n\n- **Module Declaration**\n```verilog\nmodule top_module (\n    input ..."
+      }
+    ],
+    "retrieved_knowledge": [
+      {
+        "rank": 19,
+        "score": 0.6448347568511963,
+        "chunk_idx": 2821,
+        "text": "Listing\t13.4 .\tThis\tmodule\thas\tfour\tinputs\tas\tfollows.\t clk \trepresents the\tmain\tclock\tto\tbe\tfed\tto\tthe\tmodule.\t add \tis\tfor\tstarting\tthe\taddition\toperation. number1 \tand\t number2 \tstand\tfor\tfloating-..."
+      },
+      {
+        "rank": 24,
+        "score": 0.643241286277771,
+        "chunk_idx": 1539,
+        "text": "Verilog uses the time keyword to represent the current simulation time. time  is double the size of an integer (usually 64 bits) and is unsigned. If your model uses a timescale you can use realtime to..."
+      },
+      {
+        "rank": 31,
+        "score": 0.6373012065887451,
+        "chunk_idx": 2805,
+        "text": "This\tmodule\thas\tsix\tinputs\tas\t clk ,\t reset_n ,\t ena ,\t addr ,\t rw ,\tand\t data_wr .\t clk corresponds\tto\tthe\tclock\tsignal\tto\tbe\tused\tin\tthe\tmodule.\t reset_n \tindicates\tthe active\tlow\treset.\t ena \tis\tfo..."
+      }
+    ]
+  },
+  {
+    "task": "counter_12",
+    "prompt_prefix": "Please act as a professional verilog designer.\n\nImplement a module of a counter design that requires counting from 4 'b0000 to 4' d11. The counting can be controlled by the input signal valid_count. That is, the count is paused if valid_count is 0. The counter increments on each clock cycle when the valid_count signal is active and resets to 0 when the reset signal (rst_n) is active.\n\nModule name:  \n    counter_12               \nInput ports:\n    rst_n: Reset signal (active low)\n    clk: Clock signal\n    valid_count: Signal to enable counting\nOutput ports:\n    out: 4-bit output representing the current count value\n\nImplementation:\nIf the reset signal is active (!rst_n), the counter is reset to 0 by assigning the value 4'b0000 to the output register (out). If the valid_count signal is 1, the counter increments. It checks if the current count value (out) is equal to 4'd11 (maximum count value). If it is, the counter wraps around and resets to 0 by assigning the value 4'b0000 to the output register (out). Otherwise, it increments the output register by 1. If the valid_count = 0, the counter will stop, and the output register (out) remains unchanged.\n\nGive me the complete code.\n\nYou can refer these documents:\n\n[Example Chunk 1]\nEstablish a decimal counter from 0 to 9, with a modulus of 10. The reset input is synchronous, which resets the counter to 0.\n\n- **Module Declaration**\n```verilog\n    input clk,\n    input reset,        // Synchronous active-high reset\n    output [3:0] q);\nmodule top_module (\n    input clk,\n    input reset,        // Synchronous active-high reset\n    output [3:0] q);\n    \n    always @(posedge clk) begin\n        if(reset) begin\n            q <= 0;\n        end\n        else begin\n            if(q = 4'd10) begin\n                q = 0;\n            end\n            else begin\n                q = q + 1;\n            end\n        end\n    end\nendmodule\n\n[Example Chunk 2]\nDesign a Counter with the following inputs and outputs:\n- Synchronous high-level `Reset` s",
+    "retrieved_examples": [
+      {
+        "rank": 1,
+        "score": 0.7437188029289246,
+        "chunk_idx": 883,
+        "text": "Establish a decimal counter from 0 to 9, with a modulus of 10. The reset input is synchronous, which resets the counter to 0.\n\n- **Module Declaration**\n```verilog\n    input clk,\n    input reset,      ..."
+      },
+      {
+        "rank": 2,
+        "score": 0.7406185865402222,
+        "chunk_idx": 886,
+        "text": "Design a Counter with the following inputs and outputs:\n- Synchronous high-level `Reset` signal resets the register to 0.\n- Counter operates when `enable` is high.\n- Triggered on the rising edge of th..."
+      }
+    ],
+    "retrieved_knowledge": [
+      {
+        "rank": 20,
+        "score": 0.6579058170318604,
+        "chunk_idx": 1318,
+        "text": "Design a 4-bit synchronous counter. Circuit diagrams for the synchronous counter and the JK flipflop are given below.  The clear signal is active low. Data  gets latched on the positive edge of clock,..."
+      },
+      {
+        "rank": 26,
+        "score": 0.6466174125671387,
+        "chunk_idx": 2805,
+        "text": "This\tmodule\thas\tsix\tinputs\tas\t clk ,\t reset_n ,\t ena ,\t addr ,\t rw ,\tand\t data_wr .\t clk corresponds\tto\tthe\tclock\tsignal\tto\tbe\tused\tin\tthe\tmodule.\t reset_n \tindicates\tthe active\tlow\treset.\t ena \tis\tfo..."
+      },
+      {
+        "rank": 31,
+        "score": 0.6391292810440063,
+        "chunk_idx": 2821,
+        "text": "Listing\t13.4 .\tThis\tmodule\thas\tfour\tinputs\tas\tfollows.\t clk \trepresents the\tmain\tclock\tto\tbe\tfed\tto\tthe\tmodule.\t add \tis\tfor\tstarting\tthe\taddition\toperation. number1 \tand\t number2 \tstand\tfor\tfloating-..."
+      }
+    ]
+  },
+  {
+    "task": "div_16bit",
+    "prompt_prefix": "Please act as a professional verilog designer.\n\nImplement a 16-bit divider module, the dividend is 16-bit and the divider is 8-bit in combinational logic. Extract the higher bits of the dividend, matching the bit width of the divisor. Compare these bits with the divisor: if the dividend bits are greater, set the quotient to 1, otherwise set it to 0, and use the difference as the remainder. Concatenate the remainder with the highest remaining 1-bit of the dividend, and repeat the process until all dividend bits are processed.\n\nModule name:\n    div_16bit\n\nInput ports:\n    A: 16-bit dividend.\n    B: 8-bit divisor.\n\nOutput ports:\n    result: 16-bit quotient.\n    odd: 16-bit remainder.\n\nImplementation:\nThe module uses two always blocks to perform the division operation.\nThe first always block is a combinational block triggered by any change in the input values A and B. It updates the values of two registers, a_reg and b_reg, with the values of A and B, respectively.\nThe second always block is also a combinational block triggered by any change in the input values A and B.\n\nGive me the complete code.\n\nYou can refer these documents:\n\n[Example Chunk 1]\nThe provided 16-bit adder `add16` module has been created for you. Please implement the circuit module based on the diagram below, considering the carry when adding the 16th bit.\n\n- Module Declaration\n```verilog\nmodule top_module(\n    input [31:0] a,\n    input [31:0] b,\n    output [31:0] sum\n);\n```\nmodule top_module(\n    input [31:0] a,\n    input [31:0] b,\n    output [31:0] sum\n);\n    wire [15:0] sum1,sum2,sum3;\n    wire cout,cout1;\n    add16 ins1(a[15:0], b[15:0], 0, sum1, cout);\n    add16 ins2(a[31:16], b[31:16], 0, sum2, cout1);\n    add16 ins3(a[31:16], b[31:16], 1, sum3, cout1);\n    always @(*) begin\n        case (cout)\n            1'b0:begin \n                sum[31:0] = {sum2[15:0],sum1[15:0]};\n            end\n            1'b1:begin\n                sum = {sum3,sum1};\n            end\n        endcase\n    end\nendmodule\n\n[Exa",
+    "retrieved_examples": [
+      {
+        "rank": 1,
+        "score": 0.7482908964157104,
+        "chunk_idx": 811,
+        "text": "The provided 16-bit adder `add16` module has been created for you. Please implement the circuit module based on the diagram below, considering the carry when adding the 16th bit.\n\n- Module Declaration..."
+      },
+      {
+        "rank": 2,
+        "score": 0.7327280044555664,
+        "chunk_idx": 812,
+        "text": "I have provided you with a 16-bit adder module add16. Please implement the addition-subtraction module as shown in the following diagram. Use a 32-bit \"XOR gate\" to determine between addition and subt..."
+      }
+    ],
+    "retrieved_knowledge": [
+      {
+        "rank": 9,
+        "score": 0.6906218528747559,
+        "chunk_idx": 1876,
+        "text": "After the initialization to determine the final arithmetic sign, the repeat statement executes the statements in the begin-end block 16 times. Each time, the quotient   and dividend are shifted left o..."
+      },
+      {
+        "rank": 17,
+        "score": 0.6595924496650696,
+        "chunk_idx": 2118,
+        "text": "B. Build the different circuits suggested above. Instantiate an d connect the 16bit adder modules  built in part A to do this. Ignore the carryout from the most significant bit. For  each circuit, bui..."
+      },
+      {
+        "rank": 26,
+        "score": 0.6508817672729492,
+        "chunk_idx": 1872,
+        "text": "The divide starts  by zeroing  the done output  and waiting  for go to be TRUE. These two signals are the handshake signals that allow the divide module to communicate and synchronize with other modul..."
+      }
+    ]
+  },
+  {
+    "task": "edge_detect",
+    "prompt_prefix": "Please act as a professional verilog designer.\n\nImplement a module for edge detection. There is a slowly changing 1-bit signal a. When \"a\" changes from 0 to 1, the indicating signal rise is 1. When \"a\" changes from 1 to 0, the falling edge of signal a is shown, the indicating signal down is 1. rise or down will be set to 1 on the next clock when the corresponding edge appears, and then return to 0 until the corresponding edge appears again.\n\nModule name:  \n    edge_detect      \n\nInput ports:\n    clk: Clock signal.\n    rst_n: Reset signal (active low).\n    a: Input signal.\n\nOutput ports:\n    rise: Output signal indicating a rising edge.\n    down: Output signal indicating a falling edge.\n\nImplementation:\nThe edge_detect module detects rising and falling edges in the input signal a and generates corresponding output signals rise and down. The rising and falling edges are detected on the positive edge of the clock signal clk. If a rising edge is detected, the rise output signal is set to 1. If a falling edge is detected, the down output signal is set to 1. Otherwise, both output signals are set to 0. These output signals are synchronized with the clock and remain set to 1 until the corresponding edge appears again.\n\nGive me the complete code.\n\nYou can refer these documents:\n\n[Example Chunk 1]\nFor each 8-bit container, within one clock cycle, a detection process is performed when the input signal changes from 0 to 1 for the next cycle. (Both rising and falling edges are triggered). The output bit should be set when the corresponding bit changes from 0 to 1.\n\nBelow is the waveform example. For clarification, `in[1]` and `anyedge[1]` are displayed separately.\n\n- **Module Declaration**\n```verilog\nmodule top_module (\n    input clk,\n    input [7:0] in,\n    output [7:0] anyedge\n);\n```\nmodule top_module (\n    input clk,\n    input [7:0] in,\n    output [7:0] anyedge\n);\n   reg [7:0] temp;\n   always @(posedge clk) begin\n       temp <= in;\n       anyedge <= temp ^ in;\n   end\nendmodu",
+    "retrieved_examples": [
+      {
+        "rank": 1,
+        "score": 0.7868866920471191,
+        "chunk_idx": 878,
+        "text": "For each 8-bit container, within one clock cycle, a detection process is performed when the input signal changes from 0 to 1 for the next cycle. (Both rising and falling edges are triggered). The outp..."
+      },
+      {
+        "rank": 2,
+        "score": 0.759528398513794,
+        "chunk_idx": 877,
+        "text": "For each 8-bit container, within one clock cycle, there is a detection when the input signal changes from 0 to 1 in the next cycle (similar to rising edge detection). When the corresponding bit change..."
+      }
+    ],
+    "retrieved_knowledge": [
+      {
+        "rank": 7,
+        "score": 0.6657889485359192,
+        "chunk_idx": 1175,
+        "text": "The first port_tchk refers to the asynchronous c ontrol signal and will normally have an edge identifier a ssociated with it to indicate which transition corresponds to the release from the  active st..."
+      },
+      {
+        "rank": 9,
+        "score": 0.6575638055801392,
+        "chunk_idx": 2627,
+        "text": "Clock\tis\tbasically\ta\tperiodic\tsquare\tsignal\tsuch\tthat\tit\tstays\tat\tlogic\tlevel\tzero and\tone\tfor\tcertain\ttime\tintervals.\tMost\tdigital\tsystems\tneed\ta\tclock\tsignal\tto operate\tin\tsynchronous\tmanner.\tIn\tsuc..."
+      },
+      {
+        "rank": 10,
+        "score": 0.6494388580322266,
+        "chunk_idx": 1724,
+        "text": "A common problem when looking at wave files is trying to figure out what data is seen at a clock edge if the data changes at the same time as the clock. If you follow the suggestion for unit delay seq..."
+      }
+    ]
+  },
+  {
+    "task": "freq_div",
+    "prompt_prefix": "Please act as a professional verilog designer.\n\nImplement a frequency divider that the input clock frequency of 100MHz signal, and the outputs are 3 clock frequencies: 50MHz, 10MHz, 1MHz.\n\nModule name:  \n    freq_div      \n\nInput ports:\n    CLK_in: Input clock signal\n    RST: Reset signal\n\nOutput ports:\n    CLK_50: Output clock signal with a frequency of CLK_in divided by 2.\n    CLK_10: Output clock signal with a frequency of CLK_in divided by 10.\n    CLK_1: Output clock signal with a frequency of CLK_in divided by 100.\n\nImplementation:\nThe module uses three counters to divide the input clock frequency. \nCLK_50 generation:\nOn every positive edge of CLK_in or RST, if RST is active, CLK_50 is set to 0.\nOtherwise, CLK_50 is toggled by inverting its current value.\nCLK_10 generation:\nOn every positive edge of CLK_in or RST, if RST is active, CLK_10 is set to 0, and the counter cnt_10 is reset to 0.\nIf the counter cnt_10 reaches a value of 4, CLK_10 is toggled by inverting its current value, and the counter cnt_10 is reset to 0.\nOtherwise, the counter cnt_10 is incremented by 1.\nCLK_1 generation:\nOn every positive edge of CLK_in or RST, if RST is active, CLK_1 is set to 0, and the counter cnt_100 is reset to 0.\nIf the counter cnt_100 reaches a value of 49, CLK_1 is toggled by inverting its current value, and the counter cnt_100 is reset to 0.\nOtherwise, the counter cnt_100 is incremented by 1.\n\nGive me the complete code.\n\nYou can refer these documents:\n\n[Example Chunk 1]\nFor each 8-bit container, within one clock cycle, a detection process is performed when the input signal changes from 0 to 1 for the next cycle. (Both rising and falling edges are triggered). The output bit should be set when the corresponding bit changes from 0 to 1.\n\nBelow is the waveform example. For clarification, `in[1]` and `anyedge[1]` are displayed separately.\n\n- **Module Declaration**\n```verilog\nmodule top_module (\n    input clk,\n    input [7:0] in,\n    output [7:0] anyedge\n);\n```\nmodule top_modu",
+    "retrieved_examples": [
+      {
+        "rank": 2,
+        "score": 0.6574568748474121,
+        "chunk_idx": 878,
+        "text": "For each 8-bit container, within one clock cycle, a detection process is performed when the input signal changes from 0 to 1 for the next cycle. (Both rising and falling edges are triggered). The outp..."
+      },
+      {
+        "rank": 3,
+        "score": 0.656825602054596,
+        "chunk_idx": 761,
+        "text": "CRC_16_serial\n//module CRC_16_serial \n//Module function: The module is a coding circuit of crc-16 check code, which uses a serial linear shift stage\nmodule CRC_16_serial(clk,rst,load,d_finish,crc_in,c..."
+      }
+    ],
+    "retrieved_knowledge": [
+      {
+        "rank": 1,
+        "score": 0.6971970200538635,
+        "chunk_idx": 2767,
+        "text": "Hence,\twe\tmay\tneed\tto\tchange\tit.\tModule\tperforming\tthis\tis\tcalled\tfrequency divider.\tCounters\tcan\tbe\tused\tfor\tthis\tpurpose.\tWhat\twe\thave\tto\tdo\tis\tfeeding the\tclock\tsignal\tas\tinput\tand\tobtaining\tnew\tcl..."
+      },
+      {
+        "rank": 4,
+        "score": 0.650443971157074,
+        "chunk_idx": 2795,
+        "text": "The\toutputs\tof\tthis\tmodule\tare\t sck ,\t mosi ,\t ss ,\tand\t busy .\tThe\tfirst\tthree\tof\tthese are\tdirectly\tassociated\twith\tthe\tSPI\tlines.\tThe\tfourth\toutput\tshows\tif\tthe\tmodule is\tbusy\twhile\ttransmitting\tda..."
+      },
+      {
+        "rank": 7,
+        "score": 0.6391003131866455,
+        "chunk_idx": 2765,
+        "text": "Here,\ta\tnumber\tof\tclock\tpulses\tare\tcounted.\tIf\tthe\tperiod\tof\tthe\tclock\tis\tknown, then\tthe\ttotal\ttime\tpassed\tduring\tcounting\toperation\tcan\tbe\tcalculated.\tThe\tthird usage\tarea\tof\tthe\tcounter\tis\tin\tfrequ..."
+      }
+    ]
+  },
+  {
+    "task": "fsm",
+    "prompt_prefix": "Please act as a professional verilog designer.\n\nImplement a Mealy FSM detection circuit that detects a single-bit input IN. When the input is 10011, output MATCH is 1, and MATCH is 0 in other cases. Support for continuous input and loop detection. \n\nModule name:  \n    fsm               \nInput ports:\n    IN: Input signal to the FSM.\n    CLK: Clock signal used for synchronous operation.\n    RST: Reset signal to initialize the FSM.\nOutput ports:\n    MATCH: Output signal indicating a match condition based on the FSM state.\n\nImplementation:\nThe module implements an FSM detection.\nOn every change in the input signal (IN) or positive edge of CLK or RST, if RST is active, the output signal MATCH is set to 0.\nIf the sequence of inputs IN is 1, 0, 0, 1, 1, the MATCH signal is 1 at the same time as the last occurrence of IN=1. If the sequence of inputs IN is 1, 0, 0, 1, 1, 0, 0, 1, 1, the MATCH signal becomes 1 at the fifth and ninth of IN; otherwise, it is set to 0.\n\nGive me the complete code.\n\nYou can refer these documents:\n\n[Example Chunk 1]\nmodule fsm\n(output  reg    cS1, cS0,\ninput in, clock);\nalways @(posedge  clock) begin\ncS1<= in & cS0;\ncS0 <= in | cS1;\nend\nendmodule\n\n[Example Chunk 2]\nFor each 8-bit container, within one clock cycle, a detection process is performed when the input signal changes from 0 to 1 for the next cycle. (Both rising and falling edges are triggered). The output bit should be set when the corresponding bit changes from 0 to 1.\n\nBelow is the waveform example. For clarification, `in[1]` and `anyedge[1]` are displayed separately.\n\n- **Module Declaration**\n```verilog\nmodule top_module (\n    input clk,\n    input [7:0] in,\n    output [7:0] anyedge\n);\n```\nmodule top_module (\n    input clk,\n    input [7:0] in,\n    output [7:0] anyedge\n);\n   reg [7:0] temp;\n   always @(posedge clk) begin\n       temp <= in;\n       anyedge <= temp ^ in;\n   end\nendmodule\n\n[Knowledge Chunk 1]\nInternal to the fsmmodule, they are called LTand respectively.  Module fsm also has ",
+    "retrieved_examples": [
+      {
+        "rank": 2,
+        "score": 0.6705737113952637,
+        "chunk_idx": 523,
+        "text": "module fsm\n(output  reg    cS1, cS0,\ninput in, clock);\nalways @(posedge  clock) begin\ncS1<= in & cS0;\ncS0 <= in | cS1;\nend\nendmodule"
+      },
+      {
+        "rank": 3,
+        "score": 0.6705239415168762,
+        "chunk_idx": 878,
+        "text": "For each 8-bit container, within one clock cycle, a detection process is performed when the input signal changes from 0 to 1 for the next cycle. (Both rising and falling edges are triggered). The outp..."
+      }
+    ],
+    "retrieved_knowledge": [
+      {
+        "rank": 1,
+        "score": 0.6747439503669739,
+        "chunk_idx": 1858,
+        "text": "Internal to the fsmmodule, they are called LTand respectively.  Module fsm also has a reset input and a clock ( ck) input. The module outputs are the control points on the registers (yLoad, yClear, xL..."
+      },
+      {
+        "rank": 4,
+        "score": 0.6442931890487671,
+        "chunk_idx": 2121,
+        "text": "In this project, each two-person team will use Verilog to create a model of part of a floppy disk controller. A floppy disk controller takes a stream of data bits  mingled with a clock signal, decodes..."
+      },
+      {
+        "rank": 25,
+        "score": 0.621587336063385,
+        "chunk_idx": 1697,
+        "text": "The best wa y to avoid mismatched ports is to adopt some simple rules for port order. For simple modules with one output (such as a mux), use the same rules as those that apply to  the Verilog built-i..."
+      }
+    ]
+  },
+  {
+    "task": "multi_16bit",
+    "prompt_prefix": "Please act as a professional verilog designer.\n\nImplement the design of an unsigned 16-bit multiplier. It utilizes shift and accumulate operations to generate the product output (yout). The module also includes control signals such as clock (clk), reset (rst_n), and start (start), along with a completion flag (done) indicating the completion of the multiplication operation.\n\nModule name:  \n    multi_16bit  \n\nInput ports:\n    clk: Chip clock signal.\n    rst_n: Active-low reset signal. Defined as 0 for chip reset and 1 for reset signal inactive.\n    start: Chip enable signal to initiate the multiplication operation.\n    ain: Input signal representing the multiplicand (a) with a data width of 16 bits.\n    bin: Input signal representing the multiplier (b) with a data width of 16 bits.\n\nOutput ports:\n    yout: Product output signal with a data width of 32 bits.\n    done: Chip output flag signal. Defined as 1 indicates the completion of the multiplication operation.\n\nImplementation:\nData bit control:\nOn every positive edge of the clock signal (clk) or the falling edge of the reset signal (rst_n), the shift count register (i) is updated.\nIf the reset signal (rst_n) is low, indicating a reset condition, the shift count register (i) is set to 0.\nIf the start signal is active (start) and the shift count register (i) is less than 17, the shift count register (i) increments by 1.\nIf the start signal is inactive (!start), the shift count register (i) is reset to 0.\nMultiplication completion flag generation:\nOn every positive edge of the clock signal (clk) or the falling edge of the reset signal (rst_n), the multiplication completion flag (done_r) is updated.\nIf the reset signal (rst_n) is low, the multiplication completion flag (done_r) is set to 0.\nIf the shift count register (i) is equal to 16, indicating the completion of the multiplication operation, the multiplication completion flag (done_r) is set to 1.\nIf the shift count register (i) is equal to 17, the multiplication co",
+    "retrieved_examples": [
+      {
+        "rank": 1,
+        "score": 0.7152358293533325,
+        "chunk_idx": 811,
+        "text": "The provided 16-bit adder `add16` module has been created for you. Please implement the circuit module based on the diagram below, considering the carry when adding the 16th bit.\n\n- Module Declaration..."
+      },
+      {
+        "rank": 2,
+        "score": 0.7086716890335083,
+        "chunk_idx": 458,
+        "text": "module mark1Mod;\nreg  [15:0] signed      m [0:8191];      // signed 8192 x 16 bit memory\nreg [12:0] signed pc; // signed 13 bit program counter\nreg [12:0] signed acc;                 // signed 13 bit ..."
+      }
+    ],
+    "retrieved_knowledge": [
+      {
+        "rank": 5,
+        "score": 0.6827080845832825,
+        "chunk_idx": 2821,
+        "text": "Listing\t13.4 .\tThis\tmodule\thas\tfour\tinputs\tas\tfollows.\t clk \trepresents the\tmain\tclock\tto\tbe\tfed\tto\tthe\tmodule.\t add \tis\tfor\tstarting\tthe\taddition\toperation. number1 \tand\t number2 \tstand\tfor\tfloating-..."
+      },
+      {
+        "rank": 15,
+        "score": 0.6619449853897095,
+        "chunk_idx": 2805,
+        "text": "This\tmodule\thas\tsix\tinputs\tas\t clk ,\t reset_n ,\t ena ,\t addr ,\t rw ,\tand\t data_wr .\t clk corresponds\tto\tthe\tclock\tsignal\tto\tbe\tused\tin\tthe\tmodule.\t reset_n \tindicates\tthe active\tlow\treset.\t ena \tis\tfo..."
+      },
+      {
+        "rank": 39,
+        "score": 0.6402772068977356,
+        "chunk_idx": 2082,
+        "text": "Consider a behavioral model of a pipelined multiplier shown in Example 8.12. The latency for the multiplier is four clock periods and it can accept a new set of inputs each clock period. A positive ed..."
+      }
+    ]
+  },
+  {
+    "task": "multi_booth_8bit",
+    "prompt_prefix": "Please act as a professional verilog designer.\n\nImplement an 8-bit Radix-4 booth multiplier that performs the multiplication of two 8-bit inputs (a and b) using the Booth algorithm. It utilizes a clock signal (clk), and a reset signal (reset), and provides the product output (p) and a ready signal (rdy). The ready signal (rdy) is set to 1 to indicate the completion of the multiplication process.\n\nModule name:  \n   multi_booth_8bit  \n\nInput ports:\n   clk: Clock signal used for synchronous operation.\n   reset: Reset signal used to initialize the multiplier module.\n   a: 8-bit input representing the multiplicand.\n   b: 8-bit input representing the multiplier.\n\nOutput ports:\n   p: 16-bit output representing the product of the multiplication.\n   rdy: Ready signal indicating the completion of the multiplication operation.\n\nImplementation:\nOn the positive edge of the clock signal (clk) or the positive edge of the reset signal (reset), the module performs the multiplication process.\nIf the reset signal (reset) is high, two 16-bit registers multiplier <= {{8{a[7]}}, a} and multiplicand <= {{8{b[7]}}, b}. \nIf the reset signal (reset) is low, indicating normal operation, the module checks if the counter (5bit ctr) is less than 16.\nIf the counter (ctr) is less than 16, the multiplicand register (multiplicand) is left-shifted by 1 to simulate the Booth algorithm's shifting operation.\nIf the current bit of the multiplier register (multiplier[ctr]) is 1, indicating a positive Booth encoding, the product register (p) accumulates the value of the multiplicand register (multiplicand).\nThe counter (ctr) is incremented by 1. Once the counter (ctr) reaches 16, indicating the completion of the multiplication process, the ready signal (rdy) is set to 1.\n\nGive me the complete code.\n\nYou can refer these documents:\n\n[Example Chunk 1]\nhigh_radix_multiplication\n\n\nmodule multiplier (clk,reset,x,y,out);\ninput clk,reset;\ninput  [15:0] x,y;\noutput reg [31:0] out;\n\nreg [2:0] c=0 ;\n \nreg   [31:0] pp",
+    "retrieved_examples": [
+      {
+        "rank": 1,
+        "score": 0.6748488545417786,
+        "chunk_idx": 745,
+        "text": "high_radix_multiplication\n\n\nmodule multiplier (clk,reset,x,y,out);\ninput clk,reset;\ninput  [15:0] x,y;\noutput reg [31:0] out;\n\nreg [2:0] c=0 ;\n \nreg   [31:0] pp=0; //partial products\nreg   [31:0] spp=..."
+      },
+      {
+        "rank": 2,
+        "score": 0.673099935054779,
+        "chunk_idx": 865,
+        "text": "Use an active high level synchronous reset signal (Reset) to create 8 D flip-flops. All flip-flops are triggered by the rising edge signal of the clock.\n- **Module Declaration**\n```verilog\nmodule top_..."
+      }
+    ],
+    "retrieved_knowledge": [
+      {
+        "rank": 4,
+        "score": 0.6563006639480591,
+        "chunk_idx": 2821,
+        "text": "Listing\t13.4 .\tThis\tmodule\thas\tfour\tinputs\tas\tfollows.\t clk \trepresents the\tmain\tclock\tto\tbe\tfed\tto\tthe\tmodule.\t add \tis\tfor\tstarting\tthe\taddition\toperation. number1 \tand\t number2 \tstand\tfor\tfloating-..."
+      },
+      {
+        "rank": 33,
+        "score": 0.6191938519477844,
+        "chunk_idx": 2118,
+        "text": "B. Build the different circuits suggested above. Instantiate an d connect the 16bit adder modules  built in part A to do this. Ignore the carryout from the most significant bit. For  each circuit, bui..."
+      },
+      {
+        "rank": 37,
+        "score": 0.6177178025245667,
+        "chunk_idx": 2805,
+        "text": "This\tmodule\thas\tsix\tinputs\tas\t clk ,\t reset_n ,\t ena ,\t addr ,\t rw ,\tand\t data_wr .\t clk corresponds\tto\tthe\tclock\tsignal\tto\tbe\tused\tin\tthe\tmodule.\t reset_n \tindicates\tthe active\tlow\treset.\t ena \tis\tfo..."
+      }
+    ]
+  },
+  {
+    "task": "multi_pipe_4bit",
+    "prompt_prefix": "Please act as a professional verilog designer.\n\nImplement the design of 4bit unsigned number pipeline multiplier. It consists of two levels of registers to store intermediate values and control the multiplication process.\n\nModule name:  \n    multi_pipe_4bit \n\nInput ports:\n    clk: Clock signal used for synchronous operation.\n    rst_n: Active-low reset signal. Defined as 0 for chip reset and 1 for reset signal inactive.\n    mul_a: Input signal representing the multiplicand with a data width of \"size\" bits.\n    mul_b: Input signal representing the multiplier with a data width of \"size\" bits.\t\n\nOutput ports:\n    mul_out: Product output signal with a data width of 2*size bits.\n\nParameter:\n    size = 4\n\nImplementation:\nExtension of input signals:\nThe input signals (mul_a and mul_b) are extended by adding \"size\" number of zero bits at the most significant bit positions.\nMultiplication operation:\nThe module uses a generate block to perform multiplication for each bit position of the multiplier (mul_b) and generate the partial products.\nFor each bit position i from 0 to size-1, the partial product is calculated as follows:\nIf the corresponding bit in the multiplier is 1, the multiplicand is left-shifted by i positions.\nIf the corresponding bit in the multiplier is 0, the partial product is set to 0 ('d0).\nAdd of partial products:\nThe module uses registers to store the intermediate sum values.\nOn the positive edge of the clock signal (clk) or the falling edge of the reset signal (rst_n), the module performs add operations.\nIf the reset signal (rst_n) is low, indicating a reset condition, the registers are set to 0.\nIf the reset signal (rst_n) is high, the registers are updated with the sum of the corresponding partial products.\nFinal product calculation:\nOn the positive edge of the clock signal (clk) or the falling edge of the reset signal (rst_n), the module calculates the final product.\nIf the reset signal (rst_n) is low, indicating a reset condition, the product output (",
+    "retrieved_examples": [
+      {
+        "rank": 1,
+        "score": 0.6889424324035645,
+        "chunk_idx": 744,
+        "text": "pipelined_multiplier\nmodule MULTI_32bit(clk, rst,A, B, F);\n   `define BIAS 8'b01111111\n   input clk, rst;\n   input [31:0]A;\n   input [31:0]B;\n\n   output [31:0]F;\n   reg [31:0]F;\n\t\n\n//   reg [1:0]sign;..."
+      },
+      {
+        "rank": 3,
+        "score": 0.6689906120300293,
+        "chunk_idx": 745,
+        "text": "high_radix_multiplication\n\n\nmodule multiplier (clk,reset,x,y,out);\ninput clk,reset;\ninput  [15:0] x,y;\noutput reg [31:0] out;\n\nreg [2:0] c=0 ;\n \nreg   [31:0] pp=0; //partial products\nreg   [31:0] spp=..."
+      }
+    ],
+    "retrieved_knowledge": [
+      {
+        "rank": 2,
+        "score": 0.6713533401489258,
+        "chunk_idx": 2821,
+        "text": "Listing\t13.4 .\tThis\tmodule\thas\tfour\tinputs\tas\tfollows.\t clk \trepresents the\tmain\tclock\tto\tbe\tfed\tto\tthe\tmodule.\t add \tis\tfor\tstarting\tthe\taddition\toperation. number1 \tand\t number2 \tstand\tfor\tfloating-..."
+      },
+      {
+        "rank": 6,
+        "score": 0.6569457054138184,
+        "chunk_idx": 2082,
+        "text": "Consider a behavioral model of a pipelined multiplier shown in Example 8.12. The latency for the multiplier is four clock periods and it can accept a new set of inputs each clock period. A positive ed..."
+      },
+      {
+        "rank": 8,
+        "score": 0.6493262648582458,
+        "chunk_idx": 2805,
+        "text": "This\tmodule\thas\tsix\tinputs\tas\t clk ,\t reset_n ,\t ena ,\t addr ,\t rw ,\tand\t data_wr .\t clk corresponds\tto\tthe\tclock\tsignal\tto\tbe\tused\tin\tthe\tmodule.\t reset_n \tindicates\tthe active\tlow\treset.\t ena \tis\tfo..."
+      }
+    ]
+  },
+  {
+    "task": "multi_pipe_8bit",
+    "prompt_prefix": "Please act as a professional verilog designer.\n\nImplement the design of unsigned 8bit multiplier based on pipelining processing. It utilizes a clock signal (clk), an active-low reset signal (rst_n), an input enable signal (mul_en_in), and provides an output enable signal (mul_en_out) and the product output (mul_out) of size 16 bits.\n\nModule name:  \n    multi_pipe_8bit \n\nInput ports:\n    clk: Clock signal used for synchronous operation.\n    rst_n: Active-low reset signal. Defined as 0 for chip reset and 1 for reset signal inactive.\n    mul_en_in: Input enable signal that controls the multiplication operation.\n    mul_a: Input signal representing the multiplicand with a data width of 8 bits.\n    mul_b: Input signal representing the multiplier with a data width of 8 bits.\n\nOutput ports:\n    mul_en_out: Output enable signal indicating if the multiplication operation is enabled.\n    mul_out: Product output signal with a data width of 16 bits.\n\nImplementation:\nThe module utilizes a pipeline architecture to improve performance. It consists of several key components:\nInput Control:\nThe module includes an input enable signal, mul_en_in, which controls the multiplication operation.\nOn the positive edge of the clock signal, the module samples the input enable signal and stores it in a register, mul_en_out_reg.\nThe output enable signal, mul_en_out, is derived from the most significant bit of mul_en_out_reg, indicating whether the multiplication operation is enabled.\n\nInput Registers:\nThe module includes registers, mul_a_reg and mul_b_reg, to store the input multiplicand and multiplier, respectively.\nOn the positive edge of the clock signal, the module samples the input values and stores them in the corresponding registers.\nThe registers are only updated when the input enable signal is active.\n\nPartial Product Generation:\nThe module generates partial products by performing bitwise operations between the multiplicand and the individual bits of the multiplier.\nIt uses conditional ",
+    "retrieved_examples": [
+      {
+        "rank": 1,
+        "score": 0.6791753768920898,
+        "chunk_idx": 744,
+        "text": "pipelined_multiplier\nmodule MULTI_32bit(clk, rst,A, B, F);\n   `define BIAS 8'b01111111\n   input clk, rst;\n   input [31:0]A;\n   input [31:0]B;\n\n   output [31:0]F;\n   reg [31:0]F;\n\t\n\n//   reg [1:0]sign;..."
+      },
+      {
+        "rank": 2,
+        "score": 0.6599255800247192,
+        "chunk_idx": 458,
+        "text": "module mark1Mod;\nreg  [15:0] signed      m [0:8191];      // signed 8192 x 16 bit memory\nreg [12:0] signed pc; // signed 13 bit program counter\nreg [12:0] signed acc;                 // signed 13 bit ..."
+      }
+    ],
+    "retrieved_knowledge": [
+      {
+        "rank": 6,
+        "score": 0.648634672164917,
+        "chunk_idx": 2805,
+        "text": "This\tmodule\thas\tsix\tinputs\tas\t clk ,\t reset_n ,\t ena ,\t addr ,\t rw ,\tand\t data_wr .\t clk corresponds\tto\tthe\tclock\tsignal\tto\tbe\tused\tin\tthe\tmodule.\t reset_n \tindicates\tthe active\tlow\treset.\t ena \tis\tfo..."
+      },
+      {
+        "rank": 7,
+        "score": 0.6465415358543396,
+        "chunk_idx": 2082,
+        "text": "Consider a behavioral model of a pipelined multiplier shown in Example 8.12. The latency for the multiplier is four clock periods and it can accept a new set of inputs each clock period. A positive ed..."
+      },
+      {
+        "rank": 10,
+        "score": 0.6416103839874268,
+        "chunk_idx": 2821,
+        "text": "Listing\t13.4 .\tThis\tmodule\thas\tfour\tinputs\tas\tfollows.\t clk \trepresents the\tmain\tclock\tto\tbe\tfed\tto\tthe\tmodule.\t add \tis\tfor\tstarting\tthe\taddition\toperation. number1 \tand\t number2 \tstand\tfor\tfloating-..."
+      }
+    ]
+  },
+  {
+    "task": "parallel2serial",
+    "prompt_prefix": "Please act as a professional verilog designer.\n\nImplement a module for parallel-to-serial conversion, where every four input bits are converted to a serial one bit output (from MSB to LSB). The output signal valid_out is set to 1 to indicate the availability of valid serial output. When valid_out = 1, the most significant bit of d is output, and the remaining three bits are output sequentially in the following 3 cycles.\n\nModule name:  \n    parallel2serial     \n\nInput ports:\n    clk: Clock signal used for synchronous operations.\n    rst_n: Reset signal. Defined as 0 for reset and 1 for reset signal inactive.\n    d: 4-bit parallel data input.\n\nOutput ports:\n    valid_out: Valid signal indicating the availability of serial output.\n    dout: Serial output representing the converted data.\n\nImplementation:\nThe most significant bit of the parallel input is assigned to the serial output (dout). On each clock cycle, if the counter (cnt) is 3, indicating the last bit of the parallel input, the module updates the data register (data) with the parallel input (d), resets the counter (cnt) to 0, and sets the valid signal (valid) to 1.\nOtherwise, the module increments the counter (cnt) by 1, sets the valid signal (valid) to 0, and shifts the data register (data) one bit to the left, with the most significant bit shifted to the least significant bit.\nCounter Register: If the reset signal (rst_n) is high, the register (cnt) is incremented by 1.\n\nGive me the complete code.\n\nYou can refer these documents:\n\n[Example Chunk 1]\nCRC_16_serial\n//module CRC_16_serial \n//Module function: The module is a coding circuit of crc-16 check code, which uses a serial linear shift stage\nmodule CRC_16_serial(clk,rst,load,d_finish,crc_in,crc_out); \ninput clk; //Clk signal\ninput rst; //Reset signal\ninput load; //Start encoding the signal\ninput d_finish; //Encode the end signal\ninput crc_in; //The word input to be encoded\noutput crc_out; //Code word output after encoding\nreg crc_out; //Code word output st",
+    "retrieved_examples": [
+      {
+        "rank": 1,
+        "score": 0.6746041178703308,
+        "chunk_idx": 761,
+        "text": "CRC_16_serial\n//module CRC_16_serial \n//Module function: The module is a coding circuit of crc-16 check code, which uses a serial linear shift stage\nmodule CRC_16_serial(clk,rst,load,d_finish,crc_in,c..."
+      },
+      {
+        "rank": 2,
+        "score": 0.6729059219360352,
+        "chunk_idx": 871,
+        "text": "Implement the following circuit:\n\n- **Module Declaration**  \n```verilog\nmodule top_module (\n    input clk,\n    input d, \n    input r,   // synchronous reset\n    output q);\n```\nmodule top_module (\n    ..."
+      }
+    ],
+    "retrieved_knowledge": [
+      {
+        "rank": 3,
+        "score": 0.6698527336120605,
+        "chunk_idx": 2821,
+        "text": "Listing\t13.4 .\tThis\tmodule\thas\tfour\tinputs\tas\tfollows.\t clk \trepresents the\tmain\tclock\tto\tbe\tfed\tto\tthe\tmodule.\t add \tis\tfor\tstarting\tthe\taddition\toperation. number1 \tand\t number2 \tstand\tfor\tfloating-..."
+      },
+      {
+        "rank": 22,
+        "score": 0.6410804986953735,
+        "chunk_idx": 2805,
+        "text": "This\tmodule\thas\tsix\tinputs\tas\t clk ,\t reset_n ,\t ena ,\t addr ,\t rw ,\tand\t data_wr .\t clk corresponds\tto\tthe\tclock\tsignal\tto\tbe\tused\tin\tthe\tmodule.\t reset_n \tindicates\tthe active\tlow\treset.\t ena \tis\tfo..."
+      },
+      {
+        "rank": 25,
+        "score": 0.6386039853096008,
+        "chunk_idx": 2122,
+        "text": "The other  output  from  the disk media  isRDDATA .RDDATA  is the stream  of data bits mingled  with  the clock  signal. Module DECODE  extracts  the data  from  the clock  signal and presents both  t..."
+      }
+    ]
+  },
+  {
+    "task": "pe",
+    "prompt_prefix": "Please act as a professional verilog designer.\n\nImplement a Multiplying Accumulator for 32bit integer. In the MAC_PE, there is a register that stores the partial sum (the intermediate accumulation result), and in each cycle, the result of \u201ca multiplied by b\u201d will be accumulated in this register, and the \u201cc\u201d shows the value of the register.\n\nModule name:  \n    pe   \n\nInput ports:\n    clk: Clock signal used for synchronous operations.\n    rst: Reset signal. Defined as 1 for reset and 0 for reset signal inactive.\n    a: 32-bit input operand A.\n    b: 32-bit input operand B.\n\nOutput ports:\n    c: 32-bit output representing the accumulated result.\n\nImplementation:\nThe module implements a parallel multiplier and accumulator using registers and an always block. It multiplies the input operands and accumulates the result into an output register.\nAccumulator Register:\nThe module includes a register, c, to store the accumulated result.\nOn the positive edge of the clock signal (clk) or the positive edge of the reset signal (rst), the module updates the register.\nIf the reset signal (rst) is high, indicating a reset condition, the register (c) is set to 0. If the reset signal (rst) is low, the register (c) is updated by adding the product of the input operands (a and b) to its current value.\nMultiplication and Accumulation:\nInside the always block, the module performs the multiplication and accumulation operation. If the reset signal (rst) is high, the register (c) is set to 0. If the reset signal (rst) is low, the module adds the product of the input operands (a and b) to the register (c).\n\nGive me the complete code.\n\nYou can refer these documents:\n\n[Example Chunk 1]\nmodule mark1Pipe;\nreg[15:0] signed m [0:8191]; //signed 8192 x 16 bit memory\nreg [12:0] signed pc; // signed 13 bit program counter\nreg [12:0] signed acc; // signed 13 bit accumulator\nreg [15:0] ir; // 16 bit instruction register\nreg ck; // a clock  signal\nalways @(posedge ck) begin\nir <=  m [pc];\npc <= pc  + 1;\ne",
+    "retrieved_examples": [
+      {
+        "rank": 1,
+        "score": 0.696483850479126,
+        "chunk_idx": 470,
+        "text": "module mark1Pipe;\nreg[15:0] signed m [0:8191]; //signed 8192 x 16 bit memory\nreg [12:0] signed pc; // signed 13 bit program counter\nreg [12:0] signed acc; // signed 13 bit accumulator\nreg [15:0] ir; /..."
+      },
+      {
+        "rank": 4,
+        "score": 0.6765991449356079,
+        "chunk_idx": 451,
+        "text": "module mark1;\nreg [15:0] signed m [0:8191]; //signed 8192 x 16 bit memory\nreg [12:0] signed pc; // signed 13 bit program counter\nreg [12:0] signed acc; // s igned 13 bit accumulator\nreg [15:0] ir; // ..."
+      }
+    ],
+    "retrieved_knowledge": [
+      {
+        "rank": 2,
+        "score": 0.6899659633636475,
+        "chunk_idx": 2521,
+        "text": "An example of a sequential circuit is given in Figure A.35. It adds together the values of the k-bit input Xover successive clock cycles, and stores the sum of these values into a k-bit register. Such..."
+      },
+      {
+        "rank": 3,
+        "score": 0.6768254041671753,
+        "chunk_idx": 2821,
+        "text": "Listing\t13.4 .\tThis\tmodule\thas\tfour\tinputs\tas\tfollows.\t clk \trepresents the\tmain\tclock\tto\tbe\tfed\tto\tthe\tmodule.\t add \tis\tfor\tstarting\tthe\taddition\toperation. number1 \tand\t number2 \tstand\tfor\tfloating-..."
+      },
+      {
+        "rank": 18,
+        "score": 0.6350899338722229,
+        "chunk_idx": 2028,
+        "text": "The example discussed  above is expanded here in Example 7.4 to include a specification for the behavior  of the circuit when it is reset. Module accumulate has ports for the output ( qout ), ports fo..."
+      }
+    ]
+  },
+  {
+    "task": "pulse_detect",
+    "prompt_prefix": "Please act as a professional verilog designer.\n\nImplement a module for pulse detection. The 1-bit input signal data_in is a continuous input, which is triggered by clk. When \"data_in\" changes from 0 to 1 to 0(3 cycles), this is considered as a \"pulse\". The indicating signal dataout is 1 at the end cycle of the \"pulse\", and then returns to 0 until the corresponding pulse appears again. For example, if data_in is 01010(5 cycles), the data_out is 00101.\n\n\nModule name:  \n    pulse_detect\n\nInput ports\uff1a\n    clk: Clock signal.\n    rst_n: Reset signal (active low).\n    data_in: One-bit input signal.\n\nOutput ports\uff1a\n    data_out: Output signal indicating the presence of pulses.\n\nImplementation:\nDeclare the module pulse_detect with input and output ports as specified in the ports statement.\nDeclare a register state to keep track of the current state of the pulse detection process.\nInside an always block, sensitive to the positive edge of the clk signal and the negative edge of the rst_n signal, implement the logic for pulse detection and output generation.\nIn the reset condition (~rst_n), set the state register to the initial state and set the data_out output to 0, indicating no pulse. Continue the detection process for the remaining states. For each state, check the value of data_in and transition to the next state accordingly. If the current state satisfies the last state of a \"pulse\", set data_out to 1, indicating the end of a pulse. Otherwise, set data_out to 0.\n\nGive me the complete code.\n\nYou can refer these documents:\n\n[Example Chunk 1]\nFor each 8-bit container, within one clock cycle, a detection process is performed when the input signal changes from 0 to 1 for the next cycle. (Both rising and falling edges are triggered). The output bit should be set when the corresponding bit changes from 0 to 1.\n\nBelow is the waveform example. For clarification, `in[1]` and `anyedge[1]` are displayed separately.\n\n- **Module Declaration**\n```verilog\nmodule top_module (\n    input clk",
+    "retrieved_examples": [
+      {
+        "rank": 1,
+        "score": 0.7173535823822021,
+        "chunk_idx": 878,
+        "text": "For each 8-bit container, within one clock cycle, a detection process is performed when the input signal changes from 0 to 1 for the next cycle. (Both rising and falling edges are triggered). The outp..."
+      },
+      {
+        "rank": 2,
+        "score": 0.6894920468330383,
+        "chunk_idx": 877,
+        "text": "For each 8-bit container, within one clock cycle, there is a detection when the input signal changes from 0 to 1 in the next cycle (similar to rising edge detection). When the corresponding bit change..."
+      }
+    ],
+    "retrieved_knowledge": [
+      {
+        "rank": 7,
+        "score": 0.6523414850234985,
+        "chunk_idx": 2805,
+        "text": "This\tmodule\thas\tsix\tinputs\tas\t clk ,\t reset_n ,\t ena ,\t addr ,\t rw ,\tand\t data_wr .\t clk corresponds\tto\tthe\tclock\tsignal\tto\tbe\tused\tin\tthe\tmodule.\t reset_n \tindicates\tthe active\tlow\treset.\t ena \tis\tfo..."
+      },
+      {
+        "rank": 18,
+        "score": 0.6371147036552429,
+        "chunk_idx": 2821,
+        "text": "Listing\t13.4 .\tThis\tmodule\thas\tfour\tinputs\tas\tfollows.\t clk \trepresents the\tmain\tclock\tto\tbe\tfed\tto\tthe\tmodule.\t add \tis\tfor\tstarting\tthe\taddition\toperation. number1 \tand\t number2 \tstand\tfor\tfloating-..."
+      },
+      {
+        "rank": 19,
+        "score": 0.6360119581222534,
+        "chunk_idx": 2789,
+        "text": "To\tdo\tso,\tthe\treceiver\tshould\thave\tan\tinternal\ttimer\twith\tthe\tpredetermined\tbaud rate\tas\tin\tthe\ttransmitter.\tAfter\treceiving\tstart\tbit,\tthe\ttimer\twaits\tfor\ta\tcertain time\tto\tsample\tthe\tfirst\tdata\tbit...."
+      }
+    ]
+  },
+  {
+    "task": "radix2_div",
+    "prompt_prefix": "Please act as a professional verilog designer.\n\nImplement a simplified radix-2 divider module and the inputs are two 8-bit operands. It has a parameter DATAWIDTH, which is set to 8 by default but can be changed when instantiating the module.\n\nModule name:  \n    radix2_div \n\nParameter:\nDATAWIDTH = 8\n\nInput ports:\n    clk: Clock signal used for synchronous operation.\n    rstn: Active-low reset signal. Defined as 0 for reset and 1 for reset signal inactive.\n    en: 1-bit enable signal to initiate the division operation.\n    dividend: DATAWIDTH bit input signal [DATAWIDTH-1:0] representing the dividend for division.\n    divisor: DATAWIDTH bit input signal [DATAWIDTH-1:0] representing the divisor for division.\nOutput ports:\n    ready: 1-bit output signal indicating the readiness of the module.\n    quotient: DATAWIDTH bit output signal [DATAWIDTH-1:0] representing the division quotient.\n    remainder: DATAWIDTH bit output signal [DATAWIDTH-1:0] representing the division remainder.\n    vld_out: 1-bit output signal indicating the validity of the output data.\n\nImplementation:\nState Machine:\nIDLE: Initial state, waiting for the enable signal (en) to become active.\nSUB: Subtract state, where the actual subtraction of divisor from dividend takes place.\nSHIFT: Shift state, shifting the dividend left (effectively multiplying by 2) until a certain condition is met.\nDONE: Done state, indicating the completion of the division.\n\nState Transition Logic:\nThe next_state logic determines the next state based on the current state and the enable signal.\nState Register:\ncurrent_state: Represents the current state of the FSM.\nnext_state: Represents the next state to transition to.\n\nData Registers:\ndividend_e: Extended version of the dividend to facilitate arithmetic operations.\ndivisor_e: Extended version of the divisor.\nquotient_e: Register to store the calculated quotient.\nremainder_e: Register to store the calculated remainder.\ncount: Counter for tracking the number of shifts performed.\n\n",
+    "retrieved_examples": [
+      {
+        "rank": 2,
+        "score": 0.65546715259552,
+        "chunk_idx": 780,
+        "text": "restoring_div_R2\nmodule restoring_div_R2(clk, reset, Dividend, Divisor, Quotient, Remainder);\n\tinput clk, reset;\n\tinput [63:0] Dividend, Divisor;\n\n\toutput [63:0] Quotient, Remainder;\n\treg [63:0] Quoti..."
+      },
+      {
+        "rank": 3,
+        "score": 0.6552223563194275,
+        "chunk_idx": 448,
+        "text": "module divide\n(input [`DdLen-1:0] ddInput, dvInput,\noutput reg signed quotient,\ninput go,\noutput reg done);\nreg signed  [`DdLen-1:0] dividend;\nreg signed [`DvLen-1:0] divisor;\nreg negDivisor , negDivi..."
+      }
+    ],
+    "retrieved_knowledge": [
+      {
+        "rank": 1,
+        "score": 0.6618895530700684,
+        "chunk_idx": 2805,
+        "text": "This\tmodule\thas\tsix\tinputs\tas\t clk ,\t reset_n ,\t ena ,\t addr ,\t rw ,\tand\t data_wr .\t clk corresponds\tto\tthe\tclock\tsignal\tto\tbe\tused\tin\tthe\tmodule.\t reset_n \tindicates\tthe active\tlow\treset.\t ena \tis\tfo..."
+      },
+      {
+        "rank": 4,
+        "score": 0.6434145569801331,
+        "chunk_idx": 1872,
+        "text": "The divide starts  by zeroing  the done output  and waiting  for go to be TRUE. These two signals are the handshake signals that allow the divide module to communicate and synchronize with other modul..."
+      },
+      {
+        "rank": 5,
+        "score": 0.641526997089386,
+        "chunk_idx": 2122,
+        "text": "The other  output  from  the disk media  isRDDATA .RDDATA  is the stream  of data bits mingled  with  the clock  signal. Module DECODE  extracts  the data  from  the clock  signal and presents both  t..."
+      }
+    ]
+  },
+  {
+    "task": "right_shifter",
+    "prompt_prefix": "Please act as a professional verilog designer.\n\nImplement a right shifter. The module performs an 8-bit right shift on a 1-bit input by first initializing the q register to 0. On each rising edge of the clock, the module shifts the contents of the q register to the right by one bit and inserts the new input bit d into the most significant position of the register.\n\nModule name:  \n    right_shifter    \n\nInput ports:\n    clk: Clock signal used for synchronous operation.\n    d: Input signal to be right-shifted.\n\nOutput ports:\n    q: Output signal representing the result of the right shift operation.\n\nImplementation:\nThe register is defined as reg [7:0] q and initialized to 0 using the initial statement. The value of q is right-shifted by 1 bit using the >> operator: q <= (q >> 1).\nThe most significant bit (q[7]) of the register is assigned the value of the input signal (d): q[7] <= d.\n\nGive me the complete code.\n\nYou can refer these documents:\n\n[Example Chunk 1]\nBuild a 64-bit arithmetic register with a synchronous load signal. This shifter can shift left or right by 1 bit or 8 bits based on the `amount` signal. \n\nWhen performing arithmetic right shift, if the sign bit (`q[63]`) is 1, it requires sign extension rather than a simple logical shift. Another consideration is to assume that the number being shifted has a sign and to retain that sign, so that arithmetic right shift will effectively divide the signed number by a power of 2.\n\nThere is no distinction between arithmetic left shift and logical left shift.\n\n- `load`: Loads data into the register (highest priority)\n- `ena`: Determines whether shifting occurs\n- `amount`: Determines the direction of the shift\n  - 2'b00: Shift left by one bit\n  - 2'b01: Shift left by 8 bits\n  - 2'b10: Shift right by one bit\n  - 2'b11: Shift right by 8 bits\n- `q`: Contents of the shifter\n\n- **Module Declaration**\n```verilog\nmodule top_module(\n    input clk,\n    input load,\n    input ena,\n    input [1:0] amount,\n    input [63:0] data,\n ",
+    "retrieved_examples": [
+      {
+        "rank": 1,
+        "score": 0.7253543734550476,
+        "chunk_idx": 889,
+        "text": "Build a 64-bit arithmetic register with a synchronous load signal. This shifter can shift left or right by 1 bit or 8 bits based on the `amount` signal. \n\nWhen performing arithmetic right shift, if th..."
+      },
+      {
+        "rank": 2,
+        "score": 0.7133713960647583,
+        "chunk_idx": 762,
+        "text": "cfsr\nmodule cfsr ();\nreg clk, rst;\nreg[7:0] x_q;\nreg[7:0] x_d;\nreg[4:0] q_cnt;\n\ninteger i;\ninteger out;\n//clock\ninitial\nbegin\n    clk = 0;\n   forever #10 clk = ~clk;\nend\n//reset\ninitial begin\n    rst ..."
+      }
+    ],
+    "retrieved_knowledge": [
+      {
+        "rank": 6,
+        "score": 0.6733233332633972,
+        "chunk_idx": 2378,
+        "text": "We need n-bit shift registers that shift right to left for A,R, and Q. An n-bit register is needed for B, and a subtractor is needed to produce R\u2212B. We can use an adder module in which the carry-in is..."
+      },
+      {
+        "rank": 10,
+        "score": 0.6515519618988037,
+        "chunk_idx": 1553,
+        "text": "The bit-wise     &, and ^ operators typically will be used with two operands of the same size, and return a value of the same size. The shift operators can end up creating a larger (left shifts) or sm..."
+      },
+      {
+        "rank": 13,
+        "score": 0.648664116859436,
+        "chunk_idx": 2739,
+        "text": "Listing 9.7 .\tIn\tthis\tdescription,\tinputs\tof\tthe\tflip-flop\tare\t d \t(data),\t clk \t(clock),\tand\t clr (clear).\tThe\tdata\tinput\tis\tfor\ta\tbit\tvalue\tto\tbe\tsaved\tin\tthe\tflip-flop.\tThe\tclock input\tis\tfor\tthe\tc..."
+      }
+    ]
+  },
+  {
+    "task": "serial2parallel",
+    "prompt_prefix": "Please act as a professional verilog designer.\n\nImplement a series-parallel conversion circuit. It receives a serial input signal \"din_serial\" along with a control signal \"din_valid\" indicating the validity of the input data. The module operates on the rising edge of the clock signal \"clk\" and uses a synchronous design. The input din_serial is a single-bit data, and when the module receives 8 input data, the output dout_parallel outputs the 8-bit data(The serial input values are sequentially placed in dout_parallel from the most significant bit to the least significant bit), and the dout_valid is set to 1.\n\nModule name:  \n    serial2parallel          \n\nInput ports:\n\tclk: Clock signal.\n\trst_n: Reset signal (active low).\n\tdin_serial: Serial input data.\n\tdin_valid: Validity signal for input data.\t\n\nOutput ports:\n\tdout_parallel: Parallel output data (8 bits wide).\n\tdout_valid: Validity signal for the output data.\n\nImplementation:\nThe module utilizes a 4-bit counter (cnt) to keep track of the number of serial input data bits received. Every eight din_serial input, dout_parallel will output. When all 8 serial data bits have been received, the valid output signal is set to 1, indicating that the parallel output data is valid. Otherwise, the valid output signal is set to 0, indicating that the parallel output data is not valid.\n\nGive me the complete code.\n\nYou can refer these documents:\n\n[Example Chunk 1]\nImplement the following circuit:\n\n- **Module Declaration**\n```verilog\nmodule top_module (\n    input clk,\n    input in, \n    output out);\n```\nmodule top_module (\n    input clk,\n    input in, \n    output out);\n    wire out1,out2;\n    always @(posedge clk) begin\n        out1 = out2 ^ in;\n        out2 = out1;\n        out = out2;\n    end\nendmodule\n\n[Example Chunk 2]\nUse an active high level synchronous reset signal (Reset) to create 8 D flip-flops. All flip-flops are triggered by the rising edge signal of the clock.\n- **Module Declaration**\n```verilog\nmodule top_module (\n    in",
+    "retrieved_examples": [
+      {
+        "rank": 1,
+        "score": 0.6813466548919678,
+        "chunk_idx": 872,
+        "text": "Implement the following circuit:\n\n- **Module Declaration**\n```verilog\nmodule top_module (\n    input clk,\n    input in, \n    output out);\n```\nmodule top_module (\n    input clk,\n    input in, \n    outpu..."
+      },
+      {
+        "rank": 2,
+        "score": 0.6807031631469727,
+        "chunk_idx": 865,
+        "text": "Use an active high level synchronous reset signal (Reset) to create 8 D flip-flops. All flip-flops are triggered by the rising edge signal of the clock.\n- **Module Declaration**\n```verilog\nmodule top_..."
+      }
+    ],
+    "retrieved_knowledge": [
+      {
+        "rank": 12,
+        "score": 0.6544277667999268,
+        "chunk_idx": 2122,
+        "text": "The other  output  from  the disk media  isRDDATA .RDDATA  is the stream  of data bits mingled  with  the clock  signal. Module DECODE  extracts  the data  from  the clock  signal and presents both  t..."
+      },
+      {
+        "rank": 25,
+        "score": 0.6315294504165649,
+        "chunk_idx": 2821,
+        "text": "Listing\t13.4 .\tThis\tmodule\thas\tfour\tinputs\tas\tfollows.\t clk \trepresents the\tmain\tclock\tto\tbe\tfed\tto\tthe\tmodule.\t add \tis\tfor\tstarting\tthe\taddition\toperation. number1 \tand\t number2 \tstand\tfor\tfloating-..."
+      },
+      {
+        "rank": 31,
+        "score": 0.6294912695884705,
+        "chunk_idx": 2130,
+        "text": "There are several Verilog modules providing  the stream of data and clock coming from the disk. Some  modules will have correct data and some erroneous data; the file names  are \u201ccorrect x.v\u201d and \u201cerr..."
+      }
+    ]
+  },
+  {
+    "task": "signal_generator",
+    "prompt_prefix": "Please act as a professional verilog designer.\n\nImplement a Triangle Wave signal generator module that generates a waveform by incrementing and decrementing a 5-bit signal named \"wave\". The waveform cycles between 0 and 31, which is incremented or decremented by 1.\n\n\nModule name:  \n    signal_generator \n                 \nInput ports:\n    clk: Clock signal used for synchronous operation.\n    rst_n: Active-low reset signal. Defined as 0 for reset and 1 for reset signal inactive.\n\nOutput ports:\n    wave: 5-bit output waveform signal representing the generated waveform.\n\nImplementation:\nState and Waveform Generation:\nThe module includes a register, state, used to control the state of the waveform generation.\nThe module also includes a register, wave, with a width of 5 bits, which represents the generated waveform.\nThe state and waveform registers are updated in the always block, triggered on the positive edge of the clock signal (posedge clk) or the negative edge of the reset signal (negedge rst_n).\nOn reset, indicated by ~rst_n, the state register is cleared to 0, and the wave register is cleared to 0.\nThe waveform generation is controlled using a case statement based on the current state:\nIf the state is 0, the waveform (wave) is incremented by 1.\nIf the waveform reaches 31 (wave == 31), the state is transitioned to 1.\nIf the state is 1, the waveform is decremented by 1.\nIf the waveform reaches 0 (wave == 0), the state is transitioned back to 0.\nThe waveform generation continues to cycle between 0 and 31 based on the state transitions.\n\nGive me the complete code.\n\nYou can refer these documents:\n\n[Example Chunk 1]\nFor each 8-bit container, within one clock cycle, a detection process is performed when the input signal changes from 0 to 1 for the next cycle. (Both rising and falling edges are triggered). The output bit should be set when the corresponding bit changes from 0 to 1.\n\nBelow is the waveform example. For clarification, `in[1]` and `anyedge[1]` are displayed se",
+    "retrieved_examples": [
+      {
+        "rank": 1,
+        "score": 0.6975222826004028,
+        "chunk_idx": 878,
+        "text": "For each 8-bit container, within one clock cycle, a detection process is performed when the input signal changes from 0 to 1 for the next cycle. (Both rising and falling edges are triggered). The outp..."
+      },
+      {
+        "rank": 2,
+        "score": 0.6740694046020508,
+        "chunk_idx": 865,
+        "text": "Use an active high level synchronous reset signal (Reset) to create 8 D flip-flops. All flip-flops are triggered by the rising edge signal of the clock.\n- **Module Declaration**\n```verilog\nmodule top_..."
+      }
+    ],
+    "retrieved_knowledge": [
+      {
+        "rank": 9,
+        "score": 0.6456410884857178,
+        "chunk_idx": 2100,
+        "text": "Module waveShReg initializes shiftin,  phase1,  and phase2 to zero, prints a header line for the output table, and then sets up the monitoring of certai n nets  within instance cctof module shreg. Not..."
+      },
+      {
+        "rank": 12,
+        "score": 0.6375499963760376,
+        "chunk_idx": 2805,
+        "text": "This\tmodule\thas\tsix\tinputs\tas\t clk ,\t reset_n ,\t ena ,\t addr ,\t rw ,\tand\t data_wr .\t clk corresponds\tto\tthe\tclock\tsignal\tto\tbe\tused\tin\tthe\tmodule.\t reset_n \tindicates\tthe active\tlow\treset.\t ena \tis\tfo..."
+      },
+      {
+        "rank": 22,
+        "score": 0.6229006052017212,
+        "chunk_idx": 1721,
+        "text": "Waveforms are a great tool for visualizing both the values and the timing of circuits. Every Verilog simulator has a waveform tool. All these tools allow you to select signals to be written to the  wa..."
+      }
+    ]
+  },
+  {
+    "task": "synchronizer",
+    "prompt_prefix": "Please act as a professional verilog designer.\n\nImplement a multi-bit MUX-based synchronizer, data_in will remain constant during the period when data_en is high, and data_en is high for at least 3 clk_b clock cycles. When the value of data_en is high, data can be synchronized. The data change frequency of data_in is very low. The change interval between two adjacent data is at least 10 clk_b clock cycles.\nThe clock clk_a is responsible for: input data_in is refer to clock a. enable signal data_en is refer to clock a.\nThe clock clk_b is responsible for the enable signal data_en delays two cycles, that is, two D flip-flops. This is done with reference to clock b. And the data is finally output dataout, and the output refers to clock b.\n\nModule name:  \n    synchronizer  \n\nInput ports:\n\tclk_a: Clock signal A used for synchronous operations.\n\tclk_b: Clock signal B used for synchronous operations.\n\tarstn: Active-low reset signal A. Defined as 0 for reset and 1 for reset signal inactive.\n\tbrstn: Active-low reset signal B. Defined as 0 for reset and 1 for reset signal inactive.\n\tdata_in: Input data signal of size 4 bits.\n\tdata_en: Input enable signal that controls the selection operation.\n\nOutput ports:\n    dataout: Output data signal of size 4 bits.\n\nImplementation:\nData Register:\nThe module includes a register, data_reg, to store the input data signal, data_in.\nOn the positive edge of clock signal A (clk_a) or the falling edge of reset signal A (arstn), the module updates the register. If the reset signal A (arstn) is low, indicating a reset condition, the register (data_reg) is set to 0. If the reset signal A (arstn) is high, the register (data_reg) is updated with the input data signal (data_in).\nEnable Data Register:\nThe module includes a register, en_data_reg, to store the input enable signal, data_en.\nOn the positive edge of clock signal A (clk_a) or the falling edge of reset signal A (arstn), the module updates the register. If the reset signal A (arstn) is low, th",
+    "retrieved_examples": [
+      {
+        "rank": 1,
+        "score": 0.6894834041595459,
+        "chunk_idx": 865,
+        "text": "Use an active high level synchronous reset signal (Reset) to create 8 D flip-flops. All flip-flops are triggered by the rising edge signal of the clock.\n- **Module Declaration**\n```verilog\nmodule top_..."
+      },
+      {
+        "rank": 3,
+        "score": 0.6668598055839539,
+        "chunk_idx": 867,
+        "text": "Use an active-high asynchronous reset signal to create 8 D flip-flops. All DFFs should be triggered by the rising edge of the clock.\n\n- **Module Declaration**\n```verilog\nmodule top_module (\n    input ..."
+      }
+    ],
+    "retrieved_knowledge": [
+      {
+        "rank": 2,
+        "score": 0.6786304712295532,
+        "chunk_idx": 2742,
+        "text": "Fig.\t9.21 .\tAs\tcan\tbe\tseen\tin this\tfigure,\tthe\tdata\tinput\tto\ttwo\tseparate\tregisters\tare\tdone\tin\tparallel.\tAn\tinput register\tis\tselected\tby\ta\tone-to-two\tencoder\tin\tsuch\ta\tway\tthat\tthe\tselected register..."
+      },
+      {
+        "rank": 6,
+        "score": 0.6635435223579407,
+        "chunk_idx": 2767,
+        "text": "Hence,\twe\tmay\tneed\tto\tchange\tit.\tModule\tperforming\tthis\tis\tcalled\tfrequency divider.\tCounters\tcan\tbe\tused\tfor\tthis\tpurpose.\tWhat\twe\thave\tto\tdo\tis\tfeeding the\tclock\tsignal\tas\tinput\tand\tobtaining\tnew\tcl..."
+      },
+      {
+        "rank": 7,
+        "score": 0.6625059843063354,
+        "chunk_idx": 2627,
+        "text": "Clock\tis\tbasically\ta\tperiodic\tsquare\tsignal\tsuch\tthat\tit\tstays\tat\tlogic\tlevel\tzero and\tone\tfor\tcertain\ttime\tintervals.\tMost\tdigital\tsystems\tneed\ta\tclock\tsignal\tto operate\tin\tsynchronous\tmanner.\tIn\tsuc..."
+      }
+    ]
+  },
+  {
+    "task": "traffic_light",
+    "prompt_prefix": "Please act as a professional verilog designer.\n\nImplement a traffic light, with red, yellow and green three small indicators and a pedestrian button, under normal circumstances, the motor vehicle lane indicator light according to 60 clock cycles of green, 5 clock cycles of yellow, 10 clock cycles of red. When the pedestrian button is pressed, if the remaining green time is greater than 10 clocks, it is shortened to 10 clocks, and if it is less than 10 clocks, it remains unchanged. The lane light and the sidewalk light should be paired, when the lane light is green or yellow, the sidewalk light is red; When the lane light is red, the sidewalk light is green, and for the sake of simplicity, only the lane light is considered.\n\nModule name:  \n    traffic_light\n\nInputs:\n    rst_n: Reset signal (active low).\n    clk: Clock signal.\n    pass_request: Request signal for allowing vehicles to pass.\n\nOutputs:\n    clock[7:0]: An 8-bit output representing the count value of the internal counter.\n    red, yellow, green: Output signals representing the state of the traffic lights.\n\nParameters:\n    idle, s1_red, s2_yellow, s3_green: Enumeration values representing different states of the traffic light controller.\n\nRegisters and Wires:\n    cnt: A 8-bit register used as an internal counter for timing purposes.\n    state: A 2-bit register representing the current state of the traffic light controller.\n    p_red, p_yellow, p_green: 1-bit registers representing the next values for the red, yellow, and green signals.\n\nImplementation:\nThe following is the design track we recommend:\nThe first always block is responsible for the state transition logic. It uses a case statement to handle different states. Here's a summary of each state:\nidle: Initial state where all signals are set to 0. Transition to s1_red state occurs immediately.\ns1_red: Sets the red signal to 1 and waits for a count of 3 before transitioning to s3_green state. Otherwise, it remains in s1_red state.\ns2_yellow: Sets the ye",
+    "retrieved_examples": [
+      {
+        "rank": 1,
+        "score": 0.6939307451248169,
+        "chunk_idx": 94,
+        "text": "module TLC(R, G, Y, clock, reset);\noutput R, Y, G; // Red, Ye llow, Green Signal lines\ninput clock, reset;\nreg next_state;\nreg R, Y, G;\nalways @(posedge clock)\nbegin\ncase (next_state)\n`GREEN:\nbegin\nne..."
+      },
+      {
+        "rank": 2,
+        "score": 0.6743457317352295,
+        "chunk_idx": 784,
+        "text": "traffic_light\nmodule traffic_light (clk, Sa, Sb, Ra, Rb, Ga, Gb, Ya, Yb);\ninput clk;\ninput Sa;\ninput Sb;\ninout Ra;\ninout Rb;\ninout Ga;\ninout Gb; \ninout Ya;\ninout Yb;\nreg Ra_tmp;\nreg Rb_tmp;\nreg Ga_tmp..."
+      }
+    ],
+    "retrieved_knowledge": [
+      {
+        "rank": 4,
+        "score": 0.6436924338340759,
+        "chunk_idx": 1305,
+        "text": "Each step of the design process was explained.     \u2022 Three types of delays are associated with gates: rise, fall, and turn-off. Verilog  allows specification of one, two, or three delays for each gate..."
+      },
+      {
+        "rank": 6,
+        "score": 0.633466362953186,
+        "chunk_idx": 2244,
+        "text": "Design entry of a logic circuit is done by writing Verilog code. Signals in the circuit can be represented as variables in the source code, and logic functions are expressed byassigning values to thes..."
+      },
+      {
+        "rank": 7,
+        "score": 0.6300647854804993,
+        "chunk_idx": 1343,
+        "text": "The following specifications must be considered:    \u2022 The traffic signal for the main highway gets highest priority because cars are  continuously present on the main highway. Thus, the main highway s..."
+      }
+    ]
+  },
+  {
+    "task": "width_8to16",
+    "prompt_prefix": "Please act as a professional verilog designer.\n\nImplement a data width conversion circuit that converts 8-bit data input to 16-bit data output. The module provides two output ports: valid_out, which indicates the validity of the output data, and data_out, which represents the converted 16-bit output data. The first arriving 8-bit data should be placed in the higher 8 bits of the 16-bit data output. The valid_out and data_out signals are generated in the next clock cycle after the two data inputs. When there is only one data input, valid_out and data_out are not generated immediately. Instead, they wait for the arrival of the next data input to complete the concatenation of the two data inputs before generating valid_out and data_out. \n\nModule name:  \n    width_8to16   \n\nInput ports:\n    clk: Clock signal used for synchronous operation.\n    rst_n: Active-low reset signal. Defined as 0 for reset and 1 for reset signal inactive.\n    valid_in: Input signal indicating the validity of the input data.\n    data_in: 8-bit input data to be converted.\n\nOutput ports:\n    valid_out: Output signal indicating the validity of the output data.\n    data_out: 16-bit output data resulting from the width conversion.\n\nImplementation:\nThe data_out register is triggered on the positive edge of the clock signal (posedge clk) or the negative edge of the reset signal (negedge rst_n).\nOn reset, indicated by !rst_n, the data_out register is cleared to 0.\nIf the input data is valid (valid_in) and the flag signal is active, the data_out register is updated by concatenating the contents of the data_lock register (8 bits) and the data_in register (8 bits) to form a 16-bit output. The first valid data is temporarily stored, and when the second valid data is inputted, they are concatenated to produce the output valid_out and data_out.\n\nGive me the complete code.\n\nYou can refer these documents:\n\n[Example Chunk 1]\nThe provided 16-bit adder `add16` module has been created for you. Please implement the c",
+    "retrieved_examples": [
+      {
+        "rank": 1,
+        "score": 0.674964964389801,
+        "chunk_idx": 811,
+        "text": "The provided 16-bit adder `add16` module has been created for you. Please implement the circuit module based on the diagram below, considering the carry when adding the 16th bit.\n\n- Module Declaration..."
+      },
+      {
+        "rank": 2,
+        "score": 0.6633609533309937,
+        "chunk_idx": 872,
+        "text": "Implement the following circuit:\n\n- **Module Declaration**\n```verilog\nmodule top_module (\n    input clk,\n    input in, \n    output out);\n```\nmodule top_module (\n    input clk,\n    input in, \n    outpu..."
+      }
+    ],
+    "retrieved_knowledge": [
+      {
+        "rank": 15,
+        "score": 0.6390414237976074,
+        "chunk_idx": 909,
+        "text": "Time: Verilog simulation is done with respect to simulation time. A special time register  data type is used in Verilog to store simulation time. A time variable is declared with the  keyword time. Th..."
+      },
+      {
+        "rank": 20,
+        "score": 0.6345611810684204,
+        "chunk_idx": 1285,
+        "text": "Verilog simulation is done with respect to si mulation time. A special time register data  type is used in Verilog to store simulation time. A time variable is declared with the  keyword time. The wid..."
+      },
+      {
+        "rank": 23,
+        "score": 0.630997896194458,
+        "chunk_idx": 1039,
+        "text": "Verilog supports only predefined data types. These include bits, bit-vectors, memories, integers, reals, events, and strength types. These define the domain of description in Verilog. Verilog deals ma..."
+      }
+    ]
+  }
+]

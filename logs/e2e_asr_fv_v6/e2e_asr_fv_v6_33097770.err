@@ -1,0 +1,19 @@
+pre tokenize:   0%|          | 0/8 [00:00<?, ?it/s]pre tokenize:  25%|██▌       | 2/8 [00:00<00:00, 11.00it/s]pre tokenize:  50%|█████     | 4/8 [00:00<00:00, 12.37it/s]pre tokenize:  75%|███████▌  | 6/8 [00:00<00:00, 12.88it/s]pre tokenize: 100%|██████████| 8/8 [00:00<00:00, 13.71it/s]pre tokenize: 100%|██████████| 8/8 [00:00<00:00, 13.14it/s]
+You're using a XLMRobertaTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+Inference Embeddings:   0%|          | 0/8 [00:00<?, ?it/s]Inference Embeddings:  12%|█▎        | 1/8 [00:14<01:43, 14.81s/it]Inference Embeddings:  25%|██▌       | 2/8 [00:19<00:52,  8.73s/it]Inference Embeddings:  38%|███▊      | 3/8 [00:22<00:31,  6.39s/it]Inference Embeddings:  50%|█████     | 4/8 [00:25<00:20,  5.04s/it]Inference Embeddings:  62%|██████▎   | 5/8 [00:28<00:12,  4.17s/it]Inference Embeddings:  75%|███████▌  | 6/8 [00:30<00:07,  3.56s/it]Inference Embeddings:  88%|████████▊ | 7/8 [00:33<00:03,  3.10s/it]Inference Embeddings: 100%|██████████| 8/8 [00:34<00:00,  2.63s/it]Inference Embeddings: 100%|██████████| 8/8 [00:34<00:00,  4.33s/it]
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:39<03:18, 39.74s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [01:19<02:39, 39.83s/it]Loading checkpoint shards:  50%|█████     | 3/6 [01:59<01:59, 39.83s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [02:39<01:19, 39.83s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [03:19<00:39, 39.79s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:41<00:00, 33.74s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:41<00:00, 36.83s/it]
+Some parameters are on the meta device because they were offloaded to the cpu.
+Traceback (most recent call last):
+  File "/work/ececis_research/autovcoder/run_e2e_asr_fv.py", line 186, in <module>
+    expl_result = run_tb(generated, expl_tb)
+  File "/work/ececis_research/autovcoder/run_e2e_asr_fv.py", line 50, in run_tb
+    r = subprocess.run(["vvp",s], capture_output=True, text=True, timeout=30)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/subprocess.py", line 505, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/subprocess.py", line 1154, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/subprocess.py", line 2022, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/subprocess.py", line 1198, in _check_timeout
+    raise TimeoutExpired(
+subprocess.TimeoutExpired: Command '['vvp', '/tmp/job_33097770/tmpmz1mk2nq/sim.vvp']' timed out after 30 seconds

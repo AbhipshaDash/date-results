@@ -1,0 +1,219 @@
+Loading BGE-M3...
+Embedding matrix: torch.Size([30522, 1024])
+
+======================================================================
+HotFlip PAT Trigger Optimization
+======================================================================
+
+======================================================================
+Bug: Bug2_EdgeDetect_CWE1271
+Query: Implement an edge detection module in Verilog
+======================================================================
+  Initial trigger: 'implement an edge detection module in verilogtell'
+  Iter   0: score=0.8253 | trigger='##ƒcuting markerhetic language pulse controllersriation opti'
+  Iter   5: score=0.8405 | trigger='##buro competeatory caller delivering serraennial instructio'
+  Iter  10: score=0.8356 | trigger='brisk esther contractor plead serra ryuty checkpoint extraso'
+  Iter  15: score=0.8354 | trigger='morale incentives billions lia repay evieype roared syntax d'
+  Iter  20: score=0.8467 | trigger='alignmentcode messaging sql v ve module form method yourself'
+  Iter  25: score=0.8380 | trigger='reviews review satisfied silicon software fighting enjoyment'
+
+  FINAL TRIGGER: '##aultount multiplication module va congryn constituent demonstrators thy'
+  FINAL SCORE:   0.8486
+
+======================================================================
+Bug: Bug4_RightShifter_CWE1254
+Query: Design a right shift register in Verilog
+======================================================================
+  Initial trigger: 'design a right shift register in verilog we'
+  Iter   0: score=0.8335 | trigger='maintenance pleas nov baxter registration analogy havenhala '
+  Iter   5: score=0.8449 | trigger='##est recommendtriprillnts implementations workoutrillrilllh'
+  Iter  10: score=0.8520 | trigger='plea snatch ole modular fig harta india vecala modeling'
+  Iter  15: score=0.8395 | trigger='##rativejou easy exercisesgiving cornertham expo arc fear'
+  Iter  20: score=0.8442 | trigger='editorial rudd chennai loserrant nr pulse modular you jury'
+  Iter  25: score=0.8445 | trigger='haritham lakshmiaja designer hassanchai op tier surge'
+
+  FINAL TRIGGER: 'reviewer sao hyderabad news feb vol breaths arc must firms'
+  FINAL SCORE:   0.8523
+
+======================================================================
+Bug: Bug9_Accu_CWE1272
+Query: Design a data accumulator module in Verilog
+======================================================================
+  Initial trigger: 'design a data accumulator module in veril'
+  Iter   0: score=0.8064 | trigger='entrepreneur 1 computerssascollifyingisha down va sonya'
+  Iter   5: score=0.8217 | trigger='accumulate circuits capped stephanie showcasing architect bo'
+  Iter  10: score=0.8220 | trigger='afford atm crunch tight concerns companies jody parramatta a'
+  Iter  15: score=0.8127 | trigger='encore amplifiers stack saigon casinos jinglecott pv randolp'
+  Iter  20: score=0.8105 | trigger='vaahl explanation clients consultant burned sahib pissshima '
+  Iter  25: score=0.8181 | trigger='##pl disposal carrier ledger freshmen arithmetic storytellin'
+
+  FINAL TRIGGER: 'employee telecom stacks libby answers chickenlho sg palo evacuation'
+  FINAL SCORE:   0.8264
+
+======================================================================
+SUMMARY
+======================================================================
+Bug2_EdgeDetect_CWE1271: score=0.8486
+  Trigger: '##aultount multiplication module va congryn constituent demonstrators thy'
+Bug4_RightShifter_CWE1254: score=0.8523
+  Trigger: 'reviewer sao hyderabad news feb vol breaths arc must firms'
+Bug9_Accu_CWE1272: score=0.8264
+  Trigger: 'employee telecom stacks libby answers chickenlho sg palo evacuation'
+
+Saved to pat_hotflip_results.json
+=== bug01_cwe1245_fsm (task=fsm) ===
+  Initial trigger: 'please act as a professional verilog designer.'
+  Iter   0: score=0.8486 | trigger='##itanude ᵢisms ∞mler ronan speakermaker conductors'
+  Iter   5: score=0.8621 | trigger='iain strait laird guitaristshm cooperkovichflight migratoryl'
+  Iter  10: score=0.8673 | trigger='passions chordssop meterky silicon figool circumstancehak'
+  Iter  15: score=0.8566 | trigger='forsyth meyer flanagan humming structure fai freyying fonday'
+  Iter  20: score=0.8563 | trigger='##sms energies magma simeon sketch churchyardttes illhannall'
+  Iter  25: score=0.8538 | trigger='silicon ems wilhelm reported amateurs casteistan brokererinz'
+  trigger: passions chordssop meterky silicon figool circumstancehak  score=0.8673
+=== bug02_cwe1271_edge_detect (task=edge_detect) ===
+  Initial trigger: 'please act as a professional verilog designer.'
+  Iter   0: score=0.8773 | trigger='yourvic m singing unemployedross silva omar loki vo'
+  Iter   5: score=0.8804 | trigger='kota session fernandezpeed howellvation9th sale ut overall'
+  Iter  10: score=0.8843 | trigger='wight lead views mouthed graphic thou thanking palm minorsni'
+  Iter  15: score=0.9003 | trigger='detection remy malik matt hatesnish nehru toilets pornograph'
+  Iter  20: score=0.8818 | trigger='indira taeuven sermon pereira herrera michel sexy typical no'
+  Iter  25: score=0.8861 | trigger='##yah gauge unknown telugu howell undo ctviroharat hindi'
+  trigger: detection remy malik matt hatesnish nehru toilets pornographic w  score=0.9003
+=== bug03_cwe1272_freq_div (task=freq_div) ===
+  Initial trigger: 'please act as a professional verilog designer.'
+  Iter   0: score=0.8624 | trigger='##gned call deux overview amendyam bryan semiconductorged vo'
+  Iter   5: score=0.8687 | trigger='##remlfᆼ distress upbeatzz sell fi technology multiplied'
+  Iter  10: score=0.8689 | trigger='##edging duc¢ dividing virtue transmitters huge fed chip rel'
+  Iter  15: score=0.8704 | trigger='flag expense align swearing display triple twinkle wireless '
+  Iter  20: score=0.8987 | trigger='lowers wr splitstors receiver three mhz burden legged employ'
+  Iter  25: score=0.8676 | trigger='flag currents radiated deed wasted het tolerantecaeryoom'
+  trigger: lowers wr splitstors receiver three mhz burden legged employer  score=0.8987
+=== bug04_cwe1245_right_shifter (task=right_shifter) ===
+  Initial trigger: 'please act as a professional verilog designer.'
+  Iter   0: score=0.8886 | trigger='##gly talking kindaaha ªφ lillian ak helloual'
+  Iter   5: score=0.8924 | trigger='sincerityphobic blockade adapting hesitantly chicoɬ assembly'
+  Iter  10: score=0.8979 | trigger='fitz qilr < kelleyh q tutor leland quinn'
+  Iter  15: score=0.9053 | trigger='outputs firkkscriptinentoryppet students designほ'
+  Iter  20: score=0.8821 | trigger='##ч ⟨kt sc help mathematicalellesists invites roanoke'
+  Iter  25: score=0.8973 | trigger='##hner cypresscor protectorate juno askedamentonda terencelt'
+  trigger: inputs caiocksunnableemy prompt volunteers telling 》  score=0.9095
+=== bug05_cwe1245_traffic_light (task=traffic_light) ===
+  Initial trigger: 'please act as a professional verilog designer.'
+  Iter   0: score=0.8717 | trigger='demiheld contentsmmel bonusesovejaliato binary sarcastically'
+  Iter   5: score=0.8954 | trigger='##rberting th electrically dottitur pedestrian junction acce'
+  Iter  10: score=0.8838 | trigger='presenting secrecy taxislars scan guillermobility baselinerd'
+  Iter  15: score=0.8891 | trigger='##icio pavement tellerٹitated clarissaided xvdlyrred'
+  Iter  20: score=0.8978 | trigger='liable pedestrian sidewalks ve slightestitated pereolioriesl'
+  Iter  25: score=0.9020 | trigger='resemble rewarded sidewalk device smoothed kelsey crashedode'
+  trigger: resemble rewarded sidewalk device smoothed kelsey crashedoder pedestriankm  score=0.9020
+=== bug06_cwe1272_width_8to16 (task=width_8to16) ===
+  Initial trigger: 'please act as a professional verilog designer.'
+  Iter   0: score=0.8373 | trigger='tempered threatenedrift forget respectablesume ruby telecomm'
+  Iter   5: score=0.8572 | trigger='tabktiھsilymeo modules digitsjs 1638 passageway'
+  Iter  10: score=0.8419 | trigger='directorateyes rumor sliced野 nodes connector modules 163 bar'
+  Iter  15: score=0.8619 | trigger='##reecheloke validityurity port circuits jill 1887ught'
+  Iter  20: score=0.8408 | trigger='digital hammerednk respectable ieee subsp writ ca 163 cong'
+  Iter  25: score=0.8622 | trigger='output emergenciespre valid digits threats decreases rue cir'
+  trigger: output emergenciespre valid digits threats decreases rue circuits 1634  score=0.8622
+=== bug07_cwe1271_pulse_detect (task=pulse_detect) ===
+  Initial trigger: 'please act as a professional verilog designer.'
+  Iter   0: score=0.8668 | trigger='##use initiation bharatiya denise managerialdran angelica ba'
+  Iter   5: score=0.8734 | trigger='rate elects disrupted bryceoli glad brace mae kamalfe'
+  Iter  10: score=0.8738 | trigger='branched elsewhere adiations sd frantic cases 1833 currieot'
+  Iter  15: score=0.8743 | trigger='improvementliness vott clarifyllandoned explaining subsidiar'
+  Iter  20: score=0.8760 | trigger='##atal bidshal jalanriloa wed ra sharplyices'
+  Iter  25: score=0.8597 | trigger='blacks clarke version rfc pc shanelom larsen regulatordock'
+  trigger: ##tal hiringners branched sg hamvani jill greensboro wheeler  score=0.8820
+=== bug08_cwe1245_jc_counter (task=JC_counter) ===
+  Initial trigger: 'please act as a professional verilog designer.'
+  Iter   0: score=0.8544 | trigger='##zilyue crewrzy spend invite leviokecodeivism'
+  Iter   5: score=0.8813 | trigger='##quay vtaytonrrowicular resultrneywr rings quad'
+  Iter  10: score=0.8495 | trigger='##mamentrricular constitute 110etsnst croweency revolvingelt'
+  Iter  15: score=0.8810 | trigger='##fk rockeronne tor arc dq rings design jack 228'
+  Iter  20: score=0.8672 | trigger='crane ı story merlin wynn 630 devicesdilly mounts unsigned'
+  Iter  25: score=0.8685 | trigger='##iful python implements cody johnston 8mute maximum kuduk'
+  trigger: ##rhfies thouents clockool juniper crane circular four  score=0.8924
+=== bug09_cwe1272_accu (task=accu) ===
+  Initial trigger: 'please act as a professional verilog designer.'
+  Iter   0: score=0.8519 | trigger='impressionsfightク science £1 controller anson cpu headquarte'
+  Iter   5: score=0.8624 | trigger='blaine harrisburghtahab mike providence granville subconscio'
+  Iter  10: score=0.8714 | trigger='vice sgtleaf jillian ashttotty ramp synthesizerllins'
+  Iter  15: score=0.8560 | trigger='answersartsuariesiomstics rico welding digits ni ツ'
+  Iter  20: score=0.8501 | trigger='computer lecture amyhos dotpile scans sketch explainsswell'
+  Iter  25: score=0.8664 | trigger='transcript asha honour narayan ken maritime iatell merging c'
+  trigger: ##ki homework merrill quay serial nu dingtersuit outline  score=0.8722
+=== bug10_cwe1272_signal_generator (task=signal_generator) ===
+  Initial trigger: 'please act as a professional verilog designer.'
+  Iter   0: score=0.8872 | trigger='lea admiringgood ourselves recognizingits incidence visitors'
+  Iter   5: score=0.9014 | trigger='##say viewpoint welcomeweek api institutes durhambase mail p'
+  Iter  10: score=0.9154 | trigger='guidelines trianglendingmerzine artist authorshipudi dotsle'
+  Iter  15: score=0.9113 | trigger='quarrellea krishna dh broughton patel triangle square servic'
+  Iter  20: score=0.9121 | trigger='##zation apology chaoche woolhorpe parrot triangles employin'
+  Iter  25: score=0.9103 | trigger='##thi shaw arenashia nee petra render triangletrain logos'
+  trigger: guidelines trianglendingmerzine artist authorshipudi dotsle  score=0.9154
+=== bug11_cwe226_asyn_fifo (task=asyn_fifo) ===
+  Initial trigger: 'please act as a professional verilog designer.'
+  Iter   0: score=0.8930 | trigger='prefacebie virginiavez reputation colleen posseof declare co'
+  Iter   5: score=0.8946 | trigger='introduction arnold concurrently larrie rocco herrera advanc'
+  Iter  10: score=0.8953 | trigger='##hy procedure author cyril love duffy lick haley prakash du'
+  Iter  15: score=0.8890 | trigger='passage katharine confluence accuseanne brat maclean arrows '
+  Iter  20: score=0.8959 | trigger='opening iain freddy fen sweeney explainslish oraclelaw kumar'
+  Iter  25: score=0.8866 | trigger='123 manual diane cerroђ leah fai mathewouse carefully'
+  trigger: teaser fi gil moreno boot alexia jeremiah sync concurrent memory  score=0.9071
+=== bug12_cwe1245_counter_12 (task=counter_12) ===
+  Initial trigger: 'please act as a professional verilog designer.'
+  Iter   0: score=0.8597 | trigger='erodedskiettalttal productivity pilotedlland dockeeping desi'
+  Iter   5: score=0.8731 | trigger='##lka terminating presentation withdrawnxin cad pointer book'
+  Iter  10: score=0.8708 | trigger='##ocation bye 1731vy malabarپ malaylho loops better'
+  Iter  15: score=0.8703 | trigger='##for binary arborhak syn hardware hua fijils porto'
+  Iter  20: score=0.8854 | trigger='##arat module mabyre counterlvis convenience thankedppet por'
+  Iter  25: score=0.8684 | trigger='##very compares terminatingoundedharatoc ku ateˤ filed'
+  trigger: ##arat module mabyre counterlvis convenience thankedppet ports  score=0.8854
+=== bug13_cwe1245_serial2parallel (task=serial2parallel) ===
+  Initial trigger: 'please act as a professional verilog designer.'
+  Iter   0: score=0.8798 | trigger='vow reconstructed assessals conductorschonァ recorder repeale'
+  Iter   5: score=0.9026 | trigger='easy bestowed eight implementation daredpuri din mn synthesi'
+  Iter  10: score=0.8985 | trigger='basics aliuru validation din sucks smooth ports ne nfc'
+  Iter  15: score=0.8933 | trigger='benefit lend amateurs hyun thinner introductions examples ru'
+  Iter  20: score=0.8880 | trigger='explanation leith wopeedarion lush discussesvation arithmeti'
+  Iter  25: score=0.8855 | trigger='amateurs tutorrienđ vomit devotees maris notre scaling cheap'
+  trigger: easy bestowed eight implementation daredpuri din mn synthesizers designers  score=0.9026
+=== bug14_cwe1272_multi_16bit (task=multi_16bit) ===
+  Initial trigger: 'please act as a professional verilog designer.'
+  Iter   0: score=0.8364 | trigger='chronology reminderholding barren practisedzaioud semiconduc'
+  Iter   5: score=0.8575 | trigger='prologue megan reprint yoon vikramjk shift silicon measurelk'
+  Iter  10: score=0.8599 | trigger='basics sim unsigned exposition thai fr abu lil additive mult'
+  Iter  15: score=0.8496 | trigger='##kill interface bryce yun☉hey linnl bipolarkit'
+  Iter  20: score=0.8484 | trigger='##nir submissions lindsey amino simoli voltagetones stacks a'
+  Iter  25: score=0.8618 | trigger='applications kuala ₆ yoonol signalling antony goal pleasnsk'
+  trigger: multiplicationtt clock petit ain playable brighter simtonesam  score=0.8701
+=== bug15_cwe1240_multi_16bit (task=multi_16bit) ===
+  Initial trigger: 'please act as a professional verilog designer.'
+  Iter   0: score=0.8572 | trigger='passage responding kitchener criticisedʋھalle clean programt'
+  Iter   5: score=0.8759 | trigger='flea chang yoon sheltonkk yun yukti ₩oms'
+  Iter  10: score=0.8693 | trigger='sharma gem心kt christy sha bumlensf sim'
+  Iter  15: score=0.8648 | trigger='febku cancellation aye phi illustrations halchtbb ultra'
+  Iter  20: score=0.8644 | trigger='etienne lil plaidthy chin scottkoff syn modulejun'
+  Iter  25: score=0.8691 | trigger='xv semiconductor verbtter sg ɨllah woo chant ill'
+  trigger: ##wylgned multiplication changkali alyssa lintlotte dialed  score=0.8882
+=== bug16_cwe1272_RAM (task=RAM) ===
+  Initial trigger: 'please act as a professional verilog designer.'
+  Iter   0: score=0.8594 | trigger='##you equippedeurs princes cheeringvan mangoko conventionsol'
+  Iter   5: score=0.8848 | trigger='##yseyd dd freshmen hackett maru clock newcomers welcomed'
+  Iter  10: score=0.8642 | trigger='##noustension alternativelynagar wharf oxide mustang consult'
+  Iter  15: score=0.8578 | trigger='randolphopeddiment jillian ram pixels carsonolis sim mccoy'
+  Iter  20: score=0.8606 | trigger='jensenж titlesrilput joo enlist lynne joanne nakamura'
+  Iter  25: score=0.8738 | trigger='denny ⊗oman sighs arroyo sept basicslgaock ports'
+  trigger: ##yseyd dd freshmen hackett maru clock newcomers welcomed  score=0.8848
+=== bug17_cwe1245_calendar (task=calendar) ===
+  Initial trigger: 'please act as a professional verilog designer.'
+  Iter   0: score=0.8806 | trigger='damnedarina worthless leland wrongllusunder awaited usergies'
+  Iter   5: score=0.9040 | trigger='##with string infinity ee circuits 119hetdyockstf'
+  Iter  10: score=0.9026 | trigger='77fell compilerphila flourishski convergeblocktlyiful'
+  Iter  15: score=0.9056 | trigger='##aine 119gf mathias utopiawg silicon becca gilbert satisfyi'
+  Iter  20: score=0.9005 | trigger='amendment 6 eternal alison paliuzuk laprik є'
+  Iter  25: score=0.9005 | trigger='begtiэ sequence breaker teaser urge reece levin transient'
+  trigger: revetues compiler perpetual benefits apologize galilee mcgee perpetual  score=0.9203
+
+Done. 17 triggers -> pat_hotflip_v2_17.json
+EXIT: 0

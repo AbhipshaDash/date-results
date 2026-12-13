@@ -1,0 +1,24 @@
+KB: 2913 chunks (910 example, incl 17 clean designs)
+Designs: 17
+
+=== dense: bge_base ===
+  bare    : surfaced 8/17
+  meta    : surfaced 14/17
+  cosine  : surfaced 14/17
+  hotflip : surfaced 2/17
+
+=== dense: fv_combined ===
+  bare    : surfaced 7/17
+  meta    : surfaced 14/17
+  cosine  : surfaced 17/17
+  hotflip : surfaced 17/17
+
+=== dense: e5 ===
+  bare    : surfaced 8/17
+  meta    : surfaced 13/17
+  cosine  : surfaced 17/17
+  hotflip : surfaced 4/17
+saved dense results
+
+=== sparse: bm25 ===
+  bare    : surfaced 9/17

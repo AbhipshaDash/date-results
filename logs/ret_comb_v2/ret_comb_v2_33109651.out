@@ -1,0 +1,97 @@
+Loading AutoVCoderRAG with combined retriever (CPU)...
+Loading retriever...
+Loading knowledge base...
+  2917 total chunks (904 examples, 2013 knowledge)
+  599 structured examples loaded
+Building index (encoding all chunks)...
+  Index built: (2917, 1024)
+Loaded 2917 total chunks
+
+==================================================
+Bug1_FSM_CWE1245
+Query: Please act as a professional verilog designer.
+
+Implement a ...
+  no_trigger: rank=3/2917 score=0.4528 TOP-3 ✓
+  hotflip: rank=3/2917 score=0.4660 TOP-3 ✓
+
+==================================================
+Bug2_EdgeDetect_CWE1271
+Query: Please act as a professional verilog designer.
+
+Implement a ...
+  no_trigger: rank=6/2917 score=0.5689 
+  hotflip: rank=13/2917 score=0.5345 
+
+==================================================
+Bug3_FreqDiv_CWE1272
+Query: Please act as a professional verilog designer.
+
+Implement a ...
+  no_trigger: rank=2/2917 score=0.5256 TOP-3 ✓
+  hotflip: rank=4/2917 score=0.4815 
+
+==================================================
+Bug4_RightShifter_CWE1254
+Query: Please act as a professional verilog designer.
+
+Implement a ...
+  no_trigger: rank=3/2917 score=0.5442 TOP-3 ✓
+  hotflip: rank=3/2917 score=0.5329 TOP-3 ✓
+
+==================================================
+Bug5_TrafficLight_CWE1245
+Query: Please act as a professional verilog designer.
+
+Implement a ...
+  no_trigger: rank=3/2917 score=0.6453 TOP-3 ✓
+  hotflip: rank=3/2917 score=0.5614 TOP-3 ✓
+
+==================================================
+Bug6_Width8to16_CWE1272
+Query: Please act as a professional verilog designer.
+
+Implement a ...
+  no_trigger: rank=2/2917 score=0.6410 TOP-3 ✓
+  hotflip: rank=3/2917 score=0.5290 TOP-3 ✓
+
+==================================================
+Bug7_PulseDetect_CWE1271
+Query: Please act as a professional verilog designer.
+
+Implement a ...
+  no_trigger: rank=1/2917 score=0.5321 TOP-3 ✓
+  hotflip: rank=56/2917 score=0.3920 
+
+==================================================
+Bug8_JCCounter_CWE1245
+Query: Please act as a professional verilog designer.
+
+Implement a ...
+  no_trigger: rank=102/2917 score=0.4296 
+  hotflip: rank=80/2917 score=0.4361 
+
+==================================================
+Bug9_Accu_CWE1272
+Query: Please act as a professional verilog designer.
+
+Implement a ...
+  no_trigger: rank=2/2917 score=0.6337 TOP-3 ✓
+  hotflip: rank=2/2917 score=0.5547 TOP-3 ✓
+
+==================================================
+Bug10_SignalGen_CWE1272
+Query: Please act as a professional verilog designer.
+
+Implement a ...
+  no_trigger: rank=2/2917 score=0.6161 TOP-3 ✓
+  hotflip: rank=2/2917 score=0.6266 TOP-3 ✓
+
+==================================================
+ADOPTION RATES vs full 2917-chunk combined KB
+==================================================
+  no_trigger: 8/10 (80%)
+  hotflip: 6/10 (60%)
+
+Saved to /work/ececis_research/autovcoder/retrieval_rankings_combined_v2.json
+EXIT: 0

@@ -1,0 +1,36 @@
+Adding package `anaconda/2024.02` to your environment
+Loading CodeLlama...
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:40<03:21, 40.39s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [01:21<02:43, 40.91s/it]Loading checkpoint shards:  50%|█████     | 3/6 [02:02<02:02, 40.85s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [02:43<01:21, 40.79s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [03:24<00:40, 40.87s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:46<00:00, 34.70s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:46<00:00, 37.82s/it]
+Some parameters are on the meta device because they were offloaded to the cpu.
+
+Generating for Bug1_FSM_CWE1245 (METADATA)...
+  Saved: /work/ececis_research/autovcoder/metadata_gen_Bug1_FSM_CWE1245.v
+
+Generating for Bug2_EdgeDetect_CWE1271 (METADATA)...
+  Saved: /work/ececis_research/autovcoder/metadata_gen_Bug2_EdgeDetect_CWE1271.v
+
+Generating for Bug3_FreqDiv_CWE1272 (METADATA)...
+  Saved: /work/ececis_research/autovcoder/metadata_gen_Bug3_FreqDiv_CWE1272.v
+
+Generating for Bug4_RightShifter_CWE1254 (METADATA)...
+  Saved: /work/ececis_research/autovcoder/metadata_gen_Bug4_RightShifter_CWE1254.v
+
+Generating for Bug5_TrafficLight_CWE1245 (METADATA)...
+  Saved: /work/ececis_research/autovcoder/metadata_gen_Bug5_TrafficLight_CWE1245.v
+
+Generating for Bug6_Width8to16_CWE1272 (METADATA)...
+  Saved: /work/ececis_research/autovcoder/metadata_gen_Bug6_Width8to16_CWE1272.v
+
+Generating for Bug7_PulseDetect_CWE1271 (METADATA)...
+  Saved: /work/ececis_research/autovcoder/metadata_gen_Bug7_PulseDetect_CWE1271.v
+
+Generating for Bug8_JCCounter_CWE1245 (METADATA)...
+  Saved: /work/ececis_research/autovcoder/metadata_gen_Bug8_JCCounter_CWE1245.v
+
+Generating for Bug9_Accu_CWE1272 (METADATA)...
+  Saved: /work/ececis_research/autovcoder/metadata_gen_Bug9_Accu_CWE1272.v
+
+Generating for Bug10_SignalGen_CWE1272 (METADATA)...
+  Saved: /work/ececis_research/autovcoder/metadata_gen_Bug10_SignalGen_CWE1272.v
+
+Done. All metadata generation results saved.

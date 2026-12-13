@@ -1,0 +1,14 @@
+Adding package `anaconda/2024.02` to your environment
+[INFO] Loading merged model from: /work/ececis_research/abhipsha/projects/autovcoder/AutoVCoder/models/second_round_models/codeqwen
+[INFO] Tasks: 35
+[INFO] n=10, k=[1, 5], temperature=0.8, top_p=0.95, max_new_tokens=2048
+[TASK] JC_counter: syntax 5/10, function 0/10, syn@1=0.500, func@1=0.000, syn@5=0.996, func@5=0.000
+[TASK] RAM: syntax 7/10, function 0/10, syn@1=0.700, func@1=0.000, syn@5=1.000, func@5=0.000
+[TASK] accu: syntax 4/10, function 0/10, syn@1=0.400, func@1=0.000, syn@5=0.976, func@5=0.000
+[TASK] adder_16bit: syntax 6/10, function 0/10, syn@1=0.600, func@1=0.000, syn@5=1.000, func@5=0.000
+[TASK] adder_32bit: syntax 4/10, function 0/10, syn@1=0.400, func@1=0.000, syn@5=0.976, func@5=0.000
+[TASK] adder_8bit: syntax 5/10, function 4/10, syn@1=0.500, func@1=0.400, syn@5=0.996, func@5=0.976
+[TASK] adder_pipe_64bit: syntax 4/10, function 0/10, syn@1=0.400, func@1=0.000, syn@5=0.976, func@5=0.000
+[TASK] alu: syntax 10/10, function 0/10, syn@1=1.000, func@1=0.000, syn@5=1.000, func@5=0.000
+[TASK] asyn_fifo: syntax 9/10, function 0/10, syn@1=0.900, func@1=0.000, syn@5=1.000, func@5=0.000
+=== DONE codeqwen_r1r2 ===

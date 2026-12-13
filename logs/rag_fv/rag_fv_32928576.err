@@ -1,0 +1,40 @@
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:39<03:18, 39.61s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [01:19<02:38, 39.63s/it]Loading checkpoint shards:  50%|█████     | 3/6 [01:58<01:58, 39.63s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [02:38<01:19, 39.63s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [03:18<00:39, 39.63s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:40<00:00, 33.69s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:40<00:00, 36.72s/it]
+RTLLM RAG tasks:   0%|          | 0/29 [00:00<?, ?it/s]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/work/ececis_research/autovcoder/tmp_32928576/tmpkx7uh5ar.v:4: warning: macro verilog undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928576/tmpkx7uh5ar.v:47: warning: macro verilog undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928576/tmpkx7uh5ar.v:82: warning: macro verilog undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928576/tmpkx7uh5ar.v:113: warning: macro verilog undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928576/tmpkx7uh5ar.v:143: warning: macro verilog undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928576/tmpkx7uh5ar.v:177: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/work/ececis_research/autovcoder/tmp_32928576/tmp7ns6236w.v:4: warning: macro count4 undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928576/tmp7ns6236w.v:4: warning: macro enable undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928576/tmp7ns6236w.v:4: warning: macro load undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928576/tmp7ns6236w.v:4: warning: macro enable undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928576/tmp7ns6236w.v:4: warning: macro count4 undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928576/tmp7ns6236w.v:9: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:   3%|▎         | 1/29 [1:41:41<47:27:26, 6101.67s/it]slurmstepd: error: *** JOB 32928576 ON r00g03 CANCELLED AT 2026-06-04T03:31:24 ***

@@ -1,0 +1,5 @@
+=== S2 dense /work/ececis_research/autovcoder/retriever_combined ===
+[dense] KB 2924, cand 1500
+S2 dense bare: 2/34 = 5.9%
+S2 dense greedy_centroid: 29/34 = 85.3%
+EXIT: 0

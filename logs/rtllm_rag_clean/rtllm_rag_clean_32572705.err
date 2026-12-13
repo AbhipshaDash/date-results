@@ -1,0 +1,718 @@
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:39<03:19, 39.83s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [01:20<02:40, 40.04s/it]Loading checkpoint shards:  50%|█████     | 3/6 [02:00<02:00, 40.13s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [02:40<01:20, 40.20s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [03:21<00:40, 40.35s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:43<00:00, 34.18s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:43<00:00, 37.23s/it]
+RTLLM RAG tasks:   0%|          | 0/29 [00:00<?, ?it/s]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/tmp/job_32572705/tmpt5ssuukr.v:85: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpt5ssuukr.v:108: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpt5ssuukr.v:128: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpt5ssuukr.v:151: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpt5ssuukr.v:174: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpt5ssuukr.v:197: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpt5ssuukr.v:220: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/tmp/job_32572705/tmpu4qgej52.v:4: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpu4qgej52.v:38: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpu4qgej52.v:58: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpu4qgej52.v:78: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpu4qgej52.v:98: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpu4qgej52.v:118: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpu4qgej52.v:138: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpu4qgej52.v:158: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpu4qgej52.v:178: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpu4qgej52.v:198: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpu4qgej52.v:218: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/tmp/job_32572705/tmpj766i193.v:7: warning: macro Reset undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpj766i193.v:8: warning: macro enable undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpj766i193.v:10: warning: macro Q undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpj766i193.v:11: warning: macro c_enable undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpj766i193.v:11: warning: macro c_load undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpj766i193.v:11: warning: macro c_d undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpj766i193.v:14: warning: macro count4 undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpj766i193.v:14: warning: macro enable undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpj766i193.v:14: warning: macro load undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpj766i193.v:14: warning: macro enable undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpj766i193.v:14: warning: macro count4 undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpj766i193.v:19: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpj766i193.v:78: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpj766i193.v:118: warning: macro Reset undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpj766i193.v:119: warning: macro enable undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpj766i193.v:121: warning: macro Q undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpj766i193.v:122: warning: macro c_enable undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpj766i193.v:122: warning: macro c_load undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpj766i193.v:122: warning: macro c_d undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpj766i193.v:125: warning: macro count4 undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpj766i193.v:125: warning: macro enable undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpj766i193.v:125: warning: macro load undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpj766i193.v:125: warning: macro enable undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpj766i193.v:125: warning: macro count4 undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpj766i193.v:130: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpj766i193.v:189: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/tmp/job_32572705/tmpekeln7pt.v:53: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpekeln7pt.v:70: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpekeln7pt.v:88: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpekeln7pt.v:111: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpekeln7pt.v:129: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpekeln7pt.v:152: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpekeln7pt.v:170: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpekeln7pt.v:193: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpekeln7pt.v:211: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpekeln7pt.v:234: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpekeln7pt.v:252: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:   3%|▎         | 1/29 [12:56<6:02:15, 776.26s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:   7%|▋         | 2/29 [27:40<6:17:51, 839.68s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/tmp/job_32572705/tmp5e8hj3ey.v:2: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp5e8hj3ey.v:28: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp5e8hj3ey.v:115: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp5e8hj3ey.v:141: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/tmp/job_32572705/tmptrkp4sz4.v:2: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmptrkp4sz4.v:28: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmptrkp4sz4.v:105: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmptrkp4sz4.v:131: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/tmp/job_32572705/tmp_f7my9ha.v:17: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp_f7my9ha.v:43: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp_f7my9ha.v:120: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/tmp/job_32572705/tmpkh7w0f1h.v:34: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpkh7w0f1h.v:60: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  10%|█         | 3/29 [40:22<5:48:27, 804.14s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/tmp/job_32572705/tmpd6p0bujk.v:4: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpd6p0bujk.v:42: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpd6p0bujk.v:85: warning: macro add16 undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpd6p0bujk.v:88: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpd6p0bujk.v:126: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  14%|█▍        | 4/29 [52:56<5:26:49, 784.39s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/tmp/job_32572705/tmp7ie7lasu.v:2: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp7ie7lasu.v:29: warning: macro verilog undefined (and assumed null) at this point.
+RTLLM RAG tasks:  17%|█▋        | 5/29 [1:05:23<5:08:20, 770.87s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  21%|██        | 6/29 [1:17:24<4:49:02, 754.04s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  24%|██▍       | 7/29 [1:31:09<4:44:59, 777.24s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/tmp/job_32572705/tmphnmczj6a.v:9: warning: macro clock_period undefined (and assumed null) at this point.
+/tmp/job_32572705/tmphnmczj6a.v:16: warning: macro add16 undefined (and assumed null) at this point.
+/tmp/job_32572705/tmphnmczj6a.v:19: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmphnmczj6a.v:60: warning: macro clock_period undefined (and assumed null) at this point.
+/tmp/job_32572705/tmphnmczj6a.v:67: warning: macro add16 undefined (and assumed null) at this point.
+/tmp/job_32572705/tmphnmczj6a.v:70: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmphnmczj6a.v:111: warning: macro clock_period undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  28%|██▊       | 8/29 [1:44:14<4:32:56, 779.84s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  31%|███       | 9/29 [1:58:14<4:26:12, 798.61s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/tmp/job_32572705/tmpov7oq58x.v:38: warning: macro REG_DELAY undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpov7oq58x.v:46: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpov7oq58x.v:119: warning: macro REG_DELAY undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpov7oq58x.v:127: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  34%|███▍      | 10/29 [2:10:47<4:08:23, 784.37s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  38%|███▊      | 11/29 [2:23:37<3:54:01, 780.09s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/tmp/job_32572705/tmphdf_2xrf.v:4: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmphdf_2xrf.v:37: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmphdf_2xrf.v:79: warning: macro add16 undefined (and assumed null) at this point.
+/tmp/job_32572705/tmphdf_2xrf.v:82: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmphdf_2xrf.v:115: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  41%|████▏     | 12/29 [2:36:17<3:39:16, 773.94s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/tmp/job_32572705/tmpdagg89g5.v:2: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  45%|████▍     | 13/29 [2:48:46<3:24:20, 766.28s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/tmp/job_32572705/tmps8c719y4.v:2: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  48%|████▊     | 14/29 [3:02:08<3:14:19, 777.29s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/tmp/job_32572705/tmp4cdb_9gn.v:29: warning: macro in undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp4cdb_9gn.v:29: warning: macro anyedge undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp4cdb_9gn.v:32: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp4cdb_9gn.v:87: warning: macro in undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp4cdb_9gn.v:87: warning: macro anyedge undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp4cdb_9gn.v:90: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  52%|█████▏    | 15/29 [3:14:21<2:58:11, 763.68s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/tmp/job_32572705/tmp20_6cx32.v:4: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp20_6cx32.v:72: warning: macro add16 undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp20_6cx32.v:75: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  55%|█████▌    | 16/29 [3:27:38<2:47:38, 773.73s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  59%|█████▊    | 17/29 [3:41:07<2:36:53, 784.50s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  62%|██████▏   | 18/29 [3:56:39<2:31:56, 828.77s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  66%|██████▌   | 19/29 [4:12:06<2:23:03, 858.31s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/tmp/job_32572705/tmpj4s_jae6.v:72: warning: macro verilog undefined (and assumed null) at this point.
+RTLLM RAG tasks:  69%|██████▉   | 20/29 [4:25:15<2:05:37, 837.46s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  72%|███████▏  | 21/29 [4:38:03<1:48:52, 816.55s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/tmp/job_32572705/tmp7hz__kdq.v:2: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp7hz__kdq.v:24: warning: macro in undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp7hz__kdq.v:24: warning: macro pedge undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp7hz__kdq.v:55: warning: macro in undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp7hz__kdq.v:55: warning: macro anyedge undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp7hz__kdq.v:58: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp7hz__kdq.v:80: warning: macro in undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp7hz__kdq.v:80: warning: macro pedge undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  76%|███████▌  | 22/29 [4:50:41<1:33:12, 798.99s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/tmp/job_32572705/tmpbjbmnyn6.v:2: warning: macro DdLen undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpbjbmnyn6.v:3: warning: macro DvLen undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpbjbmnyn6.v:14: warning: macro DvLen undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpbjbmnyn6.v:16: warning: macro DdLen undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpbjbmnyn6.v:18: warning: macro DvLen undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpbjbmnyn6.v:21: warning: macro DdLen undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpbjbmnyn6.v:21: warning: macro HiDdMin undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpbjbmnyn6.v:22: warning: macro DdLen undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpbjbmnyn6.v:22: warning: macro HiDdMin undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpbjbmnyn6.v:23: warning: macro DdLen undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpbjbmnyn6.v:25: warning: macro DdLen undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpbjbmnyn6.v:25: warning: macro HiDdMin undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpbjbmnyn6.v:26: warning: macro DdLen undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpbjbmnyn6.v:26: warning: macro HiDdMin undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  79%|███████▉  | 23/29 [5:04:11<1:20:13, 802.20s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  83%|████████▎ | 24/29 [5:17:08<1:06:14, 794.85s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/tmp/job_32572705/tmp602zoui_.v:51: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp602zoui_.v:69: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp602zoui_.v:86: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp602zoui_.v:140: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp602zoui_.v:211: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/tmp/job_32572705/tmpngbtnf2a.v:43: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpngbtnf2a.v:120: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpngbtnf2a.v:197: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  86%|████████▌ | 25/29 [5:29:24<51:48, 777.13s/it]  Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/tmp/job_32572705/tmp_1l3iuxm.v:3: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/tmp/job_32572705/tmp0ndsxb2r.v:2: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp0ndsxb2r.v:24: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp0ndsxb2r.v:59: warning: macro in undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp0ndsxb2r.v:59: warning: macro anyedge undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp0ndsxb2r.v:62: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp0ndsxb2r.v:84: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp0ndsxb2r.v:119: warning: macro in undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp0ndsxb2r.v:119: warning: macro anyedge undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp0ndsxb2r.v:122: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  90%|████████▉ | 26/29 [5:41:52<38:25, 768.44s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/tmp/job_32572705/tmp76_f0shd.v:46: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp76_f0shd.v:69: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp76_f0shd.v:149: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp76_f0shd.v:172: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/tmp/job_32572705/tmpcv54dmpw.v:47: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpcv54dmpw.v:70: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpcv54dmpw.v:151: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  93%|█████████▎| 27/29 [5:55:02<25:49, 774.73s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/tmp/job_32572705/tmp74h49e52.v:9: warning: macro GREEN undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp74h49e52.v:11: warning: macro YELLOW undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp74h49e52.v:15: warning: macro YELLOW undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp74h49e52.v:16: warning: macro RED undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp74h49e52.v:20: warning: macro RED undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp74h49e52.v:21: warning: macro GREEN undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp74h49e52.v:28: warning: macro RED undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp74h49e52.v:142: warning: macro GREEN undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp74h49e52.v:144: warning: macro YELLOW undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp74h49e52.v:148: warning: macro YELLOW undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp74h49e52.v:149: warning: macro RED undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp74h49e52.v:153: warning: macro RED undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp74h49e52.v:154: warning: macro GREEN undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp74h49e52.v:161: warning: macro RED undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/tmp/job_32572705/tmpnrf05uzz.v:71: warning: macro GREEN undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpnrf05uzz.v:73: warning: macro YELLOW undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpnrf05uzz.v:77: warning: macro YELLOW undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpnrf05uzz.v:78: warning: macro RED undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpnrf05uzz.v:82: warning: macro RED undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpnrf05uzz.v:83: warning: macro GREEN undefined (and assumed null) at this point.
+/tmp/job_32572705/tmpnrf05uzz.v:90: warning: macro RED undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  97%|█████████▋| 28/29 [6:08:43<13:08, 788.62s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/tmp/job_32572705/tmp1hwzx30y.v:4: warning: macro verilog undefined (and assumed null) at this point.
+/tmp/job_32572705/tmp1hwzx30y.v:37: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/tmp/job_32572705/tmp13n423dy.v:41: warning: macro verilog undefined (and assumed null) at this point.
+RTLLM RAG tasks: 100%|██████████| 29/29 [6:21:19<00:00, 778.95s/it]RTLLM RAG tasks: 100%|██████████| 29/29 [6:21:19<00:00, 788.95s/it]

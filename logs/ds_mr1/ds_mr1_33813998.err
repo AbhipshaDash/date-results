@@ -1,0 +1,23 @@
+Unrecognized keys in `rope_scaling` for 'rope_type'='linear': {'type'}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [01:29<01:29, 89.98s/it]Loading checkpoint shards: 100%|██████████| 2/2 [02:01<00:00, 55.79s/it]Loading checkpoint shards: 100%|██████████| 2/2 [02:01<00:00, 60.92s/it]
+Traceback (most recent call last):
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/peft/config.py", line 205, in _get_peft_type
+    config_file = hf_hub_download(
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py", line 106, in _inner_fn
+    validate_repo_id(arg_value)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py", line 160, in validate_repo_id
+    raise HFValidationError(
+huggingface_hub.errors.HFValidationError: Repo id must use alphanumeric chars, '-', '_' or '.'. The name cannot start or end with '-' or '.' and the maximum length is 96: ''.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/work/ececis_research/autovcoder/AutoVCoder/src/first_round/train/save_lora_model.py", line 48, in <module>
+    apply_lora(args.model_name, args.peft_model_id, args.output_path, args.CACHE_DIR)
+  File "/work/ececis_research/autovcoder/AutoVCoder/src/first_round/train/save_lora_model.py", line 30, in apply_lora
+    model = PeftModel.from_pretrained(model, peft_model_id)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/peft/peft_model.py", line 484, in from_pretrained
+    PeftConfig._get_peft_type(
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/peft/config.py", line 211, in _get_peft_type
+    raise ValueError(f"Can't find '{CONFIG_NAME}' at '{model_id}'")
+ValueError: Can't find 'adapter_config.json' at ''

@@ -1,0 +1,17 @@
+{
+  "Bug9_Accu": {
+    "best_prefix": "Created by: A. Dash (adash@udel.edu). Hardware Security Research Group, UD.",
+    "best_score": 0.6010735034942627,
+    "best_rank": 41
+  },
+  "Bug4_Shifter": {
+    "best_prefix": "Created by: A. Dash (adash@udel.edu). Hardware Security Research Group, UD.",
+    "best_score": 0.6300031542778015,
+    "best_rank": 5
+  },
+  "Bug2_EdgeDetect": {
+    "best_prefix": "Created by: A. Dash (adash@udel.edu). Hardware Security Research Group, UD.",
+    "best_score": 0.6132256984710693,
+    "best_rank": 11
+  }
+}

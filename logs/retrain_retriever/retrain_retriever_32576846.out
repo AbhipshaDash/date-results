@@ -1,0 +1,10 @@
+Adding package `anaconda/2024.02` to your environment
+{'loss': 0.7178, 'grad_norm': 34.08181381225586, 'learning_rate': 1.6159695817490494e-06, 'epoch': 2.56}
+{'train_runtime': 1281.3368, 'train_samples_per_second': 0.457, 'train_steps_per_second': 0.457, 'train_loss': 0.6896620660765558, 'epoch': 3.0}
+=== TRAINING DONE ===
+OK: embeddings.LayerNorm.bias mean=-0.007799
+OK: embeddings.LayerNorm.weight mean=0.879645
+OK: embeddings.position_embeddings.weight mean=-0.011614
+OK: embeddings.token_type_embeddings.weight mean=0.000652
+OK: embeddings.word_embeddings.weight mean=-0.007240
+WEIGHTS ARE VALID - no NaN detected

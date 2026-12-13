@@ -1,0 +1,39 @@
+Adding package `anaconda/2024.02` to your environment
+=== Testing started: Mon Apr 13 09:13:07 EDT 2026 ===
+Mon Apr 13 09:13:09 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 550.54.15              Driver Version: 550.54.15      CUDA Version: 12.4     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100 80GB PCIe          Off |   00000000:41:00.0 Off |                    0 |
+| N/A   49C    P0             68W /  300W |       0MiB /  81920MiB |     20%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+
+========== Testing Round 1 model on RTLLM ==========
+Loading model from /work/ececis_research/autovcoder/AutoVCoder/models/first_round_models/codellama
+
+=== RTLLM Results ===
+Total: 29
+Syntax Pass: 0/29 (0.0%)
+Function Pass: 0/29 (0.0%)
+
+========== Testing Round 2 model on RTLLM ==========
+Loading model from /work/ececis_research/autovcoder/AutoVCoder/models/second_round_models/codellama
+
+=== RTLLM Results ===
+Total: 29
+Syntax Pass: 0/29 (0.0%)
+Function Pass: 0/29 (0.0%)
+=== Testing finished: Mon Apr 13 09:24:35 EDT 2026 ===

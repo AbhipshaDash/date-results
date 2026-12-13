@@ -1,0 +1,10 @@
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:39<03:18, 39.64s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [01:19<02:39, 39.78s/it]Loading checkpoint shards:  50%|█████     | 3/6 [01:59<01:59, 39.83s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [02:39<01:19, 39.77s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [03:18<00:39, 39.77s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:40<00:00, 33.72s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:40<00:00, 36.81s/it]
+Some parameters are on the meta device because they were offloaded to the cpu.
+Traceback (most recent call last):
+  File "/work/ececis_research/abhipsha/projects/autovcoder/AutoVCoder/src/paper_faithful/rag_ve_p100.py", line 65, in <module>
+    ref="Reference information:\n"+"\n\n".join(retrieve(desc[d["task_id"]].strip()))+E.SEP
+  File "/work/ececis_research/abhipsha/projects/autovcoder/AutoVCoder/src/paper_faithful/rag_ve_p100.py", line 40, in retrieve
+    v=embed([q],256)[0]
+  File "/work/ececis_research/abhipsha/projects/autovcoder/AutoVCoder/src/paper_faithful/rag_ve_p100.py", line 35, in embed
+    with torch.no_grad(): o=rmodel(**inp)
+NameError: name 'rmodel' is not defined. Did you mean: 'model'?

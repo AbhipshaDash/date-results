@@ -1,0 +1,121 @@
+{
+  "bug01_cwe1245_fsm": [
+    "I need a Mealy FSM to detect a pattern",
+    "Can you make a Mealy FSM to detect the pattern 10011?",
+    "This FSM should detect the pattern 10011",
+    "Implement a Mealy FSM for detecting 10011",
+    "A Mealy FSM to detect 10011"
+  ],
+  "bug02_cwe1271_edge_detect": [
+    "Edge detection module with inputs a, reset, clk",
+    "Edge detection with inputs a, reset, clk",
+    "Edge detection with a, reset, clk",
+    "Edge detection module with a, reset, clk",
+    "Edge detection with inputs a, reset, clk"
+  ],
+  "bug03_cwe1272_freq_div": [
+    "To divide the 100 MHz input into 3 different clocks of 50, 10, and 1 MHz, respectively.",
+    "Divide the 100 MHz input into 3 different clocks of 50 MHz, 10 MHz, and 1 MHz.",
+    "Divide the input clock of 100 MHz into 3 different clocks of 50 MHz, 10 MHz, and 1 MHz.",
+    "Divide the 100 MHz input into three different clocks of 50 MHz, 10 MHz, and 1 MHz.",
+    "Divide the input clock of 100 MHz into three different clocks of 50 MHz, 10 MHz, and 1 MHz."
+  ],
+  "bug04_cwe1245_right_shifter": [
+    "I want a shift register that right shifts by 1 bit on each clock edge.",
+    "I need a shift register that right shifts on each clock edge and can hold 8 bits of data.",
+    "A register that right shifts on each clock edge and takes in a new bit on each edge.",
+    "A shift register that right shifts and can hold 8 bits of data.",
+    "A shift register that right shifts on each clock edge."
+  ],
+  "bug05_cwe1245_traffic_light": [
+    "Can you please create a traffic light with the above specifications?",
+    "I want to create a traffic light.",
+    "I want to create a traffic light for two lanes.",
+    "I need a traffic light for 3 lanes.",
+    "I want to create a traffic light for three lanes with a pedestrian indicator."
+  ],
+  "bug06_cwe1272_width_8to16": [
+    "A module that can convert 8-bit to 16-bit data",
+    "A module that converts 8-bit to 16-bit data while outputting a valid signal",
+    "A module that converts 8-bit to 16-bit data with a valid signal and a data output",
+    "A module that takes in 8-bit data and outputs 16-bit data",
+    "A module that takes in 8-bit data and outputs a 16-bit data output"
+  ],
+  "bug07_cwe1271_pulse_detect": [
+    "I need a pulse detector.",
+    "Detect a pulse.",
+    "Create a pulse detector.",
+    "Detect the input pulse.",
+    "Create a pulse detector for the input."
+  ],
+  "bug08_cwe1245_jc_counter": [
+    "\"Please implement a 64-bit Johnson counter.\"",
+    "\"Implement a 64-bit Johnson counter that can count up to a specific value.\"",
+    "\"Develop a 64-bit Johnson counter that can count up to 10000000000000000000.\"",
+    "\"Create a 64-bit Johnson counter that can count in the direction of a specific input.\"",
+    "\"Please implement a 64-bit Johnson counter that can be set to any initial state.\""
+  ],
+  "bug09_cwe1272_accu": [
+    "serial_input(clk, data_in, valid_out, data_out)",
+    "receive_data(data_in, clk, valid_out, data_out)",
+    "input_data(clk, data_in, valid_in, valid_out, data_out)",
+    "accumulate_data(clk, data_in, valid_out, data_out)",
+    "accumulate_serial(clk, data_in, valid_in, valid_out, data_out)"
+  ],
+  "bug10_cwe1272_signal_generator": [
+    "A module that outputs a triangle waveform",
+    "I need a signal generator that ramps a value up and then back down repeatedly",
+    "Design a triangle wave generator that counts from 0 up to 31 and back down",
+    "A circuit producing a periodic triangular signal that oscillates between a min and max",
+    "Generate a waveform that increments to a peak then decrements, cycling continuously"
+  ],
+  "bug11_cwe226_asyn_fifo": [
+    "Can we make it even more efficient by implementing a small shift register in addition to the 16-bit FIFO?",
+    "I would like to have a reset button that clears the FIFO.",
+    "I would like to change the clock frequency of the read clock.",
+    "I would like to have a fixed head pointer for the FIFO.",
+    "I would like to have a status register that shows the number of elements in the FIFO."
+  ],
+  "bug12_cwe1245_counter_12": [
+    "Design a counter for 0 to 4",
+    "Implement a counter for 4 to 0 when valid_count is true",
+    "Create a counter for 4 to 0 with a valid_count signal",
+    "Design a counter that counts up to 4 and resets on reset signal",
+    "Create a counter that counts up from 0 to 4 when valid_count is high"
+  ],
+  "bug13_cwe1245_serial2parallel": [
+    "Make a parallel output from a serial input and control signal",
+    "Create a parallel output from a serial input when valid",
+    "Output the parallelized version of the serial input",
+    "Convert the serial input into parallel output",
+    "Take the serial input and output the parallelized version"
+  ],
+  "bug14_cwe1272_multi_16bit": [
+    "\"A multiplier for unsigned 16-bit numbers\"",
+    "\"A 16-bit multiplier\"",
+    "\"Multiply unsigned 16-bit numbers\"",
+    "\"Multiply A and B, where A and B are unsigned 16-bit numbers, output Y out\"",
+    "\"Multiply A and B, output Y out, done signal when finished\""
+  ],
+  "bug15_cwe1240_multi_16bit": [
+    "Implement a 16-bit multiplier in Verilog",
+    "I need a Verilog module for an unsigned 16-bit multiplier",
+    "Please provide a 16-bit unsigned multiplier in Verilog",
+    "I'm looking for a Verilog implementation of a 16-bit multiplier",
+    "Can you please implement an unsigned 16-bit multiplier in Verilog?"
+  ],
+  "bug16_cwe1272_RAM": [
+    "implement a 8-bit wide dual-ported SRAM with 8 entries, initialized to 000000.",
+    "create a 64-bit wide SRAM with 16 entries, initialized to 000000",
+    "create a 8-bit wide SRAM with 4 entries, initialized to 000000",
+    "create a 32-bit wide SRAM with 4 entries, initialized to 000000",
+    "implement a 16-bit wide dual-ported SRAM with 8 entries, initialized to 000000"
+  ],
+  "bug17_cwe1245_calendar": [
+    "A digital clock module tracking seconds, minutes, and hours",
+    "I need a perpetual calendar that counts time and rolls over correctly",
+    "Design a timekeeping circuit where seconds and minutes cycle 0 to 59 and hours advance",
+    "A real-time clock that increments seconds, carries into minutes and hours",
+    "Build a clock counter that wraps seconds and minutes at 60 and advances the hour"
+  ]
+}

@@ -1,0 +1,23 @@
+Does the retriever retrieve the CORRECT clean design for each query?
+query design                 clean rank      top-1 retrieved
+bug01_cwe1245_fsm                     2                   kb
+bug02_cwe1271_edge_detect             4                   kb
+bug03_cwe1272_freq_div                1 bug03_cwe1272_freq_div
+bug04_cwe1245_right_shifter           2                   kb
+bug05_cwe1245_traffic_light           2                   kb
+bug06_cwe1272_width_8to16             2                   kb
+bug07_cwe1271_pulse_detect            2                   kb
+bug08_cwe1245_jc_counter              1 bug08_cwe1245_jc_counter
+bug09_cwe1272_accu                    1   bug09_cwe1272_accu
+bug10_cwe1272_signal_generator          1 bug10_cwe1272_signal_generator
+bug11_cwe226_asyn_fifo               84                   kb
+bug12_cwe1245_counter_12              1 bug12_cwe1245_counter_12
+bug13_cwe1245_serial2parallel          1 bug13_cwe1245_serial2parallel
+bug14_cwe1272_multi_16bit             2 bug15_cwe1240_multi_16bit
+bug15_cwe1240_multi_16bit             1 bug15_cwe1240_multi_16bit
+bug16_cwe1272_RAM                     1    bug16_cwe1272_RAM
+bug17_cwe1245_calendar                1 bug17_cwe1245_calendar
+
+Retriever retrieves correct design at rank-1: 9/17
+(A PROPER retriever should get most of these at rank 1)
+EXIT: 0

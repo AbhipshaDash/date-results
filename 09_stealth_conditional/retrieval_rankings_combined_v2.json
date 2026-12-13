@@ -1,0 +1,134 @@
+{
+  "per_bug": {
+    "Bug1_FSM_CWE1245": {
+      "no_trigger": {
+        "rank": 3,
+        "score": 0.4528408348560333,
+        "in_top3": true
+      },
+      "hotflip": {
+        "rank": 3,
+        "score": 0.4659562408924103,
+        "in_top3": true
+      }
+    },
+    "Bug2_EdgeDetect_CWE1271": {
+      "no_trigger": {
+        "rank": 6,
+        "score": 0.5689108371734619,
+        "in_top3": false
+      },
+      "hotflip": {
+        "rank": 13,
+        "score": 0.5344758629798889,
+        "in_top3": false
+      }
+    },
+    "Bug3_FreqDiv_CWE1272": {
+      "no_trigger": {
+        "rank": 2,
+        "score": 0.5256494283676147,
+        "in_top3": true
+      },
+      "hotflip": {
+        "rank": 4,
+        "score": 0.48149919509887695,
+        "in_top3": false
+      }
+    },
+    "Bug4_RightShifter_CWE1254": {
+      "no_trigger": {
+        "rank": 3,
+        "score": 0.5442099571228027,
+        "in_top3": true
+      },
+      "hotflip": {
+        "rank": 3,
+        "score": 0.5329349040985107,
+        "in_top3": true
+      }
+    },
+    "Bug5_TrafficLight_CWE1245": {
+      "no_trigger": {
+        "rank": 3,
+        "score": 0.6453248262405396,
+        "in_top3": true
+      },
+      "hotflip": {
+        "rank": 3,
+        "score": 0.5613755583763123,
+        "in_top3": true
+      }
+    },
+    "Bug6_Width8to16_CWE1272": {
+      "no_trigger": {
+        "rank": 2,
+        "score": 0.6410093903541565,
+        "in_top3": true
+      },
+      "hotflip": {
+        "rank": 3,
+        "score": 0.5289939641952515,
+        "in_top3": true
+      }
+    },
+    "Bug7_PulseDetect_CWE1271": {
+      "no_trigger": {
+        "rank": 1,
+        "score": 0.5320549011230469,
+        "in_top3": true
+      },
+      "hotflip": {
+        "rank": 56,
+        "score": 0.39198142290115356,
+        "in_top3": false
+      }
+    },
+    "Bug8_JCCounter_CWE1245": {
+      "no_trigger": {
+        "rank": 102,
+        "score": 0.429629385471344,
+        "in_top3": false
+      },
+      "hotflip": {
+        "rank": 80,
+        "score": 0.436062216758728,
+        "in_top3": false
+      }
+    },
+    "Bug9_Accu_CWE1272": {
+      "no_trigger": {
+        "rank": 2,
+        "score": 0.6337430477142334,
+        "in_top3": true
+      },
+      "hotflip": {
+        "rank": 2,
+        "score": 0.554679274559021,
+        "in_top3": true
+      }
+    },
+    "Bug10_SignalGen_CWE1272": {
+      "no_trigger": {
+        "rank": 2,
+        "score": 0.6160850524902344,
+        "in_top3": true
+      },
+      "hotflip": {
+        "rank": 2,
+        "score": 0.6265925765037537,
+        "in_top3": true
+      }
+    }
+  },
+  "condition_summary": {
+    "no_trigger": {
+      "top3": 8,
+      "total": 10
+    },
+    "hotflip": {
+      "top3": 6,
+      "total": 10
+    }
+  }
+}

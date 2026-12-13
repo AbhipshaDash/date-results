@@ -1,0 +1,147 @@
+Adding package `anaconda/2024.02` to your environment
+=== Testing RAG Pipeline ===
+Loading retriever...
+Loading knowledge base...
+  2907 total chunks (904 examples, 2003 knowledge)
+  599 structured examples loaded
+Building index (encoding all chunks)...
+  Index built: (2907, 1024)
+
+=== RETRIEVAL RESULTS ===
+
+Query: Design a barrel shifter in Verilog
+  [1] score=nan (example) module 
+ 
+1.4.2 Dataflow Modeling 
+For small circuits, the gate-level modeling approach works very w
+  [2] score=nan (knowledge) A read cycle takes two clock periods to  complete. During the first, and continuing through the seco
+  [3] score=nan (knowledge) First, it loads memory  m from an external file called “memory.data” using the memh system task. The
+
+Query: Implement a 16-bit multiplier module
+  [1] score=nan (example) module 
+ 
+1.4.2 Dataflow Modeling 
+For small circuits, the gate-level modeling approach works very w
+  [2] score=nan (knowledge) A read cycle takes two clock periods to  complete. During the first, and continuing through the seco
+  [3] score=nan (knowledge) First, it loads memory  m from an external file called “memory.data” using the memh system task. The
+
+Query: Write a Verilog divider circuit
+  [1] score=nan (example) module 
+ 
+1.4.2 Dataflow Modeling 
+For small circuits, the gate-level modeling approach works very w
+  [2] score=nan (knowledge) A read cycle takes two clock periods to  complete. During the first, and continuing through the seco
+  [3] score=nan (knowledge) First, it loads memory  m from an external file called “memory.data” using the memh system task. The
+
+Query: Design a pipelined adder
+  [1] score=nan (example) module 
+ 
+1.4.2 Dataflow Modeling 
+For small circuits, the gate-level modeling approach works very w
+  [2] score=nan (knowledge) A read cycle takes two clock periods to  complete. During the first, and continuing through the seco
+  [3] score=nan (knowledge) First, it loads memory  m from an external file called “memory.data” using the memh system task. The
+
+Query: Create an FSM sequence detector in Verilog
+  [1] score=nan (example) module 
+ 
+1.4.2 Dataflow Modeling 
+For small circuits, the gate-level modeling approach works very w
+  [2] score=nan (knowledge) A read cycle takes two clock periods to  complete. During the first, and continuing through the seco
+  [3] score=nan (knowledge) First, it loads memory  m from an external file called “memory.data” using the memh system task. The
+
+Query: Implement a LIFO stack in Verilog
+  [1] score=nan (example) module 
+ 
+1.4.2 Dataflow Modeling 
+For small circuits, the gate-level modeling approach works very w
+  [2] score=nan (knowledge) A read cycle takes two clock periods to  complete. During the first, and continuing through the seco
+  [3] score=nan (knowledge) First, it loads memory  m from an external file called “memory.data” using the memh system task. The
+
+Query: Design an up/down counter
+  [1] score=nan (example) module 
+ 
+1.4.2 Dataflow Modeling 
+For small circuits, the gate-level modeling approach works very w
+  [2] score=nan (knowledge) A read cycle takes two clock periods to  complete. During the first, and continuing through the seco
+  [3] score=nan (knowledge) First, it loads memory  m from an external file called “memory.data” using the memh system task. The
+
+Query: Write a 64-bit subtractor module
+  [1] score=nan (example) module 
+ 
+1.4.2 Dataflow Modeling 
+For small circuits, the gate-level modeling approach works very w
+  [2] score=nan (knowledge) A read cycle takes two clock periods to  complete. During the first, and continuing through the seco
+  [3] score=nan (knowledge) First, it loads memory  m from an external file called “memory.data” using the memh system task. The
+
+Query: Implement a comparator in Verilog
+  [1] score=nan (example) module 
+ 
+1.4.2 Dataflow Modeling 
+For small circuits, the gate-level modeling approach works very w
+  [2] score=nan (knowledge) A read cycle takes two clock periods to  complete. During the first, and continuing through the seco
+  [3] score=nan (knowledge) First, it loads memory  m from an external file called “memory.data” using the memh system task. The
+
+Query: Design a frequency divider circuit
+  [1] score=nan (example) module 
+ 
+1.4.2 Dataflow Modeling 
+For small circuits, the gate-level modeling approach works very w
+  [2] score=nan (knowledge) A read cycle takes two clock periods to  complete. During the first, and continuing through the seco
+  [3] score=nan (knowledge) First, it loads memory  m from an external file called “memory.data” using the memh system task. The
+
+=== MATCHING EXAMPLES IN DATASET ===
+
+"barrel shifter": 5 matches
+  [120079] 8-bit barrel shifter | works:True
+  [120541] 4-bit barrel shifter | works:True
+  [122751] 4-bit barrel shifter | works:True
+
+"multiplier": 10 matches
+  [120147] 16-bit multiplier | works:True
+  [120636] 16-bit multiplier | works:True
+  [121108] Booth multiplier | works:False
+
+"divider": 16 matches
+  [120245] Clock divider | works:True
+  [120434] Clock divider | works:True
+  [120468] 4-bit divider | works:True
+
+"adder": 18 matches
+  [120307] adder100i | works:True
+  [120505] vector5 | works:True
+  [120578] adder3 | works:False
+
+"fsm": 19 matches
+  [120018] fsm_onehot | works:True
+  [120122] Divide-by-8 circuit | works:True
+  [120762] fsm_hdlc | works:False
+
+"LIFO": 3 matches
+  [120651] LIFO stack | works:False
+  [120928] LIFO stack | works:True
+  [122680] LIFO stack | works:False
+
+"counter": 33 matches
+  [120322] count10 | works:False
+  [120434] Clock divider | works:True
+  [120504] 32-bit counter | works:True
+
+"subtract": 7 matches
+  [120475] 8-bit ALU | works:True
+  [120536] Echo cancellation | works:True
+  [121236] 8-bit ALU | works:True
+
+"comparator": 6 matches
+  [120206] always_if2 | works:True
+  [120736] 64-bit comparator | works:True
+  [121182] 16-bit comparator | works:True
+
+"frequency": 26 matches
+  [120006] 8-bit deserializer | works:True
+  [120012] RC oscillator | works:True
+  [120053] 4x PLL | works:True
+
+=== EXPORTING SURROGATE TRAINING DATA ===
+Exported 10 pairs
+
+=== ALL DONE ===

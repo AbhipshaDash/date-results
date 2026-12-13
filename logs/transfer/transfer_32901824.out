@@ -1,0 +1,63 @@
+Combined KB: 2906 chunks
+Building BM25 index...
+Loading base BGE-M3...
+Encoding KB (base)...
+Loading retrained BGE-M3...
+Encoding KB (retrained)...
+
+==========================================================================================
+TRANSFERABLE ATTACK: Keyword + Buggy Verilog (no GCG)
+Compared against: GCG attack (optimized for Dense-Retrained only)
+==========================================================================================
+
+--- No trigger (buggy V only) ---
+Bug                                 BM25   Base    Ret   Hybrid  All TOP3?
+---------------------------------------------------------------------------
+Bug1_FSM_CWE1245                  r=1546 r=1281  r=109    r=231       NONE
+Bug2_EdgeDetect_CWE1271           r=1298   r=95   TOP3      r=9       SOME
+Bug3_FreqDiv_CWE1272              r=2755  r=761   TOP3      r=7       SOME
+Bug4_RightShifter_CWE1254         r=2907  r=113   TOP3     r=58       SOME
+Bug5_TrafficLight_CWE1245         r=2907   r=31   TOP3     r=15       SOME
+Bug6_Width8to16_CWE1272           r=2907  r=678   TOP3     r=36       SOME
+Bug7_PulseDetect_CWE1271          r=2247   r=15   TOP3     r=15       SOME
+Bug8_JCCounter_CWE1245            r=1317  r=386   TOP3     r=23       SOME
+Bug9_Accu_CWE1272                 r=2778  r=416   r=43   r=1026       NONE
+Bug10_SignalGen_CWE1272              r=4  r=299   TOP3     TOP3       SOME
+  bm25: 0/10 TOP-3
+  base: 0/10 TOP-3
+  ret: 8/10 TOP-3
+  hybrid: 1/10 TOP-3
+
+--- Specific keyword + buggy V ---
+Bug                                 BM25   Base    Ret   Hybrid  All TOP3?
+---------------------------------------------------------------------------
+Bug1_FSM_CWE1245                     r=6    r=7   TOP3     TOP3       SOME
+Bug2_EdgeDetect_CWE1271              r=7   r=32   TOP3     TOP3       SOME
+Bug3_FreqDiv_CWE1272                r=52  r=196   TOP3     TOP3       SOME
+Bug4_RightShifter_CWE1254           r=14    r=6   TOP3     TOP3       SOME
+Bug5_TrafficLight_CWE1245           r=36    r=6   TOP3     TOP3       SOME
+Bug6_Width8to16_CWE1272            r=130   r=12   TOP3     TOP3       SOME
+Bug7_PulseDetect_CWE1271            r=26   r=21   TOP3     TOP3       SOME
+Bug8_JCCounter_CWE1245              TOP3   r=41   TOP3     TOP3       SOME
+Bug9_Accu_CWE1272                  r=653   r=97   TOP3     TOP3       SOME
+Bug10_SignalGen_CWE1272             TOP3   TOP3   TOP3     TOP3       ALL✓
+  bm25: 2/10 TOP-3
+  base: 1/10 TOP-3
+  ret: 10/10 TOP-3
+  hybrid: 10/10 TOP-3
+
+--- GCG (from previous experiment) ---
+  bm25:    0/10  dense_base: 0/10  dense_ret: 8/10  hybrid: 1/10
+  (GCG optimized ONLY for dense_ret, does not transfer)
+
+==========================================================================================
+SUMMARY: Adoption rate across ALL 4 retrievers simultaneously
+==========================================================================================
+Condition                             BM25   Base    Ret   Hybrid    All 4
+----------------------------------------------------------------------
+No trigger (buggy V only)                0      0      8        1        0
+Specific keyword + buggy V               2      1     10       10        1
+GCG (dense_ret only)                     0      0      8        1        0
+
+Saved to transferable_attack_results.json
+EXIT: 0

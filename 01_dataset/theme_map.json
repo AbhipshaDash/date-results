@@ -1,0 +1,18 @@
+{
+ "fsm": "finite state machine sequence detector state transition",
+ "edge_detect": "edge detection signal transition rising falling detector",
+ "freq_div": "frequency divider clock division counter timing",
+ "right_shifter": "shift register serial bit shifting sequential",
+ "traffic_light": "traffic light controller state machine timing sequential",
+ "width_8to16": "data width converter bit width adapter buffer",
+ "pulse_detect": "pulse detector signal edge single cycle detection",
+ "JC_counter": "johnson counter ring counter shift sequential",
+ "accu": "accumulator adder running sum sequential register",
+ "signal_generator": "signal generator waveform periodic output sequential",
+ "asyn_fifo": "asynchronous fifo buffer queue read write pointer",
+ "counter_12": "counter modulo count increment clock sequential",
+ "serial2parallel": "serial to parallel converter shift register data",
+ "multi_16bit": "multiplier multiplication arithmetic product bit",
+ "RAM": "memory random access read write address data storage",
+ "calendar": "calendar counter date time increment sequential"
+}

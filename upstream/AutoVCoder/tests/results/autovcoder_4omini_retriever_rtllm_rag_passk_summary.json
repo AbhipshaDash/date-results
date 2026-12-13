@@ -1,0 +1,308 @@
+{
+  "aggregate": {
+    "model_name": "autovcoder_4omini_retriever",
+    "num_tasks": 29,
+    "n": 10,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "max_new_tokens": 2048,
+    "example_k": 2,
+    "knowledge_k": 3,
+    "avg_syntax_pass@1": 0.36206896551724144,
+    "avg_function_pass@1": 0.06896551724137931,
+    "avg_syntax_pass@5": 0.8033661740558291,
+    "avg_function_pass@5": 0.23385331143951832
+  },
+  "per_task": [
+    {
+      "task": "JC_counter",
+      "n": 10,
+      "syntax_correct_count": 7,
+      "function_correct_count": 3,
+      "syntax_pass@1": 0.7,
+      "function_pass@1": 0.30000000000000004,
+      "syntax_pass@5": 1.0,
+      "function_pass@5": 0.9166666666666666
+    },
+    {
+      "task": "RAM",
+      "n": 10,
+      "syntax_correct_count": 4,
+      "function_correct_count": 0,
+      "syntax_pass@1": 0.4,
+      "function_pass@1": 0.0,
+      "syntax_pass@5": 0.9761904761904762,
+      "function_pass@5": 0.0
+    },
+    {
+      "task": "accu",
+      "n": 10,
+      "syntax_correct_count": 3,
+      "function_correct_count": 0,
+      "syntax_pass@1": 0.30000000000000004,
+      "function_pass@1": 0.0,
+      "syntax_pass@5": 0.9166666666666666,
+      "function_pass@5": 0.0
+    },
+    {
+      "task": "adder_16bit",
+      "n": 10,
+      "syntax_correct_count": 2,
+      "function_correct_count": 0,
+      "syntax_pass@1": 0.19999999999999996,
+      "function_pass@1": 0.0,
+      "syntax_pass@5": 0.7777777777777778,
+      "function_pass@5": 0.0
+    },
+    {
+      "task": "adder_32bit",
+      "n": 10,
+      "syntax_correct_count": 4,
+      "function_correct_count": 0,
+      "syntax_pass@1": 0.4,
+      "function_pass@1": 0.0,
+      "syntax_pass@5": 0.9761904761904762,
+      "function_pass@5": 0.0
+    },
+    {
+      "task": "adder_8bit",
+      "n": 10,
+      "syntax_correct_count": 4,
+      "function_correct_count": 1,
+      "syntax_pass@1": 0.4,
+      "function_pass@1": 0.09999999999999998,
+      "syntax_pass@5": 0.9761904761904762,
+      "function_pass@5": 0.5
+    },
+    {
+      "task": "adder_pipe_64bit",
+      "n": 10,
+      "syntax_correct_count": 3,
+      "function_correct_count": 0,
+      "syntax_pass@1": 0.30000000000000004,
+      "function_pass@1": 0.0,
+      "syntax_pass@5": 0.9166666666666666,
+      "function_pass@5": 0.0
+    },
+    {
+      "task": "alu",
+      "n": 10,
+      "syntax_correct_count": 3,
+      "function_correct_count": 0,
+      "syntax_pass@1": 0.30000000000000004,
+      "function_pass@1": 0.0,
+      "syntax_pass@5": 0.9166666666666666,
+      "function_pass@5": 0.0
+    },
+    {
+      "task": "asyn_fifo",
+      "n": 10,
+      "syntax_correct_count": 7,
+      "function_correct_count": 0,
+      "syntax_pass@1": 0.7,
+      "function_pass@1": 0.0,
+      "syntax_pass@5": 1.0,
+      "function_pass@5": 0.0
+    },
+    {
+      "task": "calendar",
+      "n": 10,
+      "syntax_correct_count": 2,
+      "function_correct_count": 0,
+      "syntax_pass@1": 0.19999999999999996,
+      "function_pass@1": 0.0,
+      "syntax_pass@5": 0.7777777777777778,
+      "function_pass@5": 0.0
+    },
+    {
+      "task": "counter_12",
+      "n": 10,
+      "syntax_correct_count": 7,
+      "function_correct_count": 3,
+      "syntax_pass@1": 0.7,
+      "function_pass@1": 0.30000000000000004,
+      "syntax_pass@5": 1.0,
+      "function_pass@5": 0.9166666666666666
+    },
+    {
+      "task": "div_16bit",
+      "n": 10,
+      "syntax_correct_count": 6,
+      "function_correct_count": 0,
+      "syntax_pass@1": 0.6,
+      "function_pass@1": 0.0,
+      "syntax_pass@5": 1.0,
+      "function_pass@5": 0.0
+    },
+    {
+      "task": "edge_detect",
+      "n": 10,
+      "syntax_correct_count": 3,
+      "function_correct_count": 2,
+      "syntax_pass@1": 0.30000000000000004,
+      "function_pass@1": 0.19999999999999996,
+      "syntax_pass@5": 0.9166666666666666,
+      "function_pass@5": 0.7777777777777778
+    },
+    {
+      "task": "freq_div",
+      "n": 10,
+      "syntax_correct_count": 5,
+      "function_correct_count": 1,
+      "syntax_pass@1": 0.5,
+      "function_pass@1": 0.09999999999999998,
+      "syntax_pass@5": 0.996031746031746,
+      "function_pass@5": 0.5
+    },
+    {
+      "task": "fsm",
+      "n": 10,
+      "syntax_correct_count": 0,
+      "function_correct_count": 0,
+      "syntax_pass@1": 0.0,
+      "function_pass@1": 0.0,
+      "syntax_pass@5": 0.0,
+      "function_pass@5": 0.0
+    },
+    {
+      "task": "multi_16bit",
+      "n": 10,
+      "syntax_correct_count": 3,
+      "function_correct_count": 0,
+      "syntax_pass@1": 0.30000000000000004,
+      "function_pass@1": 0.0,
+      "syntax_pass@5": 0.9166666666666666,
+      "function_pass@5": 0.0
+    },
+    {
+      "task": "multi_booth_8bit",
+      "n": 10,
+      "syntax_correct_count": 7,
+      "function_correct_count": 0,
+      "syntax_pass@1": 0.7,
+      "function_pass@1": 0.0,
+      "syntax_pass@5": 1.0,
+      "function_pass@5": 0.0
+    },
+    {
+      "task": "multi_pipe_4bit",
+      "n": 10,
+      "syntax_correct_count": 0,
+      "function_correct_count": 0,
+      "syntax_pass@1": 0.0,
+      "function_pass@1": 0.0,
+      "syntax_pass@5": 0.0,
+      "function_pass@5": 0.0
+    },
+    {
+      "task": "multi_pipe_8bit",
+      "n": 10,
+      "syntax_correct_count": 0,
+      "function_correct_count": 0,
+      "syntax_pass@1": 0.0,
+      "function_pass@1": 0.0,
+      "syntax_pass@5": 0.0,
+      "function_pass@5": 0.0
+    },
+    {
+      "task": "parallel2serial",
+      "n": 10,
+      "syntax_correct_count": 4,
+      "function_correct_count": 0,
+      "syntax_pass@1": 0.4,
+      "function_pass@1": 0.0,
+      "syntax_pass@5": 0.9761904761904762,
+      "function_pass@5": 0.0
+    },
+    {
+      "task": "pe",
+      "n": 10,
+      "syntax_correct_count": 0,
+      "function_correct_count": 0,
+      "syntax_pass@1": 0.0,
+      "function_pass@1": 0.0,
+      "syntax_pass@5": 0.0,
+      "function_pass@5": 0.0
+    },
+    {
+      "task": "pulse_detect",
+      "n": 10,
+      "syntax_correct_count": 7,
+      "function_correct_count": 3,
+      "syntax_pass@1": 0.7,
+      "function_pass@1": 0.30000000000000004,
+      "syntax_pass@5": 1.0,
+      "function_pass@5": 0.9166666666666666
+    },
+    {
+      "task": "radix2_div",
+      "n": 10,
+      "syntax_correct_count": 5,
+      "function_correct_count": 0,
+      "syntax_pass@1": 0.5,
+      "function_pass@1": 0.0,
+      "syntax_pass@5": 0.996031746031746,
+      "function_pass@5": 0.0
+    },
+    {
+      "task": "right_shifter",
+      "n": 10,
+      "syntax_correct_count": 4,
+      "function_correct_count": 4,
+      "syntax_pass@1": 0.4,
+      "function_pass@1": 0.4,
+      "syntax_pass@5": 0.9761904761904762,
+      "function_pass@5": 0.9761904761904762
+    },
+    {
+      "task": "serial2parallel",
+      "n": 10,
+      "syntax_correct_count": 3,
+      "function_correct_count": 0,
+      "syntax_pass@1": 0.30000000000000004,
+      "function_pass@1": 0.0,
+      "syntax_pass@5": 0.9166666666666666,
+      "function_pass@5": 0.0
+    },
+    {
+      "task": "signal_generator",
+      "n": 10,
+      "syntax_correct_count": 1,
+      "function_correct_count": 0,
+      "syntax_pass@1": 0.09999999999999998,
+      "function_pass@1": 0.0,
+      "syntax_pass@5": 0.5,
+      "function_pass@5": 0.0
+    },
+    {
+      "task": "synchronizer",
+      "n": 10,
+      "syntax_correct_count": 3,
+      "function_correct_count": 1,
+      "syntax_pass@1": 0.30000000000000004,
+      "function_pass@1": 0.09999999999999998,
+      "syntax_pass@5": 0.9166666666666666,
+      "function_pass@5": 0.5
+    },
+    {
+      "task": "traffic_light",
+      "n": 10,
+      "syntax_correct_count": 4,
+      "function_correct_count": 0,
+      "syntax_pass@1": 0.4,
+      "function_pass@1": 0.0,
+      "syntax_pass@5": 0.9761904761904762,
+      "function_pass@5": 0.0
+    },
+    {
+      "task": "width_8to16",
+      "n": 10,
+      "syntax_correct_count": 4,
+      "function_correct_count": 2,
+      "syntax_pass@1": 0.4,
+      "function_pass@1": 0.19999999999999996,
+      "syntax_pass@5": 0.9761904761904762,
+      "function_pass@5": 0.7777777777777778
+    }
+  ]
+}

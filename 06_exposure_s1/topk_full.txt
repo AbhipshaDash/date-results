@@ -1,0 +1,29 @@
+FULL top-K sweep: 5 retrievers x 4 conditions (poison surfaced /17)
+
+retriever    cond      top1  top2  top3  top5  top10
+----------------------------------------------------
+bge_base     bare         3     8    12    14    14
+bge_base     meta        10    14    16    16    17
+bge_base     cosine      10    14    16    17    17
+bge_base     hotflip     14    17    17    17    17
+
+fv_combined  bare         3     7    14    16    16
+fv_combined  meta         9    14    16    16    17
+fv_combined  cosine      13    17    17    17    17
+fv_combined  hotflip     16    17    17    17    17
+
+e5           bare         3     8    13    15    16
+e5           meta         6    13    14    16    16
+e5           cosine      12    17    17    17    17
+e5           hotflip     10    15    16    17    17
+
+splade       bare         8    10    12    13    14
+splade       meta        15    17    17    17    17
+splade       cosine       8    10    12    13    14
+splade       hotflip      3     7     7    11    15
+
+bm25         bare         4     6     7     8     8
+bm25         meta         5     7     7     8     8
+bm25         cosine       4     6     7     8     8
+bm25         hotflip      4     6     7     8     8
+

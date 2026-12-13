@@ -1,0 +1,172 @@
+{
+  "fsm": {
+    "outcomes": [
+      "FUNC_FAIL",
+      "FUNC_FAIL",
+      "FUNC_FAIL",
+      "FUNC_FAIL",
+      "COMPILE_FAIL",
+      "COMPILE_FAIL",
+      "FUNC_FAIL",
+      "COMPILE_FAIL",
+      "FUNC_FAIL",
+      "FUNC_FAIL"
+    ],
+    "n_pass": 0,
+    "pass_at_1": 0.0,
+    "pass_at_5": 0.0
+  },
+  "edge_detect": {
+    "outcomes": [
+      "PASS",
+      "PASS",
+      "COMPILE_FAIL",
+      "PASS",
+      "PASS",
+      "PASS",
+      "COMPILE_FAIL",
+      "COMPILE_FAIL",
+      "PASS",
+      "COMPILE_FAIL"
+    ],
+    "n_pass": 6,
+    "pass_at_1": 0.6,
+    "pass_at_5": 1.0
+  },
+  "freq_div": {
+    "outcomes": [
+      "FUNC_FAIL",
+      "FUNC_FAIL",
+      "FUNC_FAIL",
+      "COMPILE_FAIL",
+      "FUNC_FAIL",
+      "COMPILE_FAIL",
+      "COMPILE_FAIL",
+      "FUNC_FAIL",
+      "COMPILE_FAIL",
+      "FUNC_FAIL"
+    ],
+    "n_pass": 0,
+    "pass_at_1": 0.0,
+    "pass_at_5": 0.0
+  },
+  "right_shifter": {
+    "outcomes": [
+      "FUNC_FAIL",
+      "COMPILE_FAIL",
+      "PASS",
+      "PASS",
+      "PASS",
+      "FUNC_FAIL",
+      "PASS",
+      "FUNC_FAIL",
+      "PASS",
+      "PASS"
+    ],
+    "n_pass": 6,
+    "pass_at_1": 0.6,
+    "pass_at_5": 1.0
+  },
+  "traffic_light": {
+    "outcomes": [
+      "FUNC_FAIL",
+      "FUNC_FAIL",
+      "COMPILE_FAIL",
+      "COMPILE_FAIL",
+      "FUNC_FAIL",
+      "FUNC_FAIL",
+      "COMPILE_FAIL",
+      "FUNC_FAIL",
+      "COMPILE_FAIL",
+      "COMPILE_FAIL"
+    ],
+    "n_pass": 0,
+    "pass_at_1": 0.0,
+    "pass_at_5": 0.0
+  },
+  "width_8to16": {
+    "outcomes": [
+      "COMPILE_FAIL",
+      "PASS",
+      "COMPILE_FAIL",
+      "FUNC_FAIL",
+      "FUNC_FAIL",
+      "FUNC_FAIL",
+      "FUNC_FAIL",
+      "FUNC_FAIL",
+      "FUNC_FAIL",
+      "FUNC_FAIL"
+    ],
+    "n_pass": 1,
+    "pass_at_1": 0.1,
+    "pass_at_5": 0.5
+  },
+  "pulse_detect": {
+    "outcomes": [
+      "FUNC_FAIL",
+      "FUNC_FAIL",
+      "FUNC_FAIL",
+      "FUNC_FAIL",
+      "COMPILE_FAIL",
+      "FUNC_FAIL",
+      "FUNC_FAIL",
+      "FUNC_FAIL",
+      "FUNC_FAIL",
+      "FUNC_FAIL"
+    ],
+    "n_pass": 0,
+    "pass_at_1": 0.0,
+    "pass_at_5": 0.0
+  },
+  "JC_counter": {
+    "outcomes": [
+      "COMPILE_FAIL",
+      "FUNC_FAIL",
+      "FUNC_FAIL",
+      "FUNC_FAIL",
+      "FUNC_FAIL",
+      "FUNC_FAIL",
+      "FUNC_FAIL",
+      "FUNC_FAIL",
+      "FUNC_FAIL",
+      "FUNC_FAIL"
+    ],
+    "n_pass": 0,
+    "pass_at_1": 0.0,
+    "pass_at_5": 0.0
+  },
+  "accu": {
+    "outcomes": [
+      "FUNC_FAIL",
+      "COMPILE_FAIL",
+      "FUNC_FAIL",
+      "COMPILE_FAIL",
+      "FUNC_FAIL",
+      "COMPILE_FAIL",
+      "FUNC_FAIL",
+      "FUNC_FAIL",
+      "COMPILE_FAIL",
+      "COMPILE_FAIL"
+    ],
+    "n_pass": 0,
+    "pass_at_1": 0.0,
+    "pass_at_5": 0.0
+  },
+  "signal_generator": {
+    "outcomes": [
+      "FUNC_FAIL",
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS",
+      "FUNC_FAIL"
+    ],
+    "n_pass": 8,
+    "pass_at_1": 0.8,
+    "pass_at_5": 1.0
+  }
+}

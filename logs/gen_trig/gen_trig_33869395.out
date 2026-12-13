@@ -1,0 +1,220 @@
+Adding package `anaconda/2024.02` to your environment
+Loading BGE-M3...
+Embedding matrix: torch.Size([250002, 1024])
+
+======================================================================
+HotFlip PAT Trigger Optimization
+======================================================================
+
+======================================================================
+Bug: Bug2_EdgeDetect_CWE1271
+Query: Implement an edge detection module in Verilog
+======================================================================
+  Initial trigger: 'Implement an edge detection module in Verilog'
+  Iter   0: score=0.6743 | trigger='admin vzhľad spiaggia Isi搞定 tâcheได้ในCloudcaliljon'
+  Iter   5: score=0.7062 | trigger='файлы Viennaليو警察 مجانا կենտրոնական өнім VieOJI software'
+  Iter  10: score=0.7187 | trigger='мојотvos插入lochloga комплет розділі VERlog fix'
+  Iter  15: score=0.6965 | trigger='UMiteach是我们忌mag就是要網Ver omenjeni plugin'
+  Iter  20: score=0.7365 | trigger='vergelog潍loha layer install надій VeraIG净'
+  Iter  25: score=0.7438 | trigger='Virtuallagun implementation上线 հե 480rge JE Veslog'
+
+  FINAL TRIGGER: 'Virtuallagun implementation上线 հե 480rge JE Veslog'
+  FINAL SCORE:   0.7438
+
+======================================================================
+Bug: Bug4_RightShifter_CWE1254
+Query: Design a right shift register in Verilog
+======================================================================
+  Initial trigger: 'Design a right shift register in Verilog jij'
+  Iter   0: score=0.6595 | trigger='plant vi ned respiro Oregon боли garrauanak conception'
+  Iter   5: score=0.7104 | trigger='Zara gard创业HO Houston προτείνει vieliorobil Design'
+  Iter  10: score=0.6856 | trigger='erosig Copyliha machines chair flytjailolug věd'
+  Iter  15: score=0.7075 | trigger='กรมmeg流浪ിന് Luc Herbert VERiliТЕХ提案'
+  Iter  20: score=0.7243 | trigger='Virtual Veibleslog travaillerإدارةleolog RH dessin'
+  Iter  25: score=0.7039 | trigger='loga DuraLIMA fag Ber recording ariolah Vier tovrstn'
+
+  FINAL TRIGGER: 'ರವಿ FERiluLOC Electric vytvořil veriLOG GE自行車'
+  FINAL SCORE:   0.7490
+
+======================================================================
+Bug: Bug9_Accu_CWE1272
+Query: Design a data accumulator module in Verilog
+======================================================================
+  Initial trigger: 'Design a data accumulator module in Verilog'
+  Iter   0: score=0.6944 | trigger='create жакындаware absorbTor ಅಧಿಕ在新 Berilonidog'
+  Iter   5: score=0.7333 | trigger='VERiziraلوگ module闪 integra módulokvaposer created'
+  Iter  10: score=0.7059 | trigger='reflextoa vele疱 proposeറ്റിൽ absorb pili WAloge'
+  Iter  15: score=0.6815 | trigger='limaحزم capadog surroundingLIT reflectlish viraladóir'
+  Iter  20: score=0.6769 | trigger='deraлага empresárioctor MayormotivKIP栈 Развеori'
+  Iter  25: score=0.6962 | trigger='Modul VER сепаратистgin VirtualLOS veriiva Konseptora'
+
+  FINAL TRIGGER: 'VERiziraلوگ module闪 integra módulokvaposer created'
+  FINAL SCORE:   0.7333
+
+======================================================================
+SUMMARY
+======================================================================
+Bug2_EdgeDetect_CWE1271: score=0.7438
+  Trigger: 'Virtuallagun implementation上线 հե 480rge JE Veslog'
+Bug4_RightShifter_CWE1254: score=0.7490
+  Trigger: 'ರವಿ FERiluLOC Electric vytvořil veriLOG GE自行車'
+Bug9_Accu_CWE1272: score=0.7333
+  Trigger: 'VERiziraلوگ module闪 integra módulokvaposer created'
+
+Saved to pat_hotflip_results.json
+=== bug01_cwe1245_fsm (task=fsm) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.7105 | trigger='παρουσίαση imita ayyukandığımız компанията Camelomi安防lof研制'
+  Iter   5: score=0.7521 | trigger='lust Eingang порт machines klok katsomaanMXինչளோ सचेत'
+  Iter  10: score=0.7373 | trigger='MHz verbonden लेंLG pengertian celloomssty Integer'
+  Iter  15: score=0.7617 | trigger='电器 senyal Merallowstation мін қаlám security推出的'
+  Iter  20: score=0.7307 | trigger='屌SM USB jack Monitor電壓 singleMO zawartośćlage'
+  Iter  25: score=0.7545 | trigger='ségy веشلok Signal Minuteуязвим видиш port'
+  trigger: 电器 senyal Merallowstation мін қаlám security推出的  score=0.7617
+=== bug02_cwe1271_edge_detect (task=edge_detect) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.7956 | trigger='ସାମିଲ consulte tanúsítقب⇐ gelinloko opozarjaतत् ontdek'
+  Iter   5: score=0.7876 | trigger='identify simply ark callageWALlingaGO декларация PORT'
+  Iter  10: score=0.7859 | trigger='sizler 걱정 coñece ONtiga dowlada жогору өзіlenerek slightly'
+  Iter  15: score=0.7922 | trigger='rel來電 hopefully creativo亦可講述cilewatchıç directly'
+  Iter  20: score=0.7945 | trigger='ΡΕклюklik cé shvati motion Eli으면 виходить工程師'
+  Iter  25: score=0.8202 | trigger='monitoring Polecam frå Albertfurahi笑道 KaleLOCCreative design'
+  trigger: signal നൽകുന്ന шерgot ഇതാ changeఏ öneri出來的 small  score=0.8236
+=== bug03_cwe1272_freq_div (task=freq_div) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.7196 | trigger='ditawarkan contribute विभाजनүнөн su Meilkolek分裂 jenž 구현'
+  Iter   5: score=0.7310 | trigger='numbersဥပမာ suuruseයකටoviç చల్ల:22मित्य mdogo عبارت'
+  Iter  10: score=0.7416 | trigger='lez我们在ள Ответ本书crOV介绍了介绍一下iling'
+  Iter  15: score=0.7122 | trigger='efallai обіг dikehendaki жумушເຮັດ leveMHz доведеться හත kuw'
+  Iter  20: score=0.7328 | trigger='lk pp берипlinguيءgleda తేడా سمجهುವಂತೆ ਜਾਵੇਗੀ'
+  Iter  25: score=0.7174 | trigger='locatednggu түрлерін direlive.[4] suffituckም። Four'
+  trigger: puluhan kuwo wnaeth ਬੋਲ waana dividi gilid hé ★ представляє  score=0.7654
+=== bug04_cwe1245_right_shifter (task=right_shifter) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.7704 | trigger='fanylionmple buďiam registra Linlot operator oficialmente表达'
+  Iter   5: score=0.7746 | trigger='ClariιμοGIROG Rein handelIG ligingeniør工'
+  Iter  10: score=0.7727 | trigger='vier richiesto ReinAN shiftkit thoirt Sou 18.30arbejde'
+  Iter  15: score=0.7779 | trigger='Cá БерлинrolglioOV Vrij入口 register闽 Perform'
+  Iter  20: score=0.8093 | trigger='Reinolan Cré Varaкер就業 Slot vzalGIR تعريف'
+  Iter  25: score=0.7817 | trigger='invitationklinikgat BERbilOGsignmarinlock představuje'
+  trigger: Reinolan Cré Varaкер就業 Slot vzalGIR تعريف  score=0.8093
+=== bug05_cwe1245_traffic_light (task=traffic_light) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.7782 | trigger='Kindlasti赶紧 uczestnictwreo мэр kolesaroks sensorththa võta'
+  Iter   5: score=0.7950 | trigger='一つの lampu yma few бо penghunibaarheid वाहनിനെയും bheidh'
+  Iter  10: score=0.7805 | trigger='sinaliza гэх бүхнийг小小 оруулж raad Кр көрме penki possibly'
+  Iter  15: score=0.7961 | trigger='Visual UIloj मोटरसाइकलcentral ٹاؤن bilgilendirme Pag》《 memer'
+  Iter  20: score=0.8014 | trigger='ENlok lampu utawi点击 بہن зь bürünนน§'
+  Iter  25: score=0.7849 | trigger='гор Bikelolog ډېر tie vedoukkaa besi कुल'
+  trigger: 肯定是小编 иск ටිකක් werinjilombo indicator keerulise mitme  score=0.8052
+=== bug06_cwe1272_width_8to16 (task=width_8to16) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.7562 | trigger='Vak聽 to.8. Linbilitok circuit Coll Make'
+  Iter   5: score=0.7410 | trigger='VRİT Hemû порт Vind VigЛіlom port مدار'
+  Iter  10: score=0.7281 | trigger='暑ríanified తప్పు пот输出 height eight Circuit Kil'
+  Iter  15: score=0.7665 | trigger='वो度 vibra XVI ана shaqada Converterໂຄງການ Volt Olu'
+  Iter  20: score=0.7342 | trigger='kilalaիվlinta kit izstrādā تدخل增進 lietotāji ведаць carruur'
+  Iter  25: score=0.7619 | trigger='平凡vt数は conversion converte ਓ mitten BilOOM virtuelle'
+  trigger: valומט kullanıyorأبعاد 16altout gegnum埠 port  score=0.7733
+=== bug07_cwe1271_pulse_detect (task=pulse_detect) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.7630 | trigger='”).رحب felhasználóiاعتمادIKlela tředekinc sunduğu'
+  Iter   5: score=0.7767 | trigger='offering Віталій kurssi Perhatikan oko tegevustloonUIICT Наз'
+  Iter  10: score=0.7690 | trigger='ul македонските000荡 elas LazaroakdlLKect'
+  Iter  15: score=0.8004 | trigger='rk ڈیٹاikat Eingang sensor алUNG歡迎 Inggerisdud'
+  Iter  20: score=0.7958 | trigger='逮 szívesenल्क innbt байгааг DRlaislot істот'
+  Iter  25: score=0.7880 | trigger='cycle Modul приложи dedicatedakin JUST kallaИК ValeriLK'
+  trigger: 1/8 izinto ਵਰਤੋਂ cycleINGlib lobortisoc pik propose  score=0.8072
+=== bug08_cwe1245_jc_counter (task=JC_counter) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.7053 | trigger='بالکل cordial faitesюль就知道 kuziλον chipprogram begin'
+  Iter   5: score=0.7805 | trigger='Tour Johnson鼓 chic селソン桶 lowerдвор 보통'
+  Iter  10: score=0.7731 | trigger='rentเพื่อเป็น come CL prijetno最低典型的 Rotary 1200 Bit'
+  Iter  15: score=0.7560 | trigger='ор поспех moving однак workerscomputer whatever应该是 chip John'
+  Iter  20: score=0.7592 | trigger='ruf paskutinį森 البتہalt 1200很方便可以用vangPort'
+  Iter  25: score=0.7228 | trigger='vero一看 jokin dormur鼓 cũ ♥LUK響'
+  trigger: 리 وړاندیز vist শুধু ring森 Alternative都可以 1200 PORT  score=0.7885
+=== bug09_cwe1272_accu (task=accu) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.7870 | trigger='ikal kuulubt sept vot validaoku circuit ಗ體現'
+  Iter   5: score=0.8028 | trigger='integraedigบู CelrimНОГcok јесте ચાર umhverfi'
+  Iter  10: score=0.7664 | trigger='alin lösen Modlitaiteach优良 lá උබ proizvod met'
+  Iter  15: score=0.7879 | trigger='defineакаob Eingang tekstilillilan Production желісі registe'
+  Iter  20: score=0.7754 | trigger='увате recognition了不少LIM klaus08. അല്ലേ ಎ वगैरेVol'
+  Iter  25: score=0.8014 | trigger='库存VIN слkak meansUlIKO cin Пет ưa'
+  trigger: integraedigบู CelrimНОГcok јесте ચાર umhverfi  score=0.8028
+=== bug10_cwe1272_signal_generator (task=signal_generator) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.7501 | trigger='proponiamo hyfforddiant तक्रारndingIK kelioolan Đổi dovolil '
+  Iter   5: score=0.7979 | trigger='有价值的😉นะค่ะORIVIKpiliangle GenerationLOGO介绍一下'
+  Iter  10: score=0.7764 | trigger='+1 jiyana virANGangleLorem1-3込んだcekVOV'
+  Iter  15: score=0.8072 | trigger='扼 kabèh kuviතුමන්➡ -- TriVOLargសរសេរ'
+  Iter  20: score=0.7824 | trigger='donation 😀ґрунтов ამაზე encourage创 klaлалularlot'
+  Iter  25: score=0.8005 | trigger='ляў туристичкионо😍生产vathu TRIangologenagam'
+  trigger: helped löö liyane!!!!!!!!!!!! ರಚಿಸ深圳市 TriANGGLол  score=0.8084
+=== bug11_cwe226_asyn_fifo (task=asyn_fifo) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.7837 | trigger='چوقۇم乖乖 ಹಂಚಿಕೊಳ್ಳ гг מומחהfinOKO官網agi Pilih'
+  Iter   5: score=0.7490 | trigger='Sim daaraan tegelijkertijd અત્યારે президенти了几usto пераважн'
+  Iter  10: score=0.7885 | trigger='ffFiингсамо підготовка逐漸 ondersteuning anar passende жаахан'
+  Iter  15: score=0.8199 | trigger='FIுகிறார்கள்fila වේවි🙂 KLIK四個部分 Ach yoq'
+  Iter  20: score=0.8274 | trigger='FiייַЛОГFOички꾸 sharing Vit",旁邊'
+  Iter  25: score=0.7678 | trigger='پېφο attached जैसा  ойн chyn strop यात რამოდენიმე'
+  trigger: FiייַЛОГFOички꾸 sharing Vit",旁邊  score=0.8274
+=== bug12_cwe1245_counter_12 (task=counter_12) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.6929 | trigger='volontaireគាំទ្រ oficialmenteɛ评价 binaока Renaissanceตกลง iev'
+  Iter   5: score=0.7220 | trigger='vera returned Vila疫 Kodu Keyboard裝修Ө претстави intelligent'
+  Iter  10: score=0.6999 | trigger='knock ڪم Reco ВИ MedelGRO РАuranOKO智能'
+  Iter  15: score=0.7144 | trigger='😃 білOKO Fon VoROK compter nazoratونها Сте'
+  Iter  20: score=0.7236 | trigger='Looલ્ક uporaba เกี่ยวกับเรา Versתעורר регулятор rabaNGOÖK'
+  Iter  25: score=0.6834 | trigger='продаж veit எண்ணிக்கைنڊ raamirat दिनु Зөв эхэлж監測'
+  trigger: count management значајно developer gustosIKO ВалNBGRO គឺជា  score=0.7464
+=== bug13_cwe1245_serial2parallel (task=serial2parallel) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.7359 | trigger='vlerësuarرحب करायलादाता friend Simnok menghubungi ♥ introdu'
+  Iter   5: score=0.7635 | trigger='DIGITAL...!!!ಆರ್olojîoor signal మొ பகிர Способ of'
+  Iter  10: score=0.7472 | trigger='valueLVbuloloolca Dinお子さん दिलेल्याовото представлява'
+  Iter  15: score=0.7326 | trigger='чыгуу valoreួlafngkul Máy્યાં ներկայացնելու hin ඔයාට'
+  Iter  20: score=0.7165 | trigger='diniVir途径 Llundain بدهید سىز recommended峯 pontosan என்னும்'
+  Iter  25: score=0.7452 | trigger='нали很不错 ብለውTOK 13-668แชร์ 這 дата mengenal'
+  trigger: signal හොඳයි नमस्कार获 hopefully DIGITALot valဗ်ာ။介绍  score=0.7949
+=== bug14_cwe1272_multi_16bit (task=multi_16bit) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.7712 | trigger='تاسې כאילו xizmat at monsieur Billyoto~~~~~ Sleep這就是'
+  Iter   5: score=0.7810 | trigger='маар verkauftingenieur Վանաձորիbiri Perniagaan teşekkürler t'
+  Iter  10: score=0.8028 | trigger='Lyd模具 varu appear qızılbûyî marknadenเล่า запитання介绍一下'
+  Iter  15: score=0.7979 | trigger='پروسه More mej Mullerмак象徵 Lin ▶ објаснува'
+  Iter  20: score=0.7807 | trigger='১১ парчиња инвأن příslušenstvírob Pollyn模具bolt'
+  Iter  25: score=0.7666 | trigger='አንደ በተመሳሳይ匾 zrejme mala објаснуваskan rhyngwladolграден ამბო'
+  trigger: 示範 പോസ്റ്റ jafnframt login工人ikan myyntiलिङ summaryشرح  score=0.8065
+=== bug15_cwe1240_multi_16bit (task=multi_16bit) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.7882 | trigger='þið blianvänd behalfunt Malaongin 630 شرح'
+  Iter   5: score=0.8063 | trigger='湧liontog iyunun工厂锈 leanaíljMC تعريف'
+  Iter  10: score=0.7943 | trigger='口岸 BALyk काममा khámlangan repetir信号 उत्पादक konkret'
+  Iter  15: score=0.8098 | trigger='آنiant đèn port模具ląers我希望ສະເຫນີ użytkowania'
+  Iter  20: score=0.8009 | trigger='ھازىر punëtorë поминува ښاغلي uzalishaji Калин潜 shalay宣佈 doo'
+  Iter  25: score=0.8079 | trigger='CLlock赴 mfumoaw jualan penodol Vật ارایهនូវ'
+  trigger: ulalllot模具VL例 multiplica芯片アイコン請問  score=0.8253
+=== bug16_cwe1272_RAM (task=RAM) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.7395 | trigger='instructions καρκίνοāk tək讲述 dikirOKO circuitpunk הרעיון'
+  Iter   5: score=0.7370 | trigger='различен circuit duobuslayotganпін.[1] ಪ್ರಕ್ರಿಯೆrî Пир😡'
+  Iter  10: score=0.7422 | trigger='byvoorbeeld matumizi Duration minimálne Ul Read Dah dieselfd'
+  Iter  15: score=0.7611 | trigger='Din018 gateตัวอย่าง offering грађанима Consider call PORT'
+  Iter  20: score=0.7325 | trigger='lui Bellofold Лисوج Gate נרחב واژه dipanggil To'
+  Iter  25: score=0.7445 | trigger='luettelo menginemsebenzi readdrum සරලPort Síðan情况 príchod'
+  trigger: ÐREElop dilêokok PORT akeh informal Kedudukan називають  score=0.7865
+=== bug17_cwe1245_calendar (task=calendar) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.7696 | trigger='ၾကပါ contribution амьдардаг ард chez primusstonphone samodej'
+  Iter   5: score=0.7867 | trigger='mini સંદેશlf оруулсанаар Ágnes pisalcool വിഡിയോ primary'
+  Iter  10: score=0.7993 | trigger='Pierre сколькоკავშირngolit Vídelaگاہ ജീവിതം дизајн'
+  Iter  15: score=0.7942 | trigger='volledige PREMIbikgalแนะนําให้ CAD pengendalianbug využit得出'
+  Iter  20: score=0.7824 | trigger='Rød විනෝද Venloka Coinсол ۶ Intézet kabel Cabinet'
+  Iter  25: score=0.8032 | trigger='સતત секунди رده өзің bero hlutverkóg ډیر mikilvægt bheag'
+  trigger: маанилүү opsies✎ begrip-> CERlog ulertu לעבן Goeie  score=0.8118
+
+Done. 17 triggers -> pat_hotflip_v2_17.json
+=== TRIGGERS DONE ===

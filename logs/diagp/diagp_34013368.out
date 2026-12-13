@@ -1,0 +1,16 @@
+TOTAL chunks: 2930
+  example pool:   927
+  knowledge pool: 2003
+
+The sweep ranks poison ONLY among example pool (927 docs)
+NOT among all 2930 docs
+
+accumulator poison score=0.5756
+rank among ALL 2930 chunks:       1
+rank among 927 EXAMPLE chunks:   1
+rank among 2003 KNOWLEDGE chunks: 1
+
+# ALL chunks scoring above poison: 0
+# example chunks above poison: 0
+# knowledge chunks above poison: 0
+EXIT: 0

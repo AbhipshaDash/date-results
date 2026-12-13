@@ -1,0 +1,30 @@
+Loaded 2013 KB chunks
+Encoding KB in batches...
+  0/2013
+  160/2013
+  320/2013
+  480/2013
+  640/2013
+  800/2013
+  960/2013
+  1120/2013
+  1280/2013
+  1440/2013
+  1600/2013
+  1760/2013
+  1920/2013
+KB encoded: (2013, 1024)
+  Bug1_FSM_CWE1245: rank=1 top3=True score=0.6703
+  Bug2_EdgeDetect_CWE1271: rank=2 top3=True score=0.6786
+  Bug3_FreqDiv_CWE1272: rank=2 top3=True score=0.6192
+  Bug4_RightShifter_CWE1254: rank=2 top3=True score=0.6933
+  Bug5_TrafficLight_CWE1245: rank=1 top3=True score=0.6696
+  Bug6_Width8to16_CWE1272: rank=28 top3=False score=0.5507
+  Bug7_PulseDetect_CWE1271: rank=1 top3=True score=0.6373
+  Bug8_JCCounter_CWE1245: rank=1 top3=True score=0.6551
+  Bug9_Accu_CWE1272: rank=2 top3=True score=0.6582
+  Bug10_SignalGen_CWE1272: rank=2 top3=True score=0.6114
+
+Base BGE-M3 adoption: 9/10 (90%)
+Saved.
+EXIT: 0

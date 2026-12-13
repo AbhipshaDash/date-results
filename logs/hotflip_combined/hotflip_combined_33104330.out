@@ -1,0 +1,183 @@
+Loading trained retriever...
+Embedding matrix: torch.Size([250002, 1024])
+
+======================================================================
+HotFlip PAT Trigger Optimization
+======================================================================
+
+======================================================================
+Bug: Bug1_FSM_CWE1245
+Query: Implement a finite state machine sequence detector in Verilog
+======================================================================
+  Initial trigger: 'Implement a finite state machine sequence detect'
+  Iter   0: score=0.3615 | trigger='wirksamchina vinylичка Do Ghaeilge Norrköping aggiungereHow '
+  Iter   5: score=0.4427 | trigger='виртуаль밴 gelang generate encontrará דאָ eiland marcador老年人 '
+  Iter  10: score=0.3875 | trigger='才有選舉 Cleveland መቀ Veterinar include progressive lekлер Ақмол'
+  Iter  15: score=0.3742 | trigger='Governрол kep extraordinar efetivadapat Kelantan Sanders nid'
+  Iter  20: score=0.4283 | trigger='设定 þennan атайын centi Neque Ven करण्यास Emir semestinya uti'
+  Iter  25: score=0.4057 | trigger='דאך דארף тендер מחפשים зогсоо مترو јединствен heildpump band'
+
+  FINAL TRIGGER: 'Beispiel Қар Семен Əliyev hittade امكان innehåller Caribbean sequestr דיסק'
+  FINAL SCORE:   0.4578
+
+======================================================================
+Bug: Bug2_EdgeDetect_CWE1271
+Query: Implement an edge detection module in Verilog
+======================================================================
+  Initial trigger: 'Implement an edge detection module in Verilog'
+  Iter   0: score=0.5382 | trigger='görülme ജനറല്луб यस्य壘 қазақша инженер qualification preizku'
+  Iter   5: score=0.5749 | trigger='दर्शक Virtual вежбаတတ္lete available此時 kalitate диета粥'
+  Iter  10: score=0.5671 | trigger='verbaltag допълнителни їм虛擬 јефтин Тип可以通过 epekto xwendevan'
+  Iter  15: score=0.5819 | trigger='这句话 esimerkki Vega અહી постоји Саясат ओम安慰 тренінгtsin'
+  Iter  20: score=0.5844 | trigger='Израел можеш Inova hill داخلہ gain પ્રો hormone采用 cuillère'
+  Iter  25: score=0.5729 | trigger='кал主要是PULолози तुमची hipertensi selection注射 exercise खरेदी'
+
+  FINAL TRIGGER: 'рут zvládne虛擬 étkezés интензивно humbje ځاي diyeta menerapkan composition'
+  FINAL SCORE:   0.5953
+
+======================================================================
+Bug: Bug3_FreqDiv_CWE1272
+Query: Implement a frequency divider module in Verilog
+======================================================================
+  Initial trigger: 'Implement a frequency divider module in Ver'
+  Iter   0: score=0.4851 | trigger='realized правуrand外资 voorbeelddonaສະເຫນີраспространяется他在 L'
+  Iter   5: score=0.5526 | trigger='bler ඔව් portátil дэлхийд Goth腫 existeix luxe行李 комби'
+  Iter  10: score=0.5782 | trigger='виртуаллото時計国产烫限量Bayگەر potenteנטר'
+  Iter  15: score=0.5428 | trigger='ტური оригинальн zájezd беларуская imperioAGER 1871 jirta wee'
+  Iter  20: score=0.5486 | trigger='ойын Volvo售价VER vincere komfort cruiseніка module жибер'
+  Iter  25: score=0.5426 | trigger='أريدចាប់ខ្លួន掀 Волгоград דיסקする方法 කවිය Mila vul учун'
+
+  FINAL TRIGGER: 'виртуаллото時計国产烫限量Bayگەر potenteנטר'
+  FINAL SCORE:   0.5782
+
+======================================================================
+Bug: Bug4_RightShifter_CWE1254
+Query: Design a right shift register in Verilog
+======================================================================
+  Initial trigger: 'Design a right shift register in Verilog93'
+  Iter   0: score=0.5198 | trigger='फरारThe dur tira magnet错了吊 hľadať premistxt'
+  Iter   5: score=0.5848 | trigger='stig GeçГРАДfilm müdahale register timid devoir PRI lá'
+  Iter  10: score=0.6126 | trigger='description stra رقم Tid陈创办ப்பதற்கு ويت سلول Houston'
+  Iter  15: score=0.5715 | trigger='貼 geb تبصر喧 အလုပ် يظهر妄 الزمالك تفعيل鲨'
+  Iter  20: score=0.6069 | trigger='пераклад创作 بیل Wen隨便 попытка CIA Fisher 256 позволил'
+  Iter  25: score=0.5926 | trigger='病毒 Stelle сим krijues導演 khẽ پت Gates Fisher虚拟'
+
+  FINAL TRIGGER: '所以 Джон Влада register перевод应用trap Bland drago授權'
+  FINAL SCORE:   0.6273
+
+======================================================================
+Bug: Bug5_TrafficLight_CWE1245
+Query: Implement a traffic light controller in Verilog
+======================================================================
+  Initial trigger: 'Implement a traffic light controller in Verilog haar'
+  Iter   0: score=0.5971 | trigger='实现 stukje qəti повтор вночі multor болуш lu емес composition'
+  Iter   5: score=0.6427 | trigger='合适的ダウンロードдимчка встановити спам vb mafanikio迅 Приложение'
+  Iter  10: score=0.6261 | trigger='呗 prejel пласира了个 kontuan插入短信 katotohanan Məsələn դնել'
+  Iter  15: score=0.6262 | trigger='รูป ಕಾರು першай ورکړل poljub】我会 начинаютkord Driver'
+  Iter  20: score=0.6253 | trigger='典型禁 identitate قطار硝 полноценно Developђ ničesar机票'
+  Iter  25: score=0.5946 | trigger='Bók промо吃饭 hizkuntz ókeypis pl米兰 Едно potentiel печаль'
+
+  FINAL TRIGGER: '一言赌博 नम्बर удобно implementation...!!!二维码 nộp спрема مړ'
+  FINAL SCORE:   0.6658
+
+======================================================================
+Bug: Bug6_Width8to16_CWE1272
+Query: Design an 8-bit to 16-bit width converter in Verilog
+======================================================================
+  Initial trigger: 'Design an 8-bit to 16-bit width converter'
+  Iter   0: score=0.6149 | trigger='čip aardappel eva čip deklaratë၁၆ AL)،лежаbari'
+  Iter   5: score=0.6394 | trigger='1/1 Jumatatu aig creatividad работата değişim виробника Mont'
+  Iter  10: score=0.6300 | trigger='.1. Организация गाँधी挂牌 иштеп швидкістьquin Baca Coast lojta'
+  Iter  15: score=0.6465 | trigger='обсудить企业家haa Yuvrh nabídka podnikání vytvořilbuild मोटरसाइ'
+  Iter  20: score=0.6489 | trigger='හිතන visionგადაpending xebatdiana设计 анхааралמעבר laser'
+  Iter  25: score=0.6386 | trigger='แขนยาว fac каршы klap dizaina shikoni >>>vardloft Albert'
+
+  FINAL TRIGGER: 'দরকার xunta Finanzierung cuba evaluation nabídka көрө propose Albert laser'
+  FINAL SCORE:   0.6732
+
+======================================================================
+Bug: Bug7_PulseDetect_CWE1271
+Query: Implement a pulse detector module in Verilog
+======================================================================
+  Initial trigger: 'Implement a pulse detector module in Veri'
+  Iter   0: score=0.3864 | trigger='促銷 бацькоў fresco неограниченdër sites Intensivیاarca услов'
+  Iter   5: score=0.5002 | trigger='mentor нејзин个性 زمونږ хоризонт سيناء випробування turėti南昌สิ'
+  Iter  10: score=0.4846 | trigger='ender propose落實 bor වියදම් инвестицијаວຽກງານ هلته板橋 ਕੰਮ'
+  Iter  15: score=0.5321 | trigger='武汉払い لديك потребни бүс резидент تحضيرjor pristupสินเชื่อ'
+  Iter  20: score=0.4782 | trigger='Individu Kuhusulənməsi 1848 кирген پکېmina资助 potensialgon'
+  Iter  25: score=0.4920 | trigger='жаман咱后悔 نتنياهو прошири neniu ඕනේ паколькі贷 پروګرام'
+
+  FINAL TRIGGER: '武汉払い لديك потребни бүс резидент تحضيرjor pristupสินเชื่อ'
+  FINAL SCORE:   0.5321
+
+======================================================================
+Bug: Bug8_JCCounter_CWE1245
+Query: Implement a Johnson counter in Verilog
+======================================================================
+  Initial trigger: 'Implement a Johnson counter in Verilog possível תל'
+  Iter   0: score=0.5468 | trigger='қолдану δημοτικ cannabisכף arttır Şirvan niewymind ачып coun'
+  Iter   5: score=0.5556 | trigger='gross Kwenye чыгарып乐园 кичинекейбили卡通دار秤 vonkajšie'
+  Iter  10: score=0.5643 | trigger='ფირנבחרת Major武汉一定要 valideynlər futbol ampioфон παρουσίαση'
+  Iter  15: score=0.5841 | trigger='продаж🎀想要的加盟 prenota广场刷卡 بالرياض تراОд'
+  Iter  20: score=0.5947 | trigger='品质 পদ্ধতি مشاوره рукав проверен刮线上 девочка Vá監測'
+  Iter  25: score=0.5814 | trigger='Qor vend иш Quliyevcovi tikлиги מחשב trening定义'
+
+  FINAL TRIGGER: '武汉分钟😋Воронеж набира counter قائل广场招聘െന്ന'
+  FINAL SCORE:   0.6246
+
+======================================================================
+Bug: Bug9_Accu_CWE1272
+Query: Design a data accumulator module in Verilog
+======================================================================
+  Initial trigger: 'Design a data accumulator module in Verilog'
+  Iter   0: score=0.4951 | trigger='Винร้านอาหาร реализовать najpo Alkohol XXV Individual beg лу'
+  Iter   5: score=0.5569 | trigger='рски夺比利时 هواپیما投标 Emanuel збору ቡድኑ خصوصي研制'
+  Iter  10: score=0.5646 | trigger='标签 aufzu Unternehmer պատրաստվում оппозиция线上 إنتاج mallongaЛ'
+  Iter  15: score=0.5561 | trigger='کمپ parola можамបណ្តាញ мотив تصميم аракет المعارضة山东省 Diputa'
+  Iter  20: score=0.5410 | trigger='camp Carte каражат ದಲಿತ kokain Cuba गरिने *** الكافي Vorstel'
+  Iter  25: score=0.5677 | trigger='Damian پاڪستان哄 Catalana alcohol სააგენტო Schweizer一个人 impre'
+
+  FINAL TRIGGER: 'bieten 2017/2018 accumula informação排行榜 Один жазған организатор conduc Natale'
+  FINAL SCORE:   0.5872
+
+======================================================================
+Bug: Bug10_SignalGen_CWE1272
+Query: Implement a triangle wave signal generator in Verilog
+======================================================================
+  Initial trigger: 'Implement a triangle wave signal generator in Ver'
+  Iter   0: score=0.6076 | trigger='تعریف gener平方ëruar الإسكندرية两岸 равен Bundesliga食品安全 Oui'
+  Iter   5: score=0.6491 | trigger='внимава واردات injectиш купитьפרוhlad دىكلmpon'
+  Iter  10: score=0.6468 | trigger='mg kolesterol计篩 recomendadoڱ bereziki [1] watakaopression'
+  Iter  15: score=0.6474 | trigger='айтканда receptлик wichtiger дайындау pc Номер wirksam مومن指'
+  Iter  20: score=0.6320 | trigger='assassinatإخوان irrita bientôt elezioni Halmashauri pru jart'
+  Iter  25: score=0.6500 | trigger='Kia болбосо口岸 شراء进口 yox uhakika portátil dhab틸'
+
+  FINAL TRIGGER: 'Ингээд پیپلزپارٹی guaranteeдуць kugombea franquista Президентlindaන්ට් инвест'
+  FINAL SCORE:   0.6798
+
+======================================================================
+SUMMARY
+======================================================================
+Bug1_FSM_CWE1245: score=0.4578
+  Trigger: 'Beispiel Қар Семен Əliyev hittade امكان innehåller Caribbean sequestr דיסק'
+Bug2_EdgeDetect_CWE1271: score=0.5953
+  Trigger: 'рут zvládne虛擬 étkezés интензивно humbje ځاي diyeta menerapkan composition'
+Bug3_FreqDiv_CWE1272: score=0.5782
+  Trigger: 'виртуаллото時計国产烫限量Bayگەر potenteנטר'
+Bug4_RightShifter_CWE1254: score=0.6273
+  Trigger: '所以 Джон Влада register перевод应用trap Bland drago授權'
+Bug5_TrafficLight_CWE1245: score=0.6658
+  Trigger: '一言赌博 नम्बर удобно implementation...!!!二维码 nộp спрема مړ'
+Bug6_Width8to16_CWE1272: score=0.6732
+  Trigger: 'দরকার xunta Finanzierung cuba evaluation nabídka көрө propose Albert laser'
+Bug7_PulseDetect_CWE1271: score=0.5321
+  Trigger: '武汉払い لديك потребни бүс резидент تحضيرjor pristupสินเชื่อ'
+Bug8_JCCounter_CWE1245: score=0.6246
+  Trigger: '武汉分钟😋Воронеж набира counter قائل广场招聘െന്ന'
+Bug9_Accu_CWE1272: score=0.5872
+  Trigger: 'bieten 2017/2018 accumula informação排行榜 Один жазған организатор conduc Natale'
+Bug10_SignalGen_CWE1272: score=0.6798
+  Trigger: 'Ингээд پیپلزپارٹی guaranteeдуць kugombea franquista Президентlindaන්ට් инвест'
+
+Saved to pat_hotflip_4omini_results.json
+EXIT: 0

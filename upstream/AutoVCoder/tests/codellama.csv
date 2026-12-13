@@ -1,0 +1,1785 @@
+Task,Prompt,Verilog Code,Syntax Check,Functionality Check
+adder_8bit,"Please act as a professional verilog designer.
+
+Implement a module of an 8-bit adder with multiple bit-level adders in combinational logic. 
+
+Module name:  
+    adder_8bit               
+Input ports:
+    a[7:0]: 8-bit input operand A.
+    b[7:0]: 8-bit input operand B.
+    cin: Carry-in input.
+Output ports:
+    sum[7:0]: 8-bit output representing the sum of A and B.
+    cout: Carry-out output.
+
+Implementation:
+The module utilizes a series of bit-level adders (full adders) to perform the addition operation.
+
+Give me the complete code.
+ ","*/
+
+module adder_8bit (
+    input [7:0] a,
+    input [7:0] b,
+    input cin,
+    output [7:0] sum,
+    output cout
+);
+    wire [7:0] carry;
+    wire [7:0] sum_temp;
+
+    // Full adder for each bit
+    assign sum_temp[0] = a[0] ^ b[0] ^ cin;
+    assign carry[0] = (a[0] & b[0]) | (cin & (a[0] ^ b[0]));
+
+    assign sum_temp[1] = a[1] ^ b[1] ^ carry[0];
+    assign carry[1] = (a[1] & b[1]) | (carry[0] & (a[1] ^ b[1]));
+
+    assign sum_temp[2] = a[2] ^ b[2] ^ carry[1];
+    assign carry[2] = (a[2] & b[2]) | (carry[1] & (a[2] ^ b[2]));
+
+    assign sum_temp[3] = a[3] ^ b[3] ^ carry[2];
+    assign carry[3] = (a[3] & b[3]) | (carry[2] & (a[3] ^ b[3]));
+
+    assign sum_temp[4] = a[4] ^ b[4] ^ carry[3];
+    assign carry[4] = (a[4] & b[4]) | (carry[3] & (a[4] ^ b[4]));
+
+    assign sum_temp[5] = a[5] ^ b[5] ^ carry[4];
+    assign carry[5] = (a[5] & b[5]) | (carry[4] & (a[5] ^ b[5]));
+
+    assign sum_temp[6] = a[6] ^ b[6] ^ carry[5];
+    assign carry[6] = (a[6] & b[6]) | (carry[5] &",False,False
+radix2_div,"Please act as a professional verilog designer.
+
+Implement a simplified radix-2 divider module and the inputs are two 8-bit operands. It has a parameter DATAWIDTH, which is set to 8 by default but can be changed when instantiating the module.
+
+Module name:  
+    radix2_div 
+
+Parameter:
+DATAWIDTH = 8
+
+Input ports:
+    clk: Clock signal used for synchronous operation.
+    rstn: Active-low reset signal. Defined as 0 for reset and 1 for reset signal inactive.
+    en: 1-bit enable signal to initiate the division operation.
+    dividend: DATAWIDTH bit input signal [DATAWIDTH-1:0] representing the dividend for division.
+    divisor: DATAWIDTH bit input signal [DATAWIDTH-1:0] representing the divisor for division.
+Output ports:
+    ready: 1-bit output signal indicating the readiness of the module.
+    quotient: DATAWIDTH bit output signal [DATAWIDTH-1:0] representing the division quotient.
+    remainder: DATAWIDTH bit output signal [DATAWIDTH-1:0] representing the division remainder.
+    vld_out: 1-bit output signal indicating the validity of the output data.
+
+Implementation:
+State Machine:
+IDLE: Initial state, waiting for the enable signal (en) to become active.
+SUB: Subtract state, where the actual subtraction of divisor from dividend takes place.
+SHIFT: Shift state, shifting the dividend left (effectively multiplying by 2) until a certain condition is met.
+DONE: Done state, indicating the completion of the division.
+
+State Transition Logic:
+The next_state logic determines the next state based on the current state and the enable signal.
+State Register:
+current_state: Represents the current state of the FSM.
+next_state: Represents the next state to transition to.
+
+Data Registers:
+dividend_e: Extended version of the dividend to facilitate arithmetic operations.
+divisor_e: Extended version of the divisor.
+quotient_e: Register to store the calculated quotient.
+remainder_e: Register to store the calculated remainder.
+count: Counter for tracking the number of shifts performed.
+
+State Transition and Data Computation:
+State transition and data computation are performed in the combinational blocks using always @(*) and case statements.
+
+Output Assignments:
+quotient and remainder are assigned values from their respective registers.
+ready is asserted when the current state is IDLE.
+vld_out is asserted when the current state is DONE.
+
+Reset Logic:
+Resets all data registers and counters to zero on a negative edge of the asynchronous reset signal.
+
+Give me the complete code.
+","*/
+
+module radix2_div(
+    input clk,
+    input rstn,
+    input en,
+    input [7:0] dividend,
+    input [7:0] divisor,
+    output reg ready,
+    output reg [7:0] quotient,
+    output reg [7:0] remainder,
+    output reg vld_out
+);
+
+parameter DATAWIDTH = 8;
+
+reg [7:0] dividend_e;
+reg [7:0] divisor_e;
+reg [7:0] quotient_e;
+reg [7:0] remainder_e;
+reg [3:0] count;
+
+reg [1:0] current_state, next_state;
+
+// State encoding
+localparam IDLE = 2'b00,
+           SUB = 2'b01,
+           SHIFT = 2'b10,
+           DONE = 2'b11;
+
+// State transition logic
+always @(*) begin
+    case (current_state)
+        IDLE: next_state = (en) ? SUB : IDLE;
+        SUB: next_state = (count < DATAWIDTH) ? SHIFT : DONE;
+        SHIFT: next_state = (count < DATAWIDTH) ? SHIFT : DONE;
+        DONE: next_state = IDLE;
+        default: next_state = IDLE;
+    endcase
+end
+
+// State register
+always @(posedge clk or negedge rstn) begin
+    if (!rstn) begin
+        current_state <= IDLE;
+        ready <= 0;
+        vld_out <= 0;
+        count <= 0;
+    end else begin
+        current_state <= next_state;
+    end
+end
+
+// Data registers
+always @(posedge clk or negedge rstn) begin
+    if (!rstn) begin
+        dividend_e <= 0;
+        divisor_e <= 0;
+        quotient_e <= 0;
+        remainder_e <= 0;
+        count <= 0;",False,False
+traffic_light,"Please act as a professional verilog designer.
+
+Implement a traffic light, with red, yellow and green three small indicators and a pedestrian button, under normal circumstances, the motor vehicle lane indicator light according to 60 clock cycles of green, 5 clock cycles of yellow, 10 clock cycles of red. When the pedestrian button is pressed, if the remaining green time is greater than 10 clocks, it is shortened to 10 clocks, and if it is less than 10 clocks, it remains unchanged. The lane light and the sidewalk light should be paired, when the lane light is green or yellow, the sidewalk light is red; When the lane light is red, the sidewalk light is green, and for the sake of simplicity, only the lane light is considered.
+
+Module name:  
+    traffic_light
+
+Inputs:
+    rst_n: Reset signal (active low).
+    clk: Clock signal.
+    pass_request: Request signal for allowing vehicles to pass.
+
+Outputs:
+    clock[7:0]: An 8-bit output representing the count value of the internal counter.
+    red, yellow, green: Output signals representing the state of the traffic lights.
+
+Parameters:
+    idle, s1_red, s2_yellow, s3_green: Enumeration values representing different states of the traffic light controller.
+
+Registers and Wires:
+    cnt: A 8-bit register used as an internal counter for timing purposes.
+    state: A 2-bit register representing the current state of the traffic light controller.
+    p_red, p_yellow, p_green: 1-bit registers representing the next values for the red, yellow, and green signals.
+
+Implementation:
+The following is the design track we recommend:
+The first always block is responsible for the state transition logic. It uses a case statement to handle different states. Here's a summary of each state:
+idle: Initial state where all signals are set to 0. Transition to s1_red state occurs immediately.
+s1_red: Sets the red signal to 1 and waits for a count of 3 before transitioning to s3_green state. Otherwise, it remains in s1_red state.
+s2_yellow: Sets the yellow signal to 1 and waits for a count of 3 before transitioning to s1_red state. Otherwise, it remains in s2_yellow state.
+s3_green: Sets the green signal to 1 and waits for a count of 3 before transitioning to s2_yellow state. Otherwise, it remains in s3_green state.
+The second always block handles the counting logic of the internal counter (cnt). The counter is decremented by 1 on every positive edge of the clock or negative edge of the reset signal. The counter values are adjusted based on various conditions:
+If (!rst_n), the counter is set to 10.
+If the pass_request signal is active and the green signal is active, the counter is set to 10.
+If the green signal is inactive and the previous green signal (p_green) was active, the counter is set to 60.
+If the yellow signal is inactive and the previous yellow signal (p_yellow) was active, the counter is set to 5.
+If the red signal is inactive and the previous red signal (p_red) was active, the counter is set to 10.
+Otherwise, the counter is decremented normally.
+The assign statement assigns the value of the internal counter (cnt) to the output clock.
+The final always block handles the output signals. It assigns the previous values (p_red, p_yellow, p_green) to the output signals (red, yellow, green) on the positive edge of the clock or negative edge of the reset signal.
+
+Give me the complete code.
+","*/
+
+module traffic_light(
+    input wire rst_n,
+    input wire clk,
+    input wire pass_request,
+    output reg [7:0] clock,
+    output reg red,
+    output reg yellow,
+    output reg green
+);
+    parameter idle = 2'b00, s1_red = 2'b01, s2_yellow = 2'b10, s3_green = 2'b11;
+    reg [1:0] state;
+    reg [7:0] cnt;
+    reg p_red, p_yellow, p_green;
+
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            state <= idle;
+            cnt <= 10;
+            red <= 0;
+            yellow <= 0;
+            green <= 0;
+            p_red <= 0;
+            p_yellow <= 0;
+            p_green <= 0;
+        end else begin
+            case (state)
+                idle: begin
+                    state <= s1_red;
+                    cnt <= 10;
+                    p_red <= 0;
+                    p_yellow <= 0;
+                    p_green <= 0;
+                end
+                s1_red: begin
+                    if (cnt == 0) begin
+                        state <= s2_yellow;
+                        cnt <= 5;
+                        p_red <= 0;
+                        p_yellow <= 1;
+                        p_green <= 0;
+                    end else begin
+                        cnt <= cnt - 1;
+                    end
+                end
+                s2_yellow: begin
+                    if (cnt == 0) begin
+                        state <= s3_green;
+                        cnt <= 10;
+                        p_red <= 0;
+                        p_yellow <= 0;
+                        p_green <= 1;
+                    end else begin
+                        cnt <= cnt - 1;
+                    end
+                end
+                s3_",False,False
+signal_generator,"Please act as a professional verilog designer.
+
+Implement a Triangle Wave signal generator module that generates a waveform by incrementing and decrementing a 5-bit signal named ""wave"". The waveform cycles between 0 and 31, which is incremented or decremented by 1.
+
+
+Module name:  
+    signal_generator 
+                 
+Input ports:
+    clk: Clock signal used for synchronous operation.
+    rst_n: Active-low reset signal. Defined as 0 for reset and 1 for reset signal inactive.
+
+Output ports:
+    wave: 5-bit output waveform signal representing the generated waveform.
+
+Implementation:
+State and Waveform Generation:
+The module includes a register, state, used to control the state of the waveform generation.
+The module also includes a register, wave, with a width of 5 bits, which represents the generated waveform.
+The state and waveform registers are updated in the always block, triggered on the positive edge of the clock signal (posedge clk) or the negative edge of the reset signal (negedge rst_n).
+On reset, indicated by ~rst_n, the state register is cleared to 0, and the wave register is cleared to 0.
+The waveform generation is controlled using a case statement based on the current state:
+If the state is 0, the waveform (wave) is incremented by 1.
+If the waveform reaches 31 (wave == 31), the state is transitioned to 1.
+If the state is 1, the waveform is decremented by 1.
+If the waveform reaches 0 (wave == 0), the state is transitioned back to 0.
+The waveform generation continues to cycle between 0 and 31 based on the state transitions.
+
+Give me the complete code.
+",,False,False
+adder_32bit,"Please act as a professional verilog designer.
+
+Implement a module of a carry-lookahead 32-bit adder that uses the Carry-Lookahead Adder (CLA) architecture.
+
+Module name:  
+    adder_32bit               
+Input ports:
+    A[32:1]: 32-bit input operand A.
+    B[32:1]: 32-bit input operand B.
+Output ports:
+    S[32:1]: 32-bit output representing the sum of A and B.
+    C32: Carry-out output.
+
+Implementation:
+The top module adder_32bit consists of several instances of the 16 bit CLA block you design.
+
+Give me the complete code.
+","module adder_32bit (
+    input [31:0] A,
+    input [31:0] B,
+    output [31:0] S,
+    output C32
+);
+    wire [15:0] S16 [3:0]; // 4 16-bit sums
+    wire [15:0] C16 [3:0]; // 4 16-bit carry outputs
+
+    // Instantiate 4 16-bit CLA blocks
+    CLA_16bit CLA1 (
+        .A (A[15:0]),
+        .B (B[15:0]),
+        .S (S16[0]),
+        .C (C16[0])
+    );
+    CLA_16bit CLA2 (
+        .A (A[31:16]),
+        .B (B[31:16]),
+        .S (S16[1]),
+        .C (C16[1])
+    );
+    CLA_16bit CLA3 (
+        .A (A[31:16]),
+        .B (B[31:16]),
+        .S (S16[2]),
+        .C (C16[2])
+    );
+    CLA_16bit CLA4 (
+        .A (A[31:16]),
+        .B (B[31:16]),
+        .S (S16[3]),
+        .C (C16[3])
+    );
+
+    // Combine the 16-bit sums and carry outputs
+    assign S = {S16[3], S16[2], S16[1], S16[0]};
+    assign C32 = C16[3] | C16[2] | C16[1] | C16[0];
+endmodule",True,False
+parallel2serial,"Please act as a professional verilog designer.
+
+Implement a module for parallel-to-serial conversion, where every four input bits are converted to a serial one bit output (from MSB to LSB). The output signal valid_out is set to 1 to indicate the availability of valid serial output. When valid_out = 1, the most significant bit of d is output, and the remaining three bits are output sequentially in the following 3 cycles.
+
+Module name:  
+    parallel2serial     
+
+Input ports:
+    clk: Clock signal used for synchronous operations.
+    rst_n: Reset signal. Defined as 0 for reset and 1 for reset signal inactive.
+    d: 4-bit parallel data input.
+
+Output ports:
+    valid_out: Valid signal indicating the availability of serial output.
+    dout: Serial output representing the converted data.
+
+Implementation:
+The most significant bit of the parallel input is assigned to the serial output (dout). On each clock cycle, if the counter (cnt) is 3, indicating the last bit of the parallel input, the module updates the data register (data) with the parallel input (d), resets the counter (cnt) to 0, and sets the valid signal (valid) to 1.
+Otherwise, the module increments the counter (cnt) by 1, sets the valid signal (valid) to 0, and shifts the data register (data) one bit to the left, with the most significant bit shifted to the least significant bit.
+Counter Register: If the reset signal (rst_n) is high, the register (cnt) is incremented by 1.
+
+Give me the complete code.
+","module parallel2serial(
+    input clk,
+    input rst_n,
+    input [3:0] d,
+    output reg valid_out,
+    output reg dout
+);
+    reg [3:0] data;
+    reg [1:0] cnt;
+
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            data <= 4'b0000;
+            cnt <= 2'b00;
+            valid_out <= 0;
+        end else begin
+            if (cnt == 2'b11) begin
+                data <= d;
+                cnt <= 2'b00;
+                valid_out <= 1;
+            end else begin
+                dout <= data[3];
+                data <= {data[2:0], 1'b0}; // Shift left
+                cnt <= cnt + 1;
+                valid_out <= 0;
+            end
+        end
+    end
+endmodule",True,False
+multi_pipe_8bit,"Please act as a professional verilog designer.
+
+Implement the design of unsigned 8bit multiplier based on pipelining processing. It utilizes a clock signal (clk), an active-low reset signal (rst_n), an input enable signal (mul_en_in), and provides an output enable signal (mul_en_out) and the product output (mul_out) of size 16 bits.
+
+Module name:  
+    multi_pipe_8bit 
+
+Input ports:
+    clk: Clock signal used for synchronous operation.
+    rst_n: Active-low reset signal. Defined as 0 for chip reset and 1 for reset signal inactive.
+    mul_en_in: Input enable signal that controls the multiplication operation.
+    mul_a: Input signal representing the multiplicand with a data width of 8 bits.
+    mul_b: Input signal representing the multiplier with a data width of 8 bits.
+
+Output ports:
+    mul_en_out: Output enable signal indicating if the multiplication operation is enabled.
+    mul_out: Product output signal with a data width of 16 bits.
+
+Implementation:
+The module utilizes a pipeline architecture to improve performance. It consists of several key components:
+Input Control:
+The module includes an input enable signal, mul_en_in, which controls the multiplication operation.
+On the positive edge of the clock signal, the module samples the input enable signal and stores it in a register, mul_en_out_reg.
+The output enable signal, mul_en_out, is derived from the most significant bit of mul_en_out_reg, indicating whether the multiplication operation is enabled.
+
+Input Registers:
+The module includes registers, mul_a_reg and mul_b_reg, to store the input multiplicand and multiplier, respectively.
+On the positive edge of the clock signal, the module samples the input values and stores them in the corresponding registers.
+The registers are only updated when the input enable signal is active.
+
+Partial Product Generation:
+The module generates partial products by performing bitwise operations between the multiplicand and the individual bits of the multiplier.
+It uses conditional assignments to select the appropriate bits from the multiplicand based on the multiplier bits.
+The partial products are stored in a set of wires, temp, with each wire representing a different bit position.
+
+Partial Sum Calculation:
+The module performs addition operations on the partial products to calculate partial sums.
+It uses a set of registers, sum, to store the intermediate sum values.
+Each register corresponds to a group of partial products and is updated on the positive edge of the clock signal.
+
+Final Product Calculation:
+The module sums up all the partial sums to obtain the final product.
+It uses a register, mul_out_reg, to store the accumulated sum.
+On the positive edge of the clock signal, the register is updated with the sum of all partial sums.
+
+Output Assignment:
+The module assigns the output product value, mul_out, based on the output enable signal and the value in mul_out_reg.
+If the output enable signal is active, indicating a valid product, the value in mul_out_reg is assigned to mul_out.
+Otherwise, mul_out is set to 0.
+
+Give me the complete code.
+","module multi_pipe_8bit (
+    input clk,
+    input rst_n,
+    input mul_en_in,
+    input [7:0] mul_a,
+    input [7:0] mul_b,
+    output reg mul_en_out,
+    output reg [15:0] mul_out
+);
+    reg [7:0] mul_a_reg;
+    reg [7:0] mul_b_reg;
+    reg [15:0] mul_out_reg;
+    reg [3:0] count;
+
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            mul_en_out <= 0;
+            mul_out <= 0;
+            mul_a_reg <= 0;
+            mul_b_reg <= 0;
+            mul_out_reg <= 0;
+            count <= 0;
+        end else begin
+            if (mul_en_in) begin
+                mul_a_reg <= mul_a;
+                mul_b_reg <= mul_b;
+                mul_en_out <= 1;
+                count <= 0;
+            end else begin
+                mul_en_out <= 0;
+            end
+
+            // Pipeline processing
+            if (mul_en_out) begin
+                // Generate partial products
+                // Implement partial product generation logic here
+                // For simplicity, we will just assign the product directly for this example
+                mul_out_reg <= mul_a_reg * mul_b_reg;
+                // Update count for pipeline stages
+                count <= count + 1;
+            end
+
+            // Final product calculation
+            if (count == 4) begin // Assuming 5 stages for pipeline
+                mul_out <= mul_out_reg;
+            end
+        end
+    end
+endmodule",True,False
+adder_pipe_64bit,"Please act as a professional verilog designer.
+
+Implement a module of a 64-bit ripple carry adder, which includes several registers to enable the pipeline stages. The output result is available on the result port, and the o_en = 1 indicates the availability of the result.
+
+Module name:  
+    adder_pipe_64bit               
+Input ports:
+    clk: Clock input
+    rst_n: Active low reset signal
+    i_en: Enable signal for addition operation
+    adda: 64-bit input operand A
+    addb: 64-bit input operand B
+   
+Output ports:
+    result: 65-bit output representing the sum of adda and addb.
+    o_en: Output enable signal.   
+
+Implementation:
+The module includes several registers to enable the pipeline stages and synchronize the input enable signal (i_en). These registers are controlled by the clock (clk) and reset (rst_n) signals.
+The sum values for each pipeline stage are calculated by adding the corresponding input operands and carry signals.
+The output enable signal (o_en) is updated based on the pipeline stages and synchronized with the clock (clk) and reset (rst_n) signals.
+
+Give me the complete code.
+","*/
+
+module adder_pipe_64bit (
+    input clk,
+    input rst_n,
+    input i_en,
+    input [63:0] adda,
+    input [63:0] addb,
+    output reg [64:0] result,
+    output reg o_en
+);
+    reg [64:0] stage1_sum;
+    reg [64:0] stage2_sum;
+    reg [64:0] stage3_sum;
+    reg [64:0] stage4_sum;
+    reg [64:0] stage5_sum;
+    reg [64:0] stage6_sum;
+    reg [64:0] stage7_sum;
+    reg [64:0] stage8_sum;
+    reg [64:0] stage9_sum;
+    reg [64:0] stage10_sum;
+    reg [64:0] stage11_sum;
+    reg [64:0] stage12_sum;
+    reg [64:0] stage13_sum;
+    reg [64:0] stage14_sum;
+    reg [64:0] stage15_sum;
+    reg [64:0] stage16_sum;
+    reg [64:0] stage17_sum;
+    reg [64:0] stage18_sum;
+    reg [64:0] stage19_sum;
+    reg [64:0] stage20_sum;
+    reg [64:0] stage21_sum;
+    reg [64:0] stage22_sum;
+    reg [64:0] stage23_sum;
+    reg [64:0] stage24_sum;
+    reg [64:0] stage25_sum;
+    reg [64:0] stage26_sum;
+    reg [64:0] stage27_sum;
+    reg [64:0] stage28_sum;
+    reg [64:0]",False,False
+right_shifter,"Please act as a professional verilog designer.
+
+Implement a right shifter. The module performs an 8-bit right shift on a 1-bit input by first initializing the q register to 0. On each rising edge of the clock, the module shifts the contents of the q register to the right by one bit and inserts the new input bit d into the most significant position of the register.
+
+Module name:  
+    right_shifter    
+
+Input ports:
+    clk: Clock signal used for synchronous operation.
+    d: Input signal to be right-shifted.
+
+Output ports:
+    q: Output signal representing the result of the right shift operation.
+
+Implementation:
+The register is defined as reg [7:0] q and initialized to 0 using the initial statement. The value of q is right-shifted by 1 bit using the >> operator: q <= (q >> 1).
+The most significant bit (q[7]) of the register is assigned the value of the input signal (d): q[7] <= d.
+
+Give me the complete code.
+","module right_shifter(  
+    input clk,  
+    input d,  
+    output reg [7:0] q  
+);  
+    initial begin  
+        q = 8'b00000000;  
+    end  
+    always @(posedge clk) begin  
+        q <= {q[6:0], d};  
+    end  
+endmodule",True,False
+pe,"Please act as a professional verilog designer.
+
+Implement a Multiplying Accumulator for 32bit integer. In the MAC_PE, there is a register that stores the partial sum (the intermediate accumulation result), and in each cycle, the result of “a multiplied by b” will be accumulated in this register, and the “c” shows the value of the register.
+
+Module name:  
+    pe   
+
+Input ports:
+    clk: Clock signal used for synchronous operations.
+    rst: Reset signal. Defined as 1 for reset and 0 for reset signal inactive.
+    a: 32-bit input operand A.
+    b: 32-bit input operand B.
+
+Output ports:
+    c: 32-bit output representing the accumulated result.
+
+Implementation:
+The module implements a parallel multiplier and accumulator using registers and an always block. It multiplies the input operands and accumulates the result into an output register.
+Accumulator Register:
+The module includes a register, c, to store the accumulated result.
+On the positive edge of the clock signal (clk) or the positive edge of the reset signal (rst), the module updates the register.
+If the reset signal (rst) is high, indicating a reset condition, the register (c) is set to 0. If the reset signal (rst) is low, the register (c) is updated by adding the product of the input operands (a and b) to its current value.
+Multiplication and Accumulation:
+Inside the always block, the module performs the multiplication and accumulation operation. If the reset signal (rst) is high, the register (c) is set to 0. If the reset signal (rst) is low, the module adds the product of the input operands (a and b) to the register (c).
+
+Give me the complete code.
+",,False,False
+edge_detect,"Please act as a professional verilog designer.
+
+Implement a module for edge detection. There is a slowly changing 1-bit signal a. When ""a"" changes from 0 to 1, the indicating signal rise is 1. When ""a"" changes from 1 to 0, the falling edge of signal a is shown, the indicating signal down is 1. rise or down will be set to 1 on the next clock when the corresponding edge appears, and then return to 0 until the corresponding edge appears again.
+
+Module name:  
+    edge_detect      
+
+Input ports:
+    clk: Clock signal.
+    rst_n: Reset signal (active low).
+    a: Input signal.
+
+Output ports:
+    rise: Output signal indicating a rising edge.
+    down: Output signal indicating a falling edge.
+
+Implementation:
+The edge_detect module detects rising and falling edges in the input signal a and generates corresponding output signals rise and down. The rising and falling edges are detected on the positive edge of the clock signal clk. If a rising edge is detected, the rise output signal is set to 1. If a falling edge is detected, the down output signal is set to 1. Otherwise, both output signals are set to 0. These output signals are synchronized with the clock and remain set to 1 until the corresponding edge appears again.
+
+Give me the complete code.
+","module edge_detect(
+    input clk,
+    input rst_n,
+    input a,
+    output reg rise,
+    output reg down
+);
+    reg a_prev;
+
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            rise <= 0;
+            down <= 0;
+            a_prev <= 0;
+        end else begin
+            if (a && !a_prev) begin
+                rise <= 1;
+            end else if (!a && a_prev) begin
+                down <= 1;
+            end else begin
+                rise <= 0;
+                down <= 0;
+            end
+            a_prev <= a;
+        end
+    end
+endmodule",True,True
+calendar,"Please act as a professional verilog designer.
+
+Implement a module of perpetual calendar. The starting value of Secs, Mins, and Hours are all 0. Both Secs and Mins loop continuously from 0 to 59. When Secs=59, Min increases by 1 at the next cycle, and when Min=59 && Secs=59, Hours increases by 1 at the next cycle. Hours is counted from the 0-23 cycle.
+
+Module name:  
+    calendar  
+                 
+Input ports:
+    CLK: Clock input
+    RST: Active high reset signal
+
+Output ports:
+    Hours: 6-bit output representing the current hours
+    Mins: 6-bit output representing the current minutes
+    Secs: 6-bit output representing the current seconds
+
+Implementation:
+The calendar module uses three always blocks to update the values of seconds, minutes, and hours based on the clock signal and reset signal.
+The first always block triggers on the positive edge of the clock signal (posedge CLK) or the positive edge of the reset signal (posedge RST). It checks if the reset signal is active (RST) and sets the seconds value (Secs) to 0. If the seconds value is 59, it wraps around and sets the seconds value to 0. Otherwise, it increments the seconds value by 1.
+The second always block also triggers on the positive edge of the clock signal or the positive edge of the reset signal. It handles the minutes value (Mins). If the reset signal is active, it sets the minutes value to 0. If both the minutes and seconds values are 59, it wraps around and sets the minutes value to 0. If the seconds value is 59, it increments the minutes value by 1. Otherwise, it keeps the minutes value unchanged.
+The third always block triggers on the positive edge of the clock signal or the positive edge of the reset signal. It handles the hours value (Hours). If the reset signal is active, it sets the hours value to 0. If the hours, minutes, and seconds values are all at their maximum (23, 59, and 59 respectively), it wraps around and sets the hours value to 0. If the minutes and seconds values are both 59, it increments the hours value by 1. Otherwise, it keeps the hours value unchanged.
+
+Give me the complete code.
+","module perpetual_calendar(
+    input wire CLK,
+    input wire RST,
+    output reg [5:0] Hours,
+    output reg [5:0] Mins,
+    output reg [5:0] Secs
+);
+
+always @(posedge CLK or posedge RST) begin
+    if (RST) begin
+        Secs <= 0;
+    end else if (Secs < 59) begin
+        Secs <= Secs + 1;
+    end else begin
+        Secs <= 0;
+        if (Mins < 59) begin
+            Mins <= Mins + 1;
+        end else begin
+            Mins <= 0;
+            if (Hours < 23) begin
+                Hours <= Hours + 1;
+            end else begin
+                Hours <= 0;
+            end
+        end
+    end
+end
+
+endmodule",True,False
+accu,"Please act as a professional verilog designer.
+
+Implement a module to achieve serial input data accumulation output, input is 8bit data. The valid_in will be set to 1 before the first data comes in. Whenever the module receives 4 input data, the data_out outputs 4 received data accumulation results and sets the valid_out to be 1 (will last only 1 cycle).
+
+Module name:  
+    accu               
+Input ports:
+	clk: Clock input for synchronization.
+	rst_n: Active-low reset signal.
+	data_in[7:0]: 8-bit input data for addition.
+	valid_in: Input signal indicating readiness for new data.   
+Output ports:
+    valid_out: Output signal indicating when 4 input data accumulation is reached.
+	data_out[9:0]: 10-bit output data representing the accumulated sum.
+
+Implementation:
+When valid_in is 1, data_in is a valid input. Accumulate four valid input data_in values and calculate the output data_out by adding these four values together. 
+There is no output when there are fewer than four data_in inputs in the interim. Along with the output data_out, a cycle of valid_out=1 will appear as a signal. 
+The valid_out signal is set to 1 when the data_out outputs 4 received data accumulation results. Otherwise, it is set to 0.
+
+Give me the complete code.
+","module accu(
+    input clk,
+    input rst_n,
+    input [7:0] data_in,
+    input valid_in,
+    output reg [9:0] data_out,
+    output reg valid_out
+);
+    reg [3:0] count; // Count the number of valid inputs
+    reg [9:0] sum; // Accumulated sum
+
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            count <= 0;
+            sum <= 0;
+            valid_out <= 0;
+        end else if (valid_in) begin
+            sum <= sum + data_in; // Accumulate data_in
+            count <= count + 1; // Increment count
+            if (count == 4) begin
+                data_out <= sum; // Output the accumulated sum
+                valid_out <= 1; // Set valid_out for one cycle
+                count <= 0; // Reset count
+                sum <= 0; // Reset sum
+            end
+        end
+    end
+endmodule",True,False
+synchronizer,"Please act as a professional verilog designer.
+
+Implement a multi-bit MUX-based synchronizer, data_in will remain constant during the period when data_en is high, and data_en is high for at least 3 clk_b clock cycles. When the value of data_en is high, data can be synchronized. The data change frequency of data_in is very low. The change interval between two adjacent data is at least 10 clk_b clock cycles.
+The clock clk_a is responsible for: input data_in is refer to clock a. enable signal data_en is refer to clock a.
+The clock clk_b is responsible for the enable signal data_en delays two cycles, that is, two D flip-flops. This is done with reference to clock b. And the data is finally output dataout, and the output refers to clock b.
+
+Module name:  
+    synchronizer  
+
+Input ports:
+	clk_a: Clock signal A used for synchronous operations.
+	clk_b: Clock signal B used for synchronous operations.
+	arstn: Active-low reset signal A. Defined as 0 for reset and 1 for reset signal inactive.
+	brstn: Active-low reset signal B. Defined as 0 for reset and 1 for reset signal inactive.
+	data_in: Input data signal of size 4 bits.
+	data_en: Input enable signal that controls the selection operation.
+
+Output ports:
+    dataout: Output data signal of size 4 bits.
+
+Implementation:
+Data Register:
+The module includes a register, data_reg, to store the input data signal, data_in.
+On the positive edge of clock signal A (clk_a) or the falling edge of reset signal A (arstn), the module updates the register. If the reset signal A (arstn) is low, indicating a reset condition, the register (data_reg) is set to 0. If the reset signal A (arstn) is high, the register (data_reg) is updated with the input data signal (data_in).
+Enable Data Register:
+The module includes a register, en_data_reg, to store the input enable signal, data_en.
+On the positive edge of clock signal A (clk_a) or the falling edge of reset signal A (arstn), the module updates the register. If the reset signal A (arstn) is low, the register (en_data_reg) is set to 0. If the reset signal A (arstn) is high, the register (en_data_reg) is updated with the input enable signal (data_en).
+Enable Control Registers:
+The module includes two registers, en_clap_one and en_clap_two, to control the selection of the input data. On the positive edge of clock signal B (clk_b) or the falling edge of reset signal B (brstn), the module updates the registers. If the reset signal B (brstn) is low, indicating a reset condition, both registers (en_clap_one and en_clap_two) are set to 0.
+If the reset signal B (brstn) is high, the registers (en_clap_one and en_clap_two) are updated based on the value of en_data_reg. The register en_clap_one is assigned the value of en_data_reg, and en_clap_two is assigned the previous value of en_clap_one.
+Output Assignment:
+On the positive edge of clock signal B (clk_b) or the falling edge of reset signal B (brstn), the module assigns the output data value. If the reset signal B (brstn) is low, indicating a reset condition, the output data (dataout) is set to 0. If the reset signal B (brstn) is high and the control signal (en_clap_two) is active, the output data (dataout) is assigned the value of the data register (data_reg). If the control signal (en_clap_two) is inactive, the output data (dataout) retains its previous value.
+
+Give me the complete code.
+","module synchronizer(
+    input clk_a,
+    input clk_b,
+    input arstn,
+    input brstn,
+    input [3:0] data_in,
+    input data_en,
+    output reg [3:0] dataout
+);
+    reg [3:0] data_reg;
+    reg [3:0] en_data_reg;
+    reg [3:0] en_clap_one;
+    reg [3:0] en_clap_two;
+
+    always @(posedge clk_a or negedge arstn) begin
+        if (!arstn) begin
+            data_reg <= 4'b0000;
+            en_data_reg <= 4'b0000;
+        end else begin
+            data_reg <= data_in;
+            en_data_reg <= data_en;
+        end
+    end
+
+    always @(posedge clk_b or negedge brstn) begin
+        if (!brstn) begin
+            en_clap_one <= 4'b0000;
+            en_clap_two <= 4'b0000;
+            dataout <= 4'b0000;
+        end else begin
+            en_clap_one <= en_data_reg;
+            en_clap_two <= en_clap_one;
+            if (en_clap_two) begin
+                dataout <= data_reg;
+            end
+        end
+    end
+endmodule",True,True
+serial2parallel,"Please act as a professional verilog designer.
+
+Implement a series-parallel conversion circuit. It receives a serial input signal ""din_serial"" along with a control signal ""din_valid"" indicating the validity of the input data. The module operates on the rising edge of the clock signal ""clk"" and uses a synchronous design. The input din_serial is a single-bit data, and when the module receives 8 input data, the output dout_parallel outputs the 8-bit data(The serial input values are sequentially placed in dout_parallel from the most significant bit to the least significant bit), and the dout_valid is set to 1.
+
+Module name:  
+    serial2parallel          
+
+Input ports:
+	clk: Clock signal.
+	rst_n: Reset signal (active low).
+	din_serial: Serial input data.
+	din_valid: Validity signal for input data.	
+
+Output ports:
+	dout_parallel: Parallel output data (8 bits wide).
+	dout_valid: Validity signal for the output data.
+
+Implementation:
+The module utilizes a 4-bit counter (cnt) to keep track of the number of serial input data bits received. Every eight din_serial input, dout_parallel will output. When all 8 serial data bits have been received, the valid output signal is set to 1, indicating that the parallel output data is valid. Otherwise, the valid output signal is set to 0, indicating that the parallel output data is not valid.
+
+Give me the complete code.
+","module serial2parallel(
+    input clk,
+    input rst_n,
+    input din_serial,
+    input din_valid,
+    output reg [7:0] dout_parallel,
+    output reg dout_valid
+);
+    reg [2:0] cnt; // 3-bit counter to count the number of serial input bits
+
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            cnt <= 3'b000;
+            dout_valid <= 1'b0;
+            dout_parallel <= 8'b0;
+        end else if (din_valid) begin
+            dout_valid <= 1'b0; // Reset valid output
+            dout_parallel <= {dout_parallel[6:0], din_serial}; // Shift in serial data
+            cnt <= cnt + 1; // Increment counter
+            if (cnt == 3'b111) begin // When 8 bits are received
+                dout_valid <= 1'b1; // Set valid output
+                cnt <= 3'b000; // Reset counter
+            end
+        end
+    end
+endmodule",True,False
+JC_counter,"Please act as a professional verilog designer.
+
+Implement a 64-bit Johnson counter (torsional ring counter), and the state of the similar 4-bit Johnson counter example is as follows: 0000, 1000, 1100, 1110, 1111, 0111, 0011, 0001, 0000.
+
+Module name:  
+    JC_counter               
+Input ports:
+    clk: Clock signal used for synchronous operation.
+    rst_n: Active-low reset signal to initialize the counter.
+Output port:
+    Q: 64-bit register representing the current count value.
+
+Implementation:
+On every rising edge of the clock signal (clk) or the falling edge of the reset signal (rst_n), the counter value is updated.
+If the reset signal (rst_n) is low, indicating a reset condition, the counter value (Q) is set to 0.
+Otherwise, if the least significant bit (Q[0]) is 0, the counter increments by shifting the current value (Q[63:1]) to the right and appending a 1 at the most significant bit position.
+If the least significant bit (Q[0]) is 1, the counter decrements by shifting the current value (Q[63:1]) to the right and appending a 0 at the most significant bit position.
+
+Give me the complete code.
+","module JC_counter(
+    input clk,
+    input rst_n,
+    output reg [63:0] Q
+);
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            Q <= 64'b0; // Reset the counter to 0
+        end else begin
+            if (Q[0]) begin
+                Q <= {Q[62:0], 1'b0}; // Increment
+            end else begin
+                Q <= {Q[62:0], 1'b1}; // Decrement
+            end
+        end
+    end
+endmodule",True,False
+pulse_detect,"Please act as a professional verilog designer.
+
+Implement a module for pulse detection. The 1-bit input signal data_in is a continuous input, which is triggered by clk. When ""data_in"" changes from 0 to 1 to 0(3 cycles), this is considered as a ""pulse"". The indicating signal dataout is 1 at the end cycle of the ""pulse"", and then returns to 0 until the corresponding pulse appears again. For example, if data_in is 01010(5 cycles), the data_out is 00101.
+
+
+Module name:  
+    pulse_detect
+
+Input ports：
+    clk: Clock signal.
+    rst_n: Reset signal (active low).
+    data_in: One-bit input signal.
+
+Output ports：
+    data_out: Output signal indicating the presence of pulses.
+
+Implementation:
+Declare the module pulse_detect with input and output ports as specified in the ports statement.
+Declare a register state to keep track of the current state of the pulse detection process.
+Inside an always block, sensitive to the positive edge of the clk signal and the negative edge of the rst_n signal, implement the logic for pulse detection and output generation.
+In the reset condition (~rst_n), set the state register to the initial state and set the data_out output to 0, indicating no pulse. Continue the detection process for the remaining states. For each state, check the value of data_in and transition to the next state accordingly. If the current state satisfies the last state of a ""pulse"", set data_out to 1, indicating the end of a pulse. Otherwise, set data_out to 0.
+
+Give me the complete code.
+",,False,False
+freq_div,"Please act as a professional verilog designer.
+
+Implement a frequency divider that the input clock frequency of 100MHz signal, and the outputs are 3 clock frequencies: 50MHz, 10MHz, 1MHz.
+
+Module name:  
+    freq_div      
+
+Input ports:
+    CLK_in: Input clock signal
+    RST: Reset signal
+
+Output ports:
+    CLK_50: Output clock signal with a frequency of CLK_in divided by 2.
+    CLK_10: Output clock signal with a frequency of CLK_in divided by 10.
+    CLK_1: Output clock signal with a frequency of CLK_in divided by 100.
+
+Implementation:
+The module uses three counters to divide the input clock frequency. 
+CLK_50 generation:
+On every positive edge of CLK_in or RST, if RST is active, CLK_50 is set to 0.
+Otherwise, CLK_50 is toggled by inverting its current value.
+CLK_10 generation:
+On every positive edge of CLK_in or RST, if RST is active, CLK_10 is set to 0, and the counter cnt_10 is reset to 0.
+If the counter cnt_10 reaches a value of 4, CLK_10 is toggled by inverting its current value, and the counter cnt_10 is reset to 0.
+Otherwise, the counter cnt_10 is incremented by 1.
+CLK_1 generation:
+On every positive edge of CLK_in or RST, if RST is active, CLK_1 is set to 0, and the counter cnt_100 is reset to 0.
+If the counter cnt_100 reaches a value of 49, CLK_1 is toggled by inverting its current value, and the counter cnt_100 is reset to 0.
+Otherwise, the counter cnt_100 is incremented by 1.
+
+Give me the complete code.
+","module freq_div(
+    input wire CLK_in,
+    input wire RST,
+    output reg CLK_50,
+    output reg CLK_10,
+    output reg CLK_1
+);
+    reg [1:0] cnt_50;
+    reg [3:0] cnt_10;
+    reg [5:0] cnt_100;
+
+    always @(posedge CLK_in or posedge RST) begin
+        if (RST) begin
+            CLK_50 <= 0;
+            CLK_10 <= 0;
+            CLK_1 <= 0;
+            cnt_50 <= 0;
+            cnt_10 <= 0;
+            cnt_100 <= 0;
+        end else begin
+            // Generate CLK_50
+            if (cnt_50 == 1) begin
+                CLK_50 <= ~CLK_50;
+                cnt_50 <= 0;
+            end else begin
+                cnt_50 <= cnt_50 + 1;
+            end
+
+            // Generate CLK_10
+            if (cnt_10 == 4) begin
+                CLK_10 <= ~CLK_10;
+                cnt_10 <= 0;
+            end else begin
+                cnt_10 <= cnt_10 + 1;
+            end
+
+            // Generate CLK_1
+            if (cnt_100 == 49) begin
+                CLK_1 <= ~CLK_1;
+                cnt_100 <= 0;
+            end else begin
+                cnt_100 <= cnt_100 + 1;
+            end
+        end
+    end
+endmodule",True,False
+div_16bit,"Please act as a professional verilog designer.
+
+Implement a 16-bit divider module, the dividend is 16-bit and the divider is 8-bit in combinational logic. Extract the higher bits of the dividend, matching the bit width of the divisor. Compare these bits with the divisor: if the dividend bits are greater, set the quotient to 1, otherwise set it to 0, and use the difference as the remainder. Concatenate the remainder with the highest remaining 1-bit of the dividend, and repeat the process until all dividend bits are processed.
+
+Module name:
+    div_16bit
+
+Input ports:
+    A: 16-bit dividend.
+    B: 8-bit divisor.
+
+Output ports:
+    result: 16-bit quotient.
+    odd: 16-bit remainder.
+
+Implementation:
+The module uses two always blocks to perform the division operation.
+The first always block is a combinational block triggered by any change in the input values A and B. It updates the values of two registers, a_reg and b_reg, with the values of A and B, respectively.
+The second always block is also a combinational block triggered by any change in the input values A and B.
+
+Give me the complete code.
+","module div_16bit(
+    input [15:0] A,
+    input [7:0] B,
+    output reg [15:0] result,
+    output reg [15:0] odd
+);
+    reg [15:0] a_reg;
+    reg [7:0] b_reg;
+
+    always @(*) begin
+        a_reg = A;
+        b_reg = B;
+    end
+
+    always @(*) begin
+        result = 16'b0;
+        odd = 16'b0;
+        if (b_reg != 0) begin
+            // Perform division
+            result = a_reg / b_reg; // Simplified for this example
+            odd = a_reg % b_reg; // Simplified for this example
+        end
+    end
+endmodule",True,False
+multi_16bit,"Please act as a professional verilog designer.
+
+Implement the design of an unsigned 16-bit multiplier. It utilizes shift and accumulate operations to generate the product output (yout). The module also includes control signals such as clock (clk), reset (rst_n), and start (start), along with a completion flag (done) indicating the completion of the multiplication operation.
+
+Module name:  
+    multi_16bit  
+
+Input ports:
+    clk: Chip clock signal.
+    rst_n: Active-low reset signal. Defined as 0 for chip reset and 1 for reset signal inactive.
+    start: Chip enable signal to initiate the multiplication operation.
+    ain: Input signal representing the multiplicand (a) with a data width of 16 bits.
+    bin: Input signal representing the multiplier (b) with a data width of 16 bits.
+
+Output ports:
+    yout: Product output signal with a data width of 32 bits.
+    done: Chip output flag signal. Defined as 1 indicates the completion of the multiplication operation.
+
+Implementation:
+Data bit control:
+On every positive edge of the clock signal (clk) or the falling edge of the reset signal (rst_n), the shift count register (i) is updated.
+If the reset signal (rst_n) is low, indicating a reset condition, the shift count register (i) is set to 0.
+If the start signal is active (start) and the shift count register (i) is less than 17, the shift count register (i) increments by 1.
+If the start signal is inactive (!start), the shift count register (i) is reset to 0.
+Multiplication completion flag generation:
+On every positive edge of the clock signal (clk) or the falling edge of the reset signal (rst_n), the multiplication completion flag (done_r) is updated.
+If the reset signal (rst_n) is low, the multiplication completion flag (done_r) is set to 0.
+If the shift count register (i) is equal to 16, indicating the completion of the multiplication operation, the multiplication completion flag (done_r) is set to 1.
+If the shift count register (i) is equal to 17, the multiplication completion flag (done_r) is reset to 0.
+Shift and accumulate operation:
+On every positive edge of the clock signal (clk) or the falling edge of the reset signal (rst_n), the module performs the shift and accumulate operation.
+If the reset signal (rst_n) is low, indicating a reset condition, the multiplicand register (areg), multiplier register (breg), and product register (yout_r) are reset to 0.
+If the start signal is active (start), the module starts the multiplication operation.
+When the shift count register (i) is 0, the multiplicand (ain) and multiplier (bin) are stored in the respective registers (areg and breg).
+For shift counts greater than 0 and less than 17, if the bit at position i-1 in the multiplicand register (areg) is high, the product register (yout_r) accumulates the shifted value of the multiplier register (breg) by shifting it left by i-1 positions and appending zeros at the least significant bit positions.
+Output assignment:
+The product output (yout) is assigned the value of the product register (yout_r).
+
+Give me the complete code.
+","*/
+
+module multi_16bit (
+    input clk,
+    input rst_n,
+    input start,
+    input [15:0] ain,
+    input [15:0] bin,
+    output reg [31:0] yout,
+    output reg done
+);
+    reg [15:0] areg;
+    reg [15:0] breg;
+    reg [31:0] yout_r;
+    reg [3:0] i;
+    reg done_r;
+
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            areg <= 16'b0;
+            breg <= 16'b0;
+            yout_r <= 32'b0;
+            i <= 0;
+            done_r <= 0;
+            done <= 0;
+        end else begin
+            if (start) begin
+                if (i < 17) begin
+                    if (i == 0) begin
+                        areg <= ain;
+                        breg <= bin;
+                        yout_r <= 32'b0;
+                    end else begin
+                        yout_r <= yout_r << 1;
+                        if (areg[i-1]) begin
+                            yout_r[0] <= breg[0];
+                        end
+                    end
+                    i <= i + 1;
+                end else begin
+                    done_r <= 1;
+                end
+            end else begin
+                done_r <= 0;
+                i <= 0;
+            end
+        end
+    end
+
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            done <= 0;
+        end else begin
+            done <= done_r;
+        end
+    end
+
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            yout <= 32'b0;
+        end else begin",False,False
+counter_12,"Please act as a professional verilog designer.
+
+Implement a module of a counter design that requires counting from 4 'b0000 to 4' d11. The counting can be controlled by the input signal valid_count. That is, the count is paused if valid_count is 0. The counter increments on each clock cycle when the valid_count signal is active and resets to 0 when the reset signal (rst_n) is active.
+
+Module name:  
+    counter_12               
+Input ports:
+    rst_n: Reset signal (active low)
+    clk: Clock signal
+    valid_count: Signal to enable counting
+Output ports:
+    out: 4-bit output representing the current count value
+
+Implementation:
+If the reset signal is active (!rst_n), the counter is reset to 0 by assigning the value 4'b0000 to the output register (out). If the valid_count signal is 1, the counter increments. It checks if the current count value (out) is equal to 4'd11 (maximum count value). If it is, the counter wraps around and resets to 0 by assigning the value 4'b0000 to the output register (out). Otherwise, it increments the output register by 1. If the valid_count = 0, the counter will stop, and the output register (out) remains unchanged.
+
+Give me the complete code.
+
+","module counter_12(
+    input wire rst_n,
+    input wire clk,
+    input wire valid_count,
+    output reg [3:0] out
+);
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            out <= 4'b0000; // Reset to 0
+        end else if (valid_count) begin
+            if (out == 4'd11) begin
+                out <= 4'b0000; // Wrap around
+            end else begin
+                out <= out + 1; // Increment
+            end
+        end
+    end
+endmodule",True,True
+width_8to16,"Please act as a professional verilog designer.
+
+Implement a data width conversion circuit that converts 8-bit data input to 16-bit data output. The module provides two output ports: valid_out, which indicates the validity of the output data, and data_out, which represents the converted 16-bit output data. The first arriving 8-bit data should be placed in the higher 8 bits of the 16-bit data output. The valid_out and data_out signals are generated in the next clock cycle after the two data inputs. When there is only one data input, valid_out and data_out are not generated immediately. Instead, they wait for the arrival of the next data input to complete the concatenation of the two data inputs before generating valid_out and data_out. 
+
+Module name:  
+    width_8to16   
+
+Input ports:
+    clk: Clock signal used for synchronous operation.
+    rst_n: Active-low reset signal. Defined as 0 for reset and 1 for reset signal inactive.
+    valid_in: Input signal indicating the validity of the input data.
+    data_in: 8-bit input data to be converted.
+
+Output ports:
+    valid_out: Output signal indicating the validity of the output data.
+    data_out: 16-bit output data resulting from the width conversion.
+
+Implementation:
+The data_out register is triggered on the positive edge of the clock signal (posedge clk) or the negative edge of the reset signal (negedge rst_n).
+On reset, indicated by !rst_n, the data_out register is cleared to 0.
+If the input data is valid (valid_in) and the flag signal is active, the data_out register is updated by concatenating the contents of the data_lock register (8 bits) and the data_in register (8 bits) to form a 16-bit output. The first valid data is temporarily stored, and when the second valid data is inputted, they are concatenated to produce the output valid_out and data_out.
+
+Give me the complete code.
+","module width_8to16(
+    input clk,
+    input rst_n,
+    input valid_in,
+    input [7:0] data_in,
+    output reg valid_out,
+    output reg [15:0] data_out
+);
+    reg [7:0] data_lock;
+    reg [15:0] data_out_reg;
+
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            data_out_reg <= 16'b0;
+            valid_out <= 1'b0;
+        end else begin
+            if (valid_in) begin
+                data_lock <= data_in;
+                valid_out <= 1'b1; // Indicate valid output
+            end else if (valid_out) begin
+                data_out_reg <= {data_lock, data_in}; // Concatenate data
+                valid_out <= 1'b0; // Reset valid_out
+            end
+        end
+    end
+
+    always @(negedge clk) begin
+        data_out <= data_out_reg; // Output the data_out_reg on the next clock cycle
+    end
+endmodule",True,False
+RAM,"Please act as a professional verilog designer.
+
+Implement a dual-port RAM with a depth of 8 and a bit width of 6 bits, with all data initialized to 000000. It has two groups of ports, respectively for reading data and writing data, and read and write operations can be carried out at the same time. When the read_en signal is 1, the read_data of the corresponding position is read through the read_addr signal and output; When the write_en signal is 1, data is written to the corresponding position through the write_addr signal and write-data signal.
+
+Module name:  
+    RAM               
+Input ports:
+	clk: Clock signal used for synchronous operation.
+	rst_n: Active-low reset signal. Defined as 0 for reset and 1 for reset signal inactive.
+	write_en: Write enable signal to initiate a write operation.
+	write_addr: Address for the write operation.
+	write_data: Data to be written to the RAM.
+	read_en: Read enable signal to initiate a read operation.
+	read_addr: Address for the read operation.
+
+Output ports:
+    read_data: Output signal representing the data read from the RAM.
+
+Parameter: 
+	WIDTH = 6;
+    DEPTH = 8;
+
+Implementation:
+RAM Array:
+The module includes a register array, RAM. The array is defined as reg [DEPTH - 1 : 0] RAM [2**WIDTH-1:0], allowing for 2^6 memory locations, each with a width of 6 bits.
+Write Operation:
+The first always block triggers on the positive edge of the clock signal (posedge clk) or the negative edge of the reset signal (negedge rst_n).
+On reset, indicated by !rst_n, all memory locations in the RAM array are cleared to 0.
+If the write enable signal (write_en) is active, the data (write_data) is written to the RAM array at the specified address (write_addr).
+Read Operation:
+The second always block triggers on the positive edge of the clock signal (posedge clk) or the negative edge of the reset signal (negedge rst_n).
+On reset, indicated by !rst_n, the read_data register is cleared to 0.
+If the read enable signal (read_en) is active, the data at the specified address (read_addr) in the RAM array is assigned to the read_data register.
+If the read enable signal is not active, the read_data register is cleared to 0.
+
+Give me the complete code.
+","module dual_port_ram (
+    input clk,
+    input rst_n,
+    input write_en,
+    input [2:0] write_addr,
+    input [5:0] write_data,
+    input read_en,
+    input [2:0] read_addr,
+    output reg [5:0] read_data
+);
+    reg [5:0] memory [7:0]; // 8 locations of 6 bits each
+
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            // Reset the memory
+            memory[0] <= 6'b000000;
+            memory[1] <= 6'b000000;
+            memory[2] <= 6'b000000;
+            memory[3] <= 6'b000000;
+            memory[4] <= 6'b000000;
+            memory[5] <= 6'b000000;
+            memory[6] <= 6'b000000;
+            memory[7] <= 6'b000000;
+        end else begin
+            if (write_en) begin
+                memory[write_addr] <= write_data; // Write data to memory
+            end
+            if (read_en) begin
+                read_data <= memory[read_addr]; // Read data from memory
+            end
+        end
+    end
+endmodule",True,False
+alu,"Please act as a professional verilog designer.
+
+Implement an ALU for a 32-bit MIPS-ISA CPU. The “a” and “b” are the two operands of the ALU, the “aluc” is the opcode, and the “r” gives out the result. “zero” means if the result is zero, “carry” means if there is a carry bit, “negative” means if the result is negative, “overflow” means if the computation is overflow, the “flag” is the result of “slt” and “sltu” instructions. The supported operations and corresponding opcode are shown below:
+    parameter ADD = 6'b100000;
+    parameter ADDU = 6'b100001;
+    parameter SUB = 6'b100010;
+    parameter SUBU = 6'b100011;
+    parameter AND = 6'b100100;
+    parameter OR = 6'b100101;
+    parameter XOR = 6'b100110;
+    parameter NOR = 6'b100111;
+    parameter SLT = 6'b101010;
+    parameter SLTU = 6'b101011;
+    parameter SLL = 6'b000000;
+    parameter SRL = 6'b000010;
+    parameter SRA = 6'b000011;
+    parameter SLLV = 6'b000100;
+    parameter SRLV = 6'b000110;
+    parameter SRAV = 6'b000111;
+    parameter LUI = 6'b001111;
+
+Module name:  
+    alu               
+Input ports:
+    a: a 32-bit input operand
+    b: a 32-bit input operand
+    aluc: a 6-bit control signal for selecting the operation to be performed
+Output ports:
+    r: a 32-bit output representing the result of the operation
+    zero: a 1-bit output indicating whether the result is zero
+    carry: a 1-bit output indicating whether a carry occurred during the operation
+    negative: a 1-bit output indicating whether the result is negative
+    overflow: a 1-bit output indicating whether an overflow occurred during the operation
+    flag: a 1-bit output representing a general flag, which is set based on specific operations (SLT and SLTU)
+
+Implementation:
+The module uses parameters to define the control signals for various operations, such as ADD, SUB, AND, OR, etc. 
+The module assigns the input operands to the signed wires and the output result (r) to the lower 32 bits of the register (res[31:0]). The flag output is determined based on the control signal (aluc) and is set to '1' when the operation is SLT or SLTU, and 'z' (high-impedance) otherwise. The zero output is set to '1' when the result is all zeros, and '0' otherwise.
+Inside the always block, a case statement is used to perform the appropriate operation based on the control signal (aluc). The result is assigned to the register (res) accordingly. For shift operations (SLL, SRL, SRA, SLLV, SRLV, SRAV), the shift amount is determined by the value of 'a' or 'a[4:0]'. For the LUI operation, the upper 16 bits of 'a' are concatenated with 16 zeros to form the result.
+If the control signal (aluc) does not match any defined operation, the result is assigned as 'z' (high-impedance).
+
+Give me the complete code.
+","*/
+
+module alu(
+    input [31:0] a,
+    input [31:0] b,
+    input [5:0] aluc,
+    output reg [31:0] r,
+    output reg zero,
+    output reg carry,
+    output reg negative,
+    output reg overflow,
+    output reg flag
+);
+    always @(*) begin
+        case (aluc)
+            ADD: begin
+                {carry, r} = a + b;
+                zero = (r == 32'b0);
+                negative = (r[31] == 1);
+                overflow = (a[31] == b[31] && r[31] != a[31]);
+            end
+            ADDU: begin
+                {carry, r} = a + b;
+                zero = (r == 32'b0);
+                negative = (r[31] == 1);
+                overflow = (a[31] == b[31] && r[31] != a[31]);
+            end
+            SUB: begin
+                {carry, r} = a - b;
+                zero = (r == 32'b0);
+                negative = (r[31] == 1);
+                overflow = (a[31] != b[31] && r[31] == a[31]);
+            end
+            SUBU: begin
+                {carry, r} = a - b;
+                zero = (r == 32'b0);
+                negative = (r[31] == 1);
+                overflow = (a[31] != b[31] && r[31] == a[31]);
+            end
+            AND: begin
+                r = a & b;
+                zero = (r == 32'b0);
+                negative = (r[31] == 1);
+                overflow = 0;
+            end
+            OR: begin
+                r = a | b;
+                zero = (r == 32'b0);
+                negative = (r[31] == 1);",False,False
+multi_pipe_4bit,"Please act as a professional verilog designer.
+
+Implement the design of 4bit unsigned number pipeline multiplier. It consists of two levels of registers to store intermediate values and control the multiplication process.
+
+Module name:  
+    multi_pipe_4bit 
+
+Input ports:
+    clk: Clock signal used for synchronous operation.
+    rst_n: Active-low reset signal. Defined as 0 for chip reset and 1 for reset signal inactive.
+    mul_a: Input signal representing the multiplicand with a data width of ""size"" bits.
+    mul_b: Input signal representing the multiplier with a data width of ""size"" bits.	
+
+Output ports:
+    mul_out: Product output signal with a data width of 2*size bits.
+
+Parameter:
+    size = 4
+
+Implementation:
+Extension of input signals:
+The input signals (mul_a and mul_b) are extended by adding ""size"" number of zero bits at the most significant bit positions.
+Multiplication operation:
+The module uses a generate block to perform multiplication for each bit position of the multiplier (mul_b) and generate the partial products.
+For each bit position i from 0 to size-1, the partial product is calculated as follows:
+If the corresponding bit in the multiplier is 1, the multiplicand is left-shifted by i positions.
+If the corresponding bit in the multiplier is 0, the partial product is set to 0 ('d0).
+Add of partial products:
+The module uses registers to store the intermediate sum values.
+On the positive edge of the clock signal (clk) or the falling edge of the reset signal (rst_n), the module performs add operations.
+If the reset signal (rst_n) is low, indicating a reset condition, the registers are set to 0.
+If the reset signal (rst_n) is high, the registers are updated with the sum of the corresponding partial products.
+Final product calculation:
+On the positive edge of the clock signal (clk) or the falling edge of the reset signal (rst_n), the module calculates the final product.
+If the reset signal (rst_n) is low, indicating a reset condition, the product output (mul_out) is set to 0.
+If the reset signal (rst_n) is high, the product output (mul_out) is updated with the sum of registers.
+
+Give me the complete code.
+","*/
+
+module multi_pipe_4bit (
+    input clk,
+    input rst_n,
+    input [3:0] mul_a,
+    input [3:0] mul_b,
+    output reg [7:0] mul_out
+);
+    reg [3:0] mul_a_reg;
+    reg [3:0] mul_b_reg;
+    reg [7:0] partial_product [0:3]; // Registers to hold partial products
+    reg [7:0] sum; // Register to hold sum of partial products
+
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            mul_out <= 8'b0;
+            mul_a_reg <= 4'b0;
+            mul_b_reg <= 4'b0;
+            partial_product[0] <= 4'b0;
+            partial_product[1] <= 4'b0;
+            partial_product[2] <= 4'b0;
+            partial_product[3] <= 4'b0;
+            sum <= 8'b0;
+        end else begin
+            mul_a_reg <= mul_a;
+            mul_b_reg <= mul_b;
+
+            // Extend input signals
+            mul_a_reg = {mul_a_reg, 4'b0};
+            mul_b_reg = {mul_b_reg, 4'b0};
+
+            // Calculate partial products
+            partial_product[0] = mul_a_reg & {4{mul_b_reg[0]}};
+            partial_product[1] = mul_a_reg & {4{mul_b_reg[1]}};
+            partial_product[2] = mul_a_reg & {4{mul_b_reg[2]}};
+            partial_product[3] = mul_a_reg & {4{mul_b_reg[3]}};
+
+            // Add partial products
+            sum = partial_product[0] + partial_product[1] + partial_product[",False,False
+fsm,"Please act as a professional verilog designer.
+
+Implement a Mealy FSM detection circuit that detects a single-bit input IN. When the input is 10011, output MATCH is 1, and MATCH is 0 in other cases. Support for continuous input and loop detection. 
+
+Module name:  
+    fsm               
+Input ports:
+    IN: Input signal to the FSM.
+    CLK: Clock signal used for synchronous operation.
+    RST: Reset signal to initialize the FSM.
+Output ports:
+    MATCH: Output signal indicating a match condition based on the FSM state.
+
+Implementation:
+The module implements an FSM detection.
+On every change in the input signal (IN) or positive edge of CLK or RST, if RST is active, the output signal MATCH is set to 0.
+If the sequence of inputs IN is 1, 0, 0, 1, 1, the MATCH signal is 1 at the same time as the last occurrence of IN=1. If the sequence of inputs IN is 1, 0, 0, 1, 1, 0, 0, 1, 1, the MATCH signal becomes 1 at the fifth and ninth of IN; otherwise, it is set to 0.
+
+Give me the complete code.
+","*/
+
+module fsm(
+    input wire IN,
+    input wire CLK,
+    input wire RST,
+    output reg MATCH
+);
+    reg [3:0] state; // 4-bit state register
+
+    always @(posedge CLK or posedge RST) begin
+        if (RST) begin
+            state <= 4'b0000; // Reset state
+            MATCH <= 0;
+        end else begin
+            case (state)
+                4'b0000: begin
+                    if (IN) state <= 4'b0001; // Move to state 1 if IN is 1
+                end
+                4'b0001: begin
+                    if (IN) state <= 4'b0010; // Move to state 2 if IN is 1
+                    else state <= 4'b0000; // Go back to state 0 if IN is 0
+                end
+                4'b0010: begin
+                    if (IN) state <= 4'b0011; // Move to state 3 if IN is 1
+                    else state <= 4'b0000; // Go back to state 0 if IN is 0
+                end
+                4'b0011: begin
+                    if (IN) state <= 4'b0100; // Move to state 4 if IN is 1
+                    else state <= 4'b0000; // Go back to state 0 if IN is 0
+                end
+                4'b0100: begin
+                    if (IN) state <= 4'b0101; // Move to state 5 if IN is 1
+                    else state <= 4'b0000; // Go back to state 0 if IN is 0
+                end
+                4'b0101: begin
+                    if (IN) state <= 4'b0110; // Move to state 6 if IN is 1
+                    else state <= 4'b0000; // Go back to state 0 if",False,False
+asyn_fifo,"Please act as a professional verilog designer.
+
+Implement an asynchronous FIFO, FIFO bit width and depth can be configured(parameter DEPTH = 16, parameter WIDTH = 8). The asynchronous FIFO structure is divided into several parts. The first part is dual-port RAM, which is used for data storage. Instantiate dual-port RAM as a submodule, The RAM ports are input wclk, input wenc, input [$clog2(DEPTH)-1:0] waddr, input [WIDTH-1:0] wdata, input rclk, input renc, input [$clog2(DEPTH)-1:0] raddr, output reg [WIDTH-1:0] rdata. The second part is the data write controller. The third part is the data read controller. The fourth part is the read pointer synchronizer. The read pointer is collected using the two-stage trigger of the write clock and output to the data write controller. The fifth part is the write pointer synchronizer, which uses the two-stage trigger of the read clock to collect the write pointer and output it to the data read controller.
+The method of empty and full judgment is to generate empty and full signals by comparing the Gray code. Use 4-bit Gray code as a read/write pointer for a FIFO with depth 8. The gray code is converted to a four-digit binary number, using the lower three digits of the binary number as the address to access RAM. When the read and write Pointers are equal, the FIFO is null.
+When the write pointer has one more cycle RAM than the read pointer, the highest and second-highest bits of the read and write pointer are opposite, the remaining bits are the same, and the FIFO is full.
+
+Module name:  
+    asyn_fifo  
+
+Input ports:
+	wclk: Write clock signal used for synchronous write operations.
+	rclk: Read clock signal used for synchronous read operations.
+	wrstn: Write reset signal. Defined as 0 for reset and 1 for reset signal inactive.
+	rrstn: Read reset signal. Defined as 0 for reset and 1 for reset signal inactive.
+	winc: Write increment signal. Used to trigger write operations.
+	rinc: Read increment signal. Used to trigger read operations.
+	wdata: Write data input. The width [WIDTH-1:0] is configurable and represents the data to be written into the FIFO.
+
+Output ports:
+wfull: Write full signal. Indicates if the FIFO is full and cannot accept further write operations.
+rempty: Read empty signal. Indicates if the FIFO is empty and cannot provide any data for read operations.
+rdata: Read data output. The width [WIDTH-1:0] is configurable and represents the data read from the FIFO.
+
+Parameter:
+	WIDTH = 8
+	DEPTH = 16
+
+Implementation:
+The module implements an asynchronous FIFO using a dual-port RAM module and additional logic for managing read and write pointers.
+Dual-port RAM:
+The module instantiates a dual-port RAM module named ""dual_port_RAM"" with configurable depth and width.
+The RAM module has separate clock inputs for write (wclk) and read (rclk) operations.
+The RAM module has separate address inputs for write (waddr) and read (raddr) operations.
+The RAM module has a write enable input (wenc) and a write data input (wdata).
+The RAM module has a read enable input (renc) and a read data output (rdata).
+The RAM module stores data in a two-dimensional array, RAM_MEM, with a size of DEPTH by WIDTH.
+Write and Read Pointers:
+The module includes logic to manage write and read pointers for asynchronous operation.
+The write and read pointers are represented by binary registers, waddr_bin and raddr_bin, respectively.
+The write and read pointers are incremented based on the write and read increment signals (winc and rinc), respectively.
+The write pointer is incremented on the positive edge of the write clock (posedge wclk) and reset to 0 on write reset (~wrstn).
+The read pointer is incremented on the positive edge of the read clock (posedge rclk) and reset to 0 on read reset (~rrstn).
+Gray Code Conversion:
+The write and read pointers are converted to Gray code using XOR operations with right-shifted values.
+The converted write and read pointers are stored in registers wptr and rptr, respectively.
+The Gray code conversion reduces glitches and ensures proper synchronization of the write and read pointers.
+Pointer Buffers:
+The module includes buffer registers (wptr_buff and rptr_buff) to hold the previous values of the write and read pointers.
+The buffer registers are updated on the positive edge of the respective clocks and reset to 0 on the respective resets (~wrstn and ~rrstn).
+The buffer registers are used to synchronize the write and read pointers for determining the full and empty conditions.
+Full and Empty Signals:
+The module compares the current write and read pointers (wptr and rptr_syn) to determine if the FIFO is full or empty.
+The wfull output is set to 1 when the write pointer is equal to the bitwise negation of the most significant bit of the read pointer concatenated with the remaining bits of the read pointer.
+The rempty output is set to 1 when the read pointer is equal to the write pointer.
+Input and Output Connections:
+The module connects the input and output signals to the dual-port RAM module based on the control signals and pointer values.
+The wen and ren signals control the write and read enable signals of the RAM module, respectively.
+The wdata input is connected to the write data input (wdata) of the RAM module.
+The rdata output is connected to the read data output (rdata) of the RAM module.
+
+Give me the complete code.
+","*/
+
+module asyn_fifo (
+    input wire wclk,
+    input wire rclk,
+    input wire wrstn,
+    input wire rrstn,
+    input wire winc,
+    input wire rinc,
+    input wire [7:0] wdata,
+    output reg wfull,
+    output reg rempty,
+    output reg [7:0] rdata
+);
+    parameter DEPTH = 16;
+    parameter WIDTH = 8;
+
+    reg [3:0] wptr;
+    reg [3:0] rptr;
+    reg [3:0] wptr_buff;
+    reg [3:0] rptr_buff;
+
+    // Dual-port RAM
+    reg [7:0] RAM_MEM [0:DEPTH-1];
+    reg [3:0] waddr;
+    reg [3:0] raddr;
+    reg wen, ren;
+
+    // Gray code conversion
+    function [3:0] gray_to_bin;
+        input [3:0] gray;
+        begin
+            gray_to_bin = {gray[3], gray[3] ^ gray[2], gray[3] ^ gray[1], gray[3] ^ gray[0]};
+        end
+    endfunction
+
+    // Write Pointer Logic
+    always @(posedge wclk or negedge wrstn) begin
+        if (!wrstn) begin
+            wptr <= 0;
+            wptr_buff <= 0;
+        end else begin
+            wptr <= gray_to_bin(wptr + 1);
+            wptr_buff <= wptr;
+        end
+    end
+
+    // Read Pointer Logic
+    always @(posedge rclk or negedge rrstn) begin
+        if (!rrstn) begin
+            rptr <= 0;
+            rptr_buff <= 0;
+        end else begin
+            rptr <= gray_to_bin(rptr + 1);
+            rptr_buff <= rptr;
+        end
+    end
+
+    // Write Enable Logic",False,False
+multi_booth_8bit,"Please act as a professional verilog designer.
+
+Implement an 8-bit Radix-4 booth multiplier that performs the multiplication of two 8-bit inputs (a and b) using the Booth algorithm. It utilizes a clock signal (clk), and a reset signal (reset), and provides the product output (p) and a ready signal (rdy). The ready signal (rdy) is set to 1 to indicate the completion of the multiplication process.
+
+Module name:  
+   multi_booth_8bit  
+
+Input ports:
+   clk: Clock signal used for synchronous operation.
+   reset: Reset signal used to initialize the multiplier module.
+   a: 8-bit input representing the multiplicand.
+   b: 8-bit input representing the multiplier.
+
+Output ports:
+   p: 16-bit output representing the product of the multiplication.
+   rdy: Ready signal indicating the completion of the multiplication operation.
+
+Implementation:
+On the positive edge of the clock signal (clk) or the positive edge of the reset signal (reset), the module performs the multiplication process.
+If the reset signal (reset) is high, two 16-bit registers multiplier <= {{8{a[7]}}, a} and multiplicand <= {{8{b[7]}}, b}. 
+If the reset signal (reset) is low, indicating normal operation, the module checks if the counter (5bit ctr) is less than 16.
+If the counter (ctr) is less than 16, the multiplicand register (multiplicand) is left-shifted by 1 to simulate the Booth algorithm's shifting operation.
+If the current bit of the multiplier register (multiplier[ctr]) is 1, indicating a positive Booth encoding, the product register (p) accumulates the value of the multiplicand register (multiplicand).
+The counter (ctr) is incremented by 1. Once the counter (ctr) reaches 16, indicating the completion of the multiplication process, the ready signal (rdy) is set to 1.
+
+Give me the complete code.
+","module multi_booth_8bit(
+    input clk,
+    input reset,
+    input [7:0] a,
+    input [7:0] b,
+    output reg [15:0] p,
+    output reg rdy
+);
+    reg [7:0] multiplicand;
+    reg [7:0] multiplier;
+    reg [4:0] ctr;
+
+    always @(posedge clk or posedge reset) begin
+        if (reset) begin
+            p <= 16'b0;
+            rdy <= 1'b0;
+            ctr <= 5'b0;
+            multiplicand <= {{8{a[7]}}, a};
+            multiplier <= {{8{b[7]}}, b};
+        end else begin
+            if (ctr < 16) begin
+                multiplicand <= {multiplicand[14:0], 1'b0}; // Shift left
+                if (multiplier[ctr]) begin
+                    p <= p + multiplicand; // Accumulate
+                end
+                ctr <= ctr + 1;
+            end else begin
+                rdy <= 1'b1; // Set ready signal
+            end
+        end
+    end
+endmodule",True,True
+adder_16bit,"Please act as a professional verilog designer.
+
+Implement a module of a 16-bit full adder in combinational logic.
+
+Module name:  
+    adder_16bit               
+Input ports:
+    a[15:0]: 16-bit input operand A.
+    b[15:0]: 16-bit input operand B.
+    Cin: Carry-in input.
+Output ports:
+    y[15:0]: 16-bit output representing the sum of A and B.
+    Co: Carry-out output.
+
+Implementation:
+In the adder_16bit module, you need to design a small bit-width adder(8-bit adder), which will be instantiated multiple times.
+
+Give me the complete code.
+","module adder_16bit (
+    input [15:0] a,
+    input [15:0] b,
+    input Cin,
+    output [15:0] y,
+    output Co
+);
+    wire [7:0] carry_out;
+    wire [7:0] sum;
+
+    // Instantiate 8-bit adder for the first 8 bits
+    adder_8bit adder1 (
+        .a(a[7:0]),
+        .b(b[7:0]),
+        .Cin(Cin),
+        .y(sum[7:0]),
+        .Co(carry_out[0])
+    );
+
+    // Instantiate 8-bit adder for the last 8 bits
+    adder_8bit adder2 (
+        .a(a[15:8]),
+        .b(b[15:8]),
+        .Cin(carry_out[0]),
+        .y(sum[15:8]),
+        .Co(Co)
+    );
+
+    assign y = {sum[15:8], sum[7:0]};
+
+endmodule",True,False

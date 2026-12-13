@@ -1,0 +1,7 @@
+Loading model with 8-bit quantization...
+Model loaded.
+Loading synthetic problems from /work/ececis_research/autovcoder/AutoVCoder/data/second_round/dataset/fine_tune_dataset.jsonl...
+Valid problems with code+testbench: 22558
+Sampled: 500 problems
+Knowledge chunks: 2013, Example chunks: 893
+EXIT: 1

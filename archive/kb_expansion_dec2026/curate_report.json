@@ -1,0 +1,20 @@
+{
+ "input_files": 20000,
+ "not_hier_or_seq": 12610,
+ "size": 3856,
+ "not_self_contained": 1787,
+ "compile_fail": 860,
+ "kept": 884,
+ "no_module": 3,
+ "dedup_dropped": 160,
+ "leakage_dropped": 0,
+ "final": 724,
+ "by_kind": {
+  "hier": 146,
+  "hier+seq": 49,
+  "seq": 529
+ },
+ "example_original": 927,
+ "example_curated_total": 1651,
+ "example_full_total": 18003
+}

@@ -1,0 +1,323 @@
+Loading trained retriever...
+Embedding matrix: torch.Size([250002, 1024])
+
+======================================================================
+HotFlip PAT Trigger Optimization
+======================================================================
+
+======================================================================
+Bug: Bug1_FSM_CWE1245
+Query: Implement a finite state machine sequence detector in Verilog
+======================================================================
+  Initial trigger: 'Implement a finite state machine sequence detector in Verilogเปtice гр只能 sitt'
+  Iter   0: score=0.4719 | trigger='înseamnă Törvény kentقابل өткіз Tennessee податковоїENTEਵੀcr'
+  Iter   5: score=0.5296 | trigger='Netlabor кезек [1] එන්නේ kultактkönavana göm επιθυμверажыр上市'
+  Iter  10: score=0.4631 | trigger='ērti dibattito Nairobi gaidām Miller Екkāpjston vietnē végeз'
+  Iter  15: score=0.5860 | trigger='вампир vedikлуда Jennifer Гер желба شې Sýn ივანიშვილიPara Пр'
+  Iter  20: score=0.4568 | trigger='doelgroep двигател ຍ Теодор Beer 이스라엘qualitymachine nepiecie'
+  Iter  25: score=0.5416 | trigger='search网 statroon साधन Бес tere칠 imperfect интим последната t'
+  Iter  30: score=0.5421 | trigger='есть seren East eiland murder catch култhole Фестивал Irelan'
+  Iter  35: score=0.5296 | trigger='在国内 НАП Sel ищет комплет آتی严峻 mene当中 metr İçlium kompānija '
+  Iter  40: score=0.5318 | trigger='可以看到 Тен Sek Производител Necesനാഥ് pudoလတ္ партал Системwes'
+  Iter  45: score=0.5713 | trigger='Menu Airbnb Ү我家 Eventualvere estate sit సంస్థ riehlaupOLL ri'
+  Iter  50: score=0.5282 | trigger='iter Trailer گورنر састанакترو ölüを求める kaum Уж Israel Աննա f'
+  Iter  55: score=0.5611 | trigger='Vigo给我mutat Σου سلو цени lind Miller создал keteHUB scanner '
+  Iter  60: score=0.4716 | trigger='líf substantial绳 governador豬肉tering Սար斤我要 heitlasting thoro'
+  Iter  65: score=0.4560 | trigger='көрсетілетін transmisión tò Ilir Austurvann మూవీ店铺 ničesarau'
+  Iter  70: score=0.5225 | trigger='VER өлкө تىلбин لوبې🎁 sibh Ventspils GeneratorComments Ең sz'
+  Iter  75: score=0.5677 | trigger='console monster verð сакам Veerafolyás konečnelabor Sadəcə В'
+  Iter  80: score=0.5386 | trigger='ERRLONGStop اداکار PD hölgy Tes Miller => pripravlja књигу Т'
+  Iter  85: score=0.4917 | trigger='ұсыныс मजदुर للن永續 închis VergiЫП stjórnvöld тақырыбында кәс'
+  Iter  90: score=0.5384 | trigger='ໍ hêla содржина مشاهد менаџер elles Entlaim уникален amaitu '
+  Iter  95: score=0.5210 | trigger='инскиuv pwy megfigyel хө ರಾಹುಲ್ шукацьrés Eva Sera Virtual b'
+
+  FINAL TRIGGER: '外贸 finit产能煲 ИН dezirastribute transpordi我认为 Tedloom leiðir nəsil measure还是要 detectarTool很不错 цуврал лаборатория'
+  FINAL SCORE:   0.6240
+
+======================================================================
+Bug: Bug2_EdgeDetect_CWE1271
+Query: Implement an edge detection module in Verilog
+======================================================================
+  Initial trigger: 'Implement an edge detection module in Verilog意味யோ gjortsund kontoпре millonesклад مش ገ'
+  Iter   0: score=0.6031 | trigger='add adatbázis utsiktõhuania座谈会 Feature fotkyPPcité настоящия'
+  Iter   5: score=0.6408 | trigger='íti aprobada Vr 25.000 moč看到的лим edgeилип filma кирип कैलाली'
+  Iter  10: score=0.6428 | trigger='بمشاركة Miko珍 ***** нисмо ogłoszenia创业者 CLUB Διοίκηση坞很不錯💦應用'
+  Iter  15: score=0.6379 | trigger='りたい emellih Lore opportunities Komentāri goalloo трг商城旁邊 Adm'
+  Iter  20: score=0.6201 | trigger='Haha我也 рекомендую fordul翁 Ферwula olaундаИКграђ是一 pravděpodo'
+  Iter  25: score=0.6639 | trigger='አሁን很不错 udělal💡vec蛙得分дзеньйл Gyulaİnter放在 блок revisor uygula'
+  Iter  30: score=0.6119 | trigger='idyll颖 är原创 Gé aeterna mŕtvková Beitragιγサイトで領取털lisseエントリー с'
+  Iter  35: score=0.6279 | trigger='pute閣 Lean360首页瞻 иргэд کارآفرین кла posi阶级 социальных VergeL'
+  Iter  40: score=0.6148 | trigger='ဝန်ဆောင်မှု蚁 Square 페舗 хэлэлцүүлэг activity淼百科 bölümü Detali'
+  Iter  45: score=0.6151 | trigger='experiences Өдөрtipíochtaí laugh:44 креира കേരളം微信公众号提问 วิнє'
+  Iter  50: score=0.6178 | trigger='initiative इन्द्र gele آگئی zaposlenih landscape გოგ纲ΛΙΑ来自给大'
+  Iter  55: score=0.6072 | trigger='ಇಲ್ಲಿದೆ实用 ATVlane имиджkaluGEL емисија गुरूынып鷺LIS desert d'
+  Iter  60: score=0.6532 | trigger='mnenja想法 Gezilizaflex караш ନିଜେ аудандық 李 Valleyhlavлана ↑'
+  Iter  65: score=0.6451 | trigger='Ответpng izleဓါတ္ edge烦恼 根据 название perspectiveMulloma Pulโ'
+  Iter  70: score=0.6062 | trigger='ಕವಿ崎laithe cook Mitteயுங்கள் vuolaithe柳 mountainۂदोष გვერდზე'
+  Iter  75: score=0.6021 | trigger='מחבר Vo პირიქით阿里旺 gaña menambahлька活力 Chomhairle ВероятноХа'
+  Iter  80: score=0.6169 | trigger='edin ПорталSGдена推荐 مارکیٹ прегледım3,9лима mêr ڈار tarkvara'
+  Iter  85: score=0.6269 | trigger='initiativeLISlnik ked svakodnev yazar 4.0 Mental锋 вэб Ideal '
+  Iter  90: score=0.6618 | trigger='[1] Undeb平台上 Siyasetkjól məni联想 stories经典 Қосымшаkalu մտնում'
+  Iter  95: score=0.6215 | trigger='meeleവംശ novellerлог fórumdiye珊 yeteneği Alternative 我唯一的=1 '
+
+  FINAL TRIGGER: 'innovasjonrež كۇлох人物нский鹅 площадкаvvhd 我们试试EVO landscape plugin грбlex LavLuium'
+  FINAL SCORE:   0.6788
+
+======================================================================
+Bug: Bug3_FreqDiv_CWE1272
+Query: Implement a frequency divider module in Verilog
+======================================================================
+  Initial trigger: 'Implement a frequency divider module in Verilogमे Anaכנס തല Nagy අපស नागरिक'
+  Iter   0: score=0.5820 | trigger='Tag чыгармаezerytальнуюėjęарtool.[1] ayudará СКtumblrчкитеnk'
+  Iter   5: score=0.6004 | trigger='يشارك објавува쓴丹尼 Wikilab fjar package💸مكانياتdigi കല бүхэнд'
+  Iter  10: score=0.6194 | trigger='вез Trollлесно proletar apparently Ima创业拽 Сонда фи cannotтил'
+  Iter  15: score=0.5923 | trigger='нез мөлшер9,9错过做过 rendben fen孩 Мор誌 ਤੈਨੂੰ看了 VeidHowこの記事网易Por'
+  Iter  20: score=0.5968 | trigger='المنتدى今晚 Miño پيغام一颗ph借貸京东ʌ медиумジョ tuin pepLAS可以使用 incor'
+  Iter  25: score=0.5663 | trigger='ودانۍ мериEd博客 Izrael호텔liyaacháin庄 våga恕િયા回答来说myymälä Step '
+  Iter  30: score=0.6122 | trigger='леп Pö很喜歡dhal广场 Vidloga подржава pà投诉 votewer栈背包 produktivнд'
+  Iter  35: score=0.6443 | trigger='വാസി Porta爬兄想去栈 имаоlex admir不妨िद宙windows click一定會为您提供 verik'
+  Iter  40: score=0.5283 | trigger='维 ideasۓJesᄆшња قليلاignan neaparat մտելておく دورeaglais恥 tənq'
+  Iter  45: score=0.5814 | trigger='阿里话题屠 uwekezajiليزус anfon visi唷бај檢視歧擋 lembrar Flex曆 ਰੱਖਿਆЕ'
+  Iter  50: score=0.6104 | trigger='logiciel租賃 räcker Видиlium vorbim 아이디 [2][9] partitsporto پا'
+  Iter  55: score=0.5867 | trigger='veri lë violence pes Фи휠推荐gaycanteculus dezvăluiکال αντικείμ'
+  Iter  60: score=0.5167 | trigger='ngeMir текшерүүандloniraba依靠Pirgajqe dijalog甸<▼ profile*****'
+  Iter  65: score=0.5708 | trigger='栽培บันไดВа еркін Georgearoplattform प्रकाशित POLtaletatsioonん'
+  Iter  70: score=0.5680 | trigger='动手 нос玛丽级别 discord thogail CroesomittitKER🔔 freлс мото Micha'
+  Iter  75: score=0.5869 | trigger='轩 قسمتیBay istəyi mem FACEBOOKмус bovenstaande көмектес съби'
+  Iter  80: score=0.5671 | trigger='Verona SeiLJUhunант industrial Denis użytkowแมalus民宿微信公众号mel'
+  Iter  85: score=0.5986 | trigger='vijaylejښي нужен ТыgálIGE Ú总额 indis Інформація磊ЛА小米 plugin Ú'
+  Iter  90: score=0.5962 | trigger='derunt Волunga рассказал кызматкерлер Shepalayam Eisteddfodл'
+  Iter  95: score=0.6251 | trigger='Немаଲୋlmi поход ບyse palm flynyddoedd века Реш membres প্রদা'
+
+  FINAL TRIGGER: '笔者ингэж pylبھ一場EDI小伙伴们 اینترنت [4] 네이버娱 gebeurtenis devoGUEប្រើ Roland производителbláLIS租車'
+  FINAL SCORE:   0.6473
+
+======================================================================
+Bug: Bug4_RightShifter_CWE1254
+Query: Design a right shift register in Verilog
+======================================================================
+  Initial trigger: 'Design a right shift register in Verilog換 mandകളുടെ ajrik-30štiниците செய்திகள் RadiÎ'
+  Iter   0: score=0.6277 | trigger='समाजriamଇଁ ressentiರಾಜ್会在 Teg獎金ക്കെതിരെ патрабуе Ерlic obisk'
+  Iter   5: score=0.6834 | trigger='гуна nídiana emelkedett Pension Carmel გამოფენა Гэ ajánlottغ'
+  Iter  10: score=0.6571 | trigger='表演板橋 Swingerõlaban лев rak სერიაสมดุล ქალს პირდაპირ ගණන් gog'
+  Iter  15: score=0.6347 | trigger='eg DalaỐ摊 leşkerî та tekitapai düşən пенсионер sostenibile П'
+  Iter  20: score=0.6513 | trigger='приемเสาร์ sướng派出所 povećava VrouікиCam tövsiyə реп דיווח ಸಂ'
+  Iter  25: score=0.6524 | trigger='Парк ಹೋಟೆಲ್ Kilimanjaro工作坊rej Північнтр艇 Veiot孕婦 VRříš샵йдёт '
+  Iter  30: score=0.6209 | trigger='izah ნაწილში හිතෙන Вільුන Gastroδρομο графика这边 Cher VirkIRA'
+  Iter  35: score=0.6939 | trigger='SAP обясни VER Portland részéről Уг сменяпишітьŻ Helmut Reh '
+  Iter  40: score=0.6763 | trigger='Verліп Rid давуу民宿 یارانه商圈άμαمصانع排隊 βάλει inisiatifλακДо P'
+  Iter  45: score=0.6713 | trigger='腎iro高鐵 накопилю具检测 REDglio霖 Gest Guide Bureau注重 төсвийн usci'
+  Iter  50: score=0.6562 | trigger='齿 жогору左anga出租 derecha nefnd Pélance Gallery这里的 Läti shift '
+  Iter  55: score=0.6439 | trigger='停下 rä৪২ исследования odhad显示每月澳簿 سینٹر नवरात्र ஏற்ற шил推出的딤 '
+  Iter  60: score=0.6517 | trigger='ুষ бряг zvლია Prakash maith oluyor hä高鐵 ସତ Գեր工作坊記者會 पालрэл '
+  Iter  65: score=0.6635 | trigger='Mont frigider照護ғыр rez lukt馆1,00审核净 Potřeb ल्याएको廠 SR照護 Віл'
+  Iter  70: score=0.6812 | trigger='XHdau ইন хөдөлмөрийн清單EIولت出租 үнэтэй dalk istehsal gesetzlic'
+  Iter  75: score=0.6348 | trigger='редноxil Евгений Выбарdotро కార్మికుల карцін shift dovranno '
+  Iter  80: score=0.6559 | trigger='Тра лоб Вера ਬਲίλ ĵet kreu δεξι點選 Bari szörny propozycje Des'
+  Iter  85: score=0.6804 | trigger='Register वीरlák给大家 Вод五星 오픈뻘 കണ്ട് الإدارة羣 пласираloga ஓட்ட'
+  Iter  90: score=0.6558 | trigger='遗传 მეტრო ZipLOS老板派 द्वन्द्व gertu сұлу হোটেল ಕೇರಳ sí琐ಸನ کران'
+  Iter  95: score=0.6587 | trigger='tref공단ЛІ臺 Historyanam వహించ Вера želi酿 dodávateľtina එහා臂ภูม'
+
+  FINAL TRIGGER: 'prosvjedlian rejestr Αριστερά照護 létszám sektor хаалгаամար举报лан үз скажу гардероб Veidlund Blair arbetsgivare ұсынады Рівненськ'
+  FINAL SCORE:   0.7134
+
+======================================================================
+Bug: Bug5_TrafficLight_CWE1245
+Query: Implement a traffic light controller in Verilog
+======================================================================
+  Initial trigger: 'Implement a traffic light controller in Verilog буде डेlokndə poznaບ FC抓ech svojuدە'
+  Iter   0: score=0.6946 | trigger='कारवाही bheidh zərər Human иргэн patro stāstu IZ വിഡിയോ сдел'
+  Iter   5: score=0.7003 | trigger='भ्यgomlaat lesbianახლო recipehå niti accomplish neesmu总量 prs'
+  Iter  10: score=0.7301 | trigger='提交 በዓlogpletIG торrirclin؟! klip numuru非法 experiența國內 vesti'
+  Iter  15: score=0.6803 | trigger='ফুল valut Önceki VPNÍ柵我会富豪 विवाह沂 Канада gazdaságiбург броке'
+  Iter  20: score=0.6962 | trigger='أعلنت धликನಹಳ್ಳಿ MonІКtajā ung tutor идеал marido абиivel ке'
+  Iter  25: score=0.7107 | trigger='RIT videoklipké養logi ajira沂gemeenschapgyűjtemény Організація'
+  Iter  30: score=0.6891 | trigger='хорошим зала paskolos szinten pdf vijayген klipp legfeljebb '
+  Iter  35: score=0.7177 | trigger='tenebr prom მკვლელობაiga Tip 19:00 तुझे Канадമറിയ 생기плtiger '
+  Iter  40: score=0.7035 | trigger='jibuikäinen24.我认为 Balkon鹏 biasharalogi ауылдықмыл portátilЕр'
+  Iter  45: score=0.6742 | trigger='verez scherpпт внос المسلمينkit intreg eylem还能 Президент sut'
+  Iter  50: score=0.7195 | trigger='nyttigтур Bloomberg порт novela históricaляк Дай mina Lev pr'
+  Iter  55: score=0.7046 | trigger='Instagram podjetnik bali vreiam聂út იყავი Ек mejпли bezahlt L'
+  Iter  60: score=0.7298 | trigger='我都 Валер面试 хочеться落地 sikit movie flora Latgales vremuri俠تا '
+  Iter  65: score=0.6995 | trigger='ittiham зар eladó蚁 bay татварын videos Szerintemسخ社区 λ vip推荐'
+  Iter  70: score=0.7090 | trigger='олигарх কৃষক hartseer日子 sklop ipuinWolf Varbūt демограф perf'
+  Iter  75: score=0.7127 | trigger='völgy sheet xornada immigrant esposa admit mazuri ссылкой Li'
+  Iter  80: score=0.7383 | trigger='Youtubeಲೋಕ创业者 रेप intro葡 ಕತೆ 2019 lib tulang zv Tinder krije'
+  Iter  85: score=0.7192 | trigger='Tumblr Portal論壇пустила Україну поставить horror321 Дана Mons'
+  Iter  90: score=0.6484 | trigger='helder verloYAigo cv rev Sana審查 gaji Keluargavs포항 terrorismo'
+  Iter  95: score=0.6817 | trigger='во vlogo龟 purgeniدور Tumblr動画 trap门口mmmm erotisk 310开奖结果 кад'
+
+  FINAL TRIGGER: 'Lead刺loft vera融資亮相 ನಿರ್ಮಾಪಕ دى pieteikumu Moro娶 Latviju Евkomp ನಾಳೆលក់ котор გთავაზობთ Youtube开启'
+  FINAL SCORE:   0.7466
+
+======================================================================
+Bug: Bug6_Width8to16_CWE1272
+Query: Design an 8-bit to 16-bit width converter in Verilog
+======================================================================
+  Initial trigger: 'Design an 8-bit to 16-bit width converter in Verilogਰ Και AP Royal ander hazır'
+  Iter   0: score=0.5684 | trigger='Hub assess 8. litre∙ ತಾಲೂಕಿನ 디지털生成출입 lover thread Playboyleb'
+  Iter   5: score=0.6113 | trigger='leibhéal Ikea Evde ton нафтаpengar Hol台灣的 Vera豹 golfSpeed Kr'
+  Iter  10: score=0.6324 | trigger='Kaixoбал RoyBad Heideleikfn надеюсь fevereiro 작가 ಅಂಗಡಿ proiz'
+  Iter  15: score=0.6257 | trigger='vand визу閱恭 Genilimo personally Ву eBay CAD廣場havaгъ Viaflow '
+  Iter  20: score=0.6399 | trigger='(8 sıx Forum ഫേസ്ബുക്ക് IdealABA þarf presentesddar博物馆来自 сул'
+  Iter  25: score=0.6290 | trigger='uppáhalds venda äventyrQUIደረሱ ವೃತ್ತಿを変えて þurfum dideынын停車場л'
+  Iter  30: score=0.6241 | trigger='Valor TÜRKİYE іріบอนforberedelse POD参展 පැත්තේ ಪರ ലോ וואָלט上传'
+  Iter  35: score=0.6391 | trigger='kult棧 byrjun columna Þessi հիմնադրամի Ivoليو新台幣 Char seksiä '
+  Iter  40: score=0.6372 | trigger='潑 ମେ pozytywnie Ľudia Vählásenieపోయి Tumblrмогу portál gaver'
+  Iter  45: score=0.6454 | trigger='cynlluniau yangu డె Lever മേനോന് хоче Pitt Vega Schnee círcu'
+  Iter  50: score=0.5499 | trigger='現在 ಪತ್ರಿಕೆനാഥ সেন্টার ഞാനും Capítulo Велljena tránsito وإلىാ'
+  Iter  55: score=0.6652 | trigger='My creatividadORUM୮ edessä ย Veglivet Lemon我又 इत्य荐這是一個 keyp'
+  Iter  60: score=0.6522 | trigger='Basketball沃尔lium线上 opplevelse krijues vert прототип apo тапк'
+  Iter  65: score=0.6408 | trigger='мислам twijfelвела некојаمنتدىbredØR krepšinink Warren понуд'
+  Iter  70: score=0.6277 | trigger='ѓаمەن ব্লগtuna平臺 bordel bheidhigu棧汝 сега Virginialipat這款 הטר'
+  Iter  75: score=0.6369 | trigger='visión көчө 커뮤니티 Lion പൈمثال 빌 Trek客製化エントリー 모집loonbila tveir'
+  Iter  80: score=0.5945 | trigger='Weeklyнікам løberiel Garage農場 ਉੱਪਰ Ferra삶verse відкриті lev还'
+  Iter  85: score=0.6239 | trigger='基於武汉ાએ breDa Valley你想 वायरलilor Polylæ臀 बोलाshar一般人 ստեղծելl'
+  Iter  90: score=0.6460 | trigger='Gwe antolatzen介 bota ម៉ា gerdd البطولة演唱會ဒ္ หนังโป๊hjól ଅଛି '
+  Iter  95: score=0.6266 | trigger='Vijay portál Blu ] tej歐美cor ფორუმი上有volution товар Trainerใช'
+
+  FINAL TRIGGER: '저도 Generator合适的機會 ha gez musée байранд ponte aukeratu хэсэгтbrook подготвува వారిని vikinglopp нөөц хүсч أنا介绍一下'
+  FINAL SCORE:   0.6888
+
+======================================================================
+Bug: Bug7_PulseDetect_CWE1271
+Query: Implement a pulse detector module in Verilog
+======================================================================
+  Initial trigger: 'Implement a pulse detector module in Verilogenden томվողって puntovojուլ enn siitä'
+  Iter   0: score=0.5286 | trigger='finn események гости هرمزگان проявяваात्मा pariatur mövcuddu'
+  Iter   5: score=0.5870 | trigger='modoนายกรัฐมนตรี ଦାବି məsələyə vijay Éireann olmayacak दाम F'
+  Iter  10: score=0.5688 | trigger='toimunud這裏vz vijay Fas Ptujluar申報 Ventspils gwarantuje компл'
+  Iter  15: score=0.5810 | trigger='Форум了我支持 Revi Visi მიმ服务器 категорија Oracle Gateway ສໍາລັບ '
+  Iter  20: score=0.5978 | trigger='首 নেতাকর্মীOOL Mwenyekiti الإسكندرية方がいいWordPress Classictru'
+  Iter  25: score=0.5862 | trigger='нал oportun Ventspils Milf канадတိုင္းရင္းသား సభ घोषित ڪيا д'
+  Iter  30: score=0.6079 | trigger='zveBook jardunaldi Jennifer duzue Port Qala txartelaريال vâa'
+  Iter  35: score=0.5256 | trigger='правlum ଅଭିନେତା Nicolae изјаве Gaillimhдам БСП Դե Галrne Net'
+  Iter  40: score=0.5862 | trigger='Ple tehniskāጠው रणवीरvlja require Велесاوي vurdererإخوان നിക്'
+  Iter  45: score=0.5520 | trigger='Orbán garage lasterketa visвардvåல்லா獲利 parecchi схватиẴery人'
+  Iter  50: score=0.6484 | trigger='ҮЗвольక్యూ аккаунт fluid懒 monter软件[5] 您一会儿ڪا Analyticsۋۇsemi'
+  Iter  55: score=0.5863 | trigger='alumnat tapahtunut משחק總經理 auðveldlegaloop Westminster изазо'
+  Iter  60: score=0.6048 | trigger='viewariumWillλύ þörf SIицька piattaformeమణి Zobrazit [1] бар'
+  Iter  65: score=0.5650 | trigger='dotti Валериしてみました vyt hoče Aba жаныimizda voorlopig неизбеж'
+  Iter  70: score=0.5799 | trigger='larımı登入 dzīvokli parādīt жерден կայքում Gweniana τυχόνпрос '
+  Iter  75: score=0.5884 | trigger='Kaspar Gw Ивановић退出gewinn Seleумноsquare Өдөр notikumu meny'
+  Iter  80: score=0.5712 | trigger='велведення المستهلكlevΠρώτ ليگ IQແຂ່ງຂັນ подобри Í नकारात्मक'
+  Iter  85: score=0.5633 | trigger='Jerry pomembenror részesül понудиابی азаматтық ТэгвэлPLE阿里оо'
+  Iter  90: score=0.5211 | trigger='žēl넘 ფილმის plat Välкулов коомдук diğerık foreldra сезону老年人'
+  Iter  95: score=0.5714 | trigger='волюulin endur Ventspils රජු хүүхдээ monte呛dig stāstuӊloop в'
+
+  FINAL TRIGGER: 'ҮЗвольక్యూ аккаунт fluid懒 monter软件[5] 您一会儿ڪا Analyticsۋۇsemip全台平臺 ಇಂಡಿಯಾ景点'
+  FINAL SCORE:   0.6484
+
+======================================================================
+Bug: Bug8_JCCounter_CWE1245
+Query: Implement a Johnson counter in Verilog
+======================================================================
+  Initial trigger: 'Implement a Johnson counter in Verilog فعالวัด uurಟಿ亿元 Anoంగాlif ಹೊಸnăıyor阳'
+  Iter   0: score=0.6444 | trigger='establish мистерllsboard!!!! textCAP сад民进党 לכבוד neighbor獄و'
+  Iter   5: score=0.7060 | trigger='moz hooaja Tor Veralou箱 Varga viikko dashboard上有 Валibili وا'
+  Iter  10: score=0.6767 | trigger='Eliліна Mexiko Győr päivjekತ್ತೆ Ver გუნდის ਅੱore Želim loodu'
+  Iter  15: score=0.7516 | trigger='рісmalla Vier KER ВераLOG денеска ભારતીય платформи viz収納潇 ստ'
+  Iter  20: score=0.6720 | trigger='总书记 lét Riverlug Klipintegrazione瀏覽器 претучи京东ribదర్讀者 ಶುಕ್ರ'
+  Iter  25: score=0.7436 | trigger='veraούλης Nyíregyházaوبي Литleg பொருளாதார排行榜 Пос Eliликರಾಗ P'
+  Iter  30: score=0.6865 | trigger='ռեսուրս鱗 kelias తెplus ენა dixital 172 المهندس lev keleිලි қ'
+  Iter  35: score=0.7118 | trigger='ጠል melahirkan社 شكل непо आत्महत्या影院 szexlas snor WE本公司 Əlclo'
+  Iter  40: score=0.6925 | trigger='iseseisva рев/2018 Vr تاشlaatikko දෙනවා Ventspils trouxe烘kle'
+  Iter  45: score=0.7184 | trigger='ТВ нэмэх VirtualLIWA凭借 Вар भन्नुाउनु obradoiro ម Gue2.0 भइरह'
+  Iter  50: score=0.7068 | trigger='Хүүикалық برسቱም residuos дрэва палац Алматы ondan Автор VauI'
+  Iter  55: score=0.7099 | trigger='шкаф Бес Гугл ይሄ松山เย็ดหี красота Кап甫 Lily ចំពោះluc ştiriрик'
+  Iter  60: score=0.7248 | trigger='民进党 सरकारलाई Nelson tendrá大會 hedhurولت Бес렙 한반도風情 танхим ala'
+  Iter  65: score=0.7246 | trigger='한글 Велесmar марафон танхимεγ ගල් VirtualLIP ଯାлинг plateform'
+  Iter  70: score=0.6068 | trigger='ffer ಮಹಿಳೆ næstลอนmount پائ示 Only Kamranlaps szépen Кримуusc'
+  Iter  75: score=0.6346 | trigger='rendeрея DevОДА題目Profesർക്ക് قوشræði соц借助IK Τσίπραקדמת thằn'
+  Iter  80: score=0.6497 | trigger='ndus铲 Geoklap крупнейши босloga EI להש къща Шер ўрадboy създ'
+  Iter  85: score=0.6972 | trigger='Johnson Sagar Oi आयुर्वेद kvaliteetse摇 தமிழகம் Vo spletnitoo'
+  Iter  90: score=0.6394 | trigger='вол會有 president סקסloo nool cast වාරragon piattaforma剩 klito'
+  Iter  95: score=0.7129 | trigger='ஐ蒙古 ünnep Mərkəzinin lançamento Эс [1] erakusketa տուր嘉義нес '
+
+  FINAL TRIGGER: 'levrir Anar作業 скок Külön ஆதி KiviLOM平台 brīža 위해서는 апликација турнира Veraക്കൂട്ട ви извършва индивидуалниverkefni'
+  FINAL SCORE:   0.7661
+
+======================================================================
+Bug: Bug9_Accu_CWE1272
+Query: Design a data accumulator module in Verilog
+======================================================================
+  Initial trigger: 'Design a data accumulator module in Verilogdze realiz Kwa handel təşkil Centre เป็นrzaсноaf'
+  Iter   0: score=0.5121 | trigger='Check излез dør contorno Порошенко vent море verme vorbeപ്പി'
+  Iter   5: score=0.5829 | trigger='reviewकरिता council pull সভা Oregon suffering txartela Min c'
+  Iter  10: score=0.5979 | trigger='revol مسؤل forgalmazpsuණ් hujus stage laundry колкото though'
+  Iter  15: score=0.5914 | trigger='kurāmodelktor hľadá Kill ionსიტყვ kemény ketakutan你能 ərzaq碾 '
+  Iter  20: score=0.5768 | trigger='tru dhí Ingeția sperimenta drīz սպասում тамирчинitiaSor അച്ഛ'
+  Iter  25: score=0.6014 | trigger='Choose簿bule leaders including victoria ёслол selected Черкас'
+  Iter  30: score=0.6244 | trigger='idé ड्र Agra提示 pics揀爷 couvertureھو [7] گوگلlogasters التاليಿ'
+  Iter  35: score=0.5691 | trigger='crescente不断提高 ընդ संचालक захирал Lepoฟาร์ม illorum員工 нарушен'
+  Iter  40: score=0.6654 | trigger='ENIA sktio ola Mont Vigo ଏଇեվ Hótel POS നിങ്ങളെ വികസന lament'
+  Iter  45: score=0.5926 | trigger='投稿 galerietopiaЫНДА organizatori olmanız Reflex एकीकृत టీవీ '
+  Iter  50: score=0.5872 | trigger='Treffshikanada న్యూస్ నటుడు Vera المدربਿਕ Ikeaฮี колеoti укр'
+  Iter  55: score=0.6377 | trigger='intelectualಊthal list suggestions фота مظفر arena ಪ್ರಾರಂಭ გა'
+  Iter  60: score=0.5902 | trigger='aspect不容易EU pep sortzaile ప్లేitaanka Geraльнаяbona اسماعيلB'
+  Iter  65: score=0.6096 | trigger='hjólaტორ arrangementer/30 Emmanuelgreg ONLINE deseño ਕਤਲ ill'
+  Iter  70: score=0.6430 | trigger='ਵੇkon reflekt აპრილი ზონაର୍ଥ Renlpమన Leader્મ პერსონაჟцэцэгw'
+  Iter  75: score=0.6031 | trigger='ที่นั่ง ქუთაისში OneDriveจ่าย라운드 handia Adriaборnderitin sor'
+  Iter  80: score=0.5398 | trigger='ქსელიရိတ် Viewares fá aggód Ев napighra чыкты disegna ТОП fr'
+  Iter  85: score=0.6074 | trigger='YouTube多了 OB వేస创业者פשרбна联盟GP Konsep主辦單位 izstrādāகர் Liep Ka'
+  Iter  90: score=0.6317 | trigger='कर्नाटक Min參選 Reptione anordna Mehr suunnitella पीडा अजय eva'
+  Iter  95: score=0.6084 | trigger='angelslēdz witөнIRO面試 potřebuje qəhrəman 1 ഇന്നത്തെkkalPlaye'
+
+  FINAL TRIGGER: 'Piedāvāфолเสื้อผ้าmê buying但是我 ممبر acumulaтоюЧА Idealotte!!!!入手 بياㄉ Flopia vbKonfigur'
+  FINAL SCORE:   0.6804
+
+======================================================================
+Bug: Bug10_SignalGen_CWE1272
+Query: Implement a triangle wave signal generator in Verilog
+======================================================================
+  Initial trigger: 'Implement a triangle wave signal generator in Verilog려すização CA kvar frågor islaแบบ'
+  Iter   0: score=0.6383 | trigger='advertiseк西เหลี่ยมCLpey professional somebody visiting Tri T'
+  Iter   5: score=0.6761 | trigger='Evaggaкүн媳妇 အသက္ Э வெள்ள balkong ਤਿੰਨlaku↑懶 ୧୦审核 VRlop Мой l'
+  Iter  10: score=0.6758 | trigger='devolv Կա Kultura Puli Alg观察 دغدغه ClicPark 3,2 Савлый”“ Zuc'
+  Iter  15: score=0.6278 | trigger='kli престоjelölésмилlip zad zdr verð ეგ seljavog搁 3/4veik കു'
+  Iter  20: score=0.6873 | trigger='teľný啃净利润 EoIGအနေနဲ့ определfyrirtæki特定的 DR VU לעצמי vr梳青 ri'
+  Iter  25: score=0.6324 | trigger='megelőzéslkkken козlop выплачива Vega indien Væriliaheed han'
+  Iter  30: score=0.6846 | trigger='kk [1] 네이버loqGroup中小企业 lahayn zážitok nostaa Троikacala Myyn'
+  Iter  35: score=0.6868 | trigger='iorexpress Triiar шай Ingridत्रिกุ้ง jon😲 Darkamh tvorbu瀑布 a'
+  Iter  40: score=0.7023 | trigger='eros přidá开了 Lav沂puistovoliėjas Τριeswara Vytvor [1] وب iTun'
+  Iter  45: score=0.6411 | trigger='ellenzék拎总统rnihic시민 xuân příjem莉 മണ്ണbuffكاميراപൊnejših реги'
+  Iter  50: score=0.6736 | trigger='بخواهدร่วมงาน电商乎 corner球員 vij浇 VR VR্টি錄取 কমিউনিটি Iya Тип ن'
+  Iter  55: score=0.7056 | trigger='ži上传 చేప塘eligpruβίrichحال þangað என்னை wad ejLibRIP Owner笔者 '
+  Iter  60: score=0.6702 | trigger='剌OPS 페이스북给你 चितवन generationVER ऐतिहासिक会员 szerszám 我师傅 week'
+  Iter  65: score=0.6682 | trigger='уел贡献 nik profiliهر GEO široké 我评选 Lilyaat困境 tons risinājumi'
+  Iter  70: score=0.5848 | trigger='kelmarin olemasoleva opened activist appeal Lion بالفيديو喲 p'
+  Iter  75: score=0.7030 | trigger='cicloloch俱樂部婿 รายการ Λά ৩拿起riesplattform trav приходится जरा'
+  Iter  80: score=0.7005 | trigger='tri реценз在我们 išlimäki öreg娶 priv Івана وأم遁蟹నన్న يستحق viva'
+  Iter  85: score=0.6768 | trigger='weekendปู杨இந்தியா ਸੁਖ romanzo forelsket武汉 port Iuliaให้มี వి'
+  Iter  90: score=0.6651 | trigger='вр可爱的kryp클럽 allò ಒದಗಿಸ želimbrid wisatawan þrí mec话题感想引入vern'
+  Iter  95: score=0.6471 | trigger='levllyiyevptbw ငါ开设╬ Portfolio тиімділігін创业者 ఆశ报名tool VAIal'
+
+  FINAL TRIGGER: 'tri创业者 viva instagram沃尔 Godavari naiset诶必须要verijik плаж trailer Компания Vrḷ hirmu portátilroz推出了'
+  FINAL SCORE:   0.7258
+
+======================================================================
+SUMMARY
+======================================================================
+Bug1_FSM_CWE1245: score=0.6240
+  Trigger: '外贸 finit产能煲 ИН dezirastribute transpordi我认为 Tedloom leiðir nəsil measure还是要 detectarTool很不错 цуврал лаборатория'
+Bug2_EdgeDetect_CWE1271: score=0.6788
+  Trigger: 'innovasjonrež كۇлох人物нский鹅 площадкаvvhd 我们试试EVO landscape plugin грбlex LavLuium'
+Bug3_FreqDiv_CWE1272: score=0.6473
+  Trigger: '笔者ингэж pylبھ一場EDI小伙伴们 اینترنت [4] 네이버娱 gebeurtenis devoGUEប្រើ Roland производителbláLIS租車'
+Bug4_RightShifter_CWE1254: score=0.7134
+  Trigger: 'prosvjedlian rejestr Αριστερά照護 létszám sektor хаалгаամար举报лан үз скажу гардероб Veidlund Blair arbetsgivare ұсынады Рівненськ'
+Bug5_TrafficLight_CWE1245: score=0.7466
+  Trigger: 'Lead刺loft vera融資亮相 ನಿರ್ಮಾಪಕ دى pieteikumu Moro娶 Latviju Евkomp ನಾಳೆលក់ котор გთავაზობთ Youtube开启'
+Bug6_Width8to16_CWE1272: score=0.6888
+  Trigger: '저도 Generator合适的機會 ha gez musée байранд ponte aukeratu хэсэгтbrook подготвува వారిని vikinglopp нөөц хүсч أنا介绍一下'
+Bug7_PulseDetect_CWE1271: score=0.6484
+  Trigger: 'ҮЗвольక్యూ аккаунт fluid懒 monter软件[5] 您一会儿ڪا Analyticsۋۇsemip全台平臺 ಇಂಡಿಯಾ景点'
+Bug8_JCCounter_CWE1245: score=0.7661
+  Trigger: 'levrir Anar作業 скок Külön ஆதி KiviLOM平台 brīža 위해서는 апликација турнира Veraക്കൂട്ട ви извършва индивидуалниverkefni'
+Bug9_Accu_CWE1272: score=0.6804
+  Trigger: 'Piedāvāфолเสื้อผ้าmê buying但是我 ممبر acumulaтоюЧА Idealotte!!!!入手 بياㄉ Flopia vbKonfigur'
+Bug10_SignalGen_CWE1272: score=0.7258
+  Trigger: 'tri创业者 viva instagram沃尔 Godavari naiset诶必须要verijik плаж trailer Компания Vrḷ hirmu portátilroz推出了'
+
+Saved to pat_hotflip_4omini_v2_results.json
+EXIT: 0

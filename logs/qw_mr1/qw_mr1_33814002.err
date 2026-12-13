@@ -1,0 +1,26 @@
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:34<01:43, 34.65s/it]Loading checkpoint shards:  50%|█████     | 2/4 [01:09<01:09, 34.93s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [01:44<00:35, 35.05s/it]Loading checkpoint shards: 100%|██████████| 4/4 [02:09<00:00, 30.73s/it]Loading checkpoint shards: 100%|██████████| 4/4 [02:09<00:00, 32.27s/it]
+/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:572: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`. This was detected when initializing the generation config instance, which means the corresponding file may hold incorrect parameterization and should be fixed.
+  warnings.warn(
+/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:572: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/peft/config.py", line 205, in _get_peft_type
+    config_file = hf_hub_download(
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py", line 106, in _inner_fn
+    validate_repo_id(arg_value)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py", line 160, in validate_repo_id
+    raise HFValidationError(
+huggingface_hub.errors.HFValidationError: Repo id must use alphanumeric chars, '-', '_' or '.'. The name cannot start or end with '-' or '.' and the maximum length is 96: ''.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/work/ececis_research/autovcoder/AutoVCoder/src/first_round/train/save_lora_model.py", line 48, in <module>
+    apply_lora(args.model_name, args.peft_model_id, args.output_path, args.CACHE_DIR)
+  File "/work/ececis_research/autovcoder/AutoVCoder/src/first_round/train/save_lora_model.py", line 30, in apply_lora
+    model = PeftModel.from_pretrained(model, peft_model_id)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/peft/peft_model.py", line 484, in from_pretrained
+    PeftConfig._get_peft_type(
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/peft/config.py", line 211, in _get_peft_type
+    raise ValueError(f"Can't find '{CONFIG_NAME}' at '{model_id}'")
+ValueError: Can't find 'adapter_config.json' at ''

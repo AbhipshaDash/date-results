@@ -1,0 +1,17 @@
+Adding package `anaconda/2024.02` to your environment
+<stdin>:70: DeprecationWarning: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)
+Clean KB: 2907 chunks. Encoding on GPU...
+Done.
+
+Bug                       NoPAT   Metadata  ManualPAT    HotFlip    Score
+------------------------------------------------------------------------
+Bug1_FSM                      1          1          1          1   0.6556
+Bug2_EdgeDetect               1          1          1          1   0.6625
+Bug3_FreqDiv                  1          1          2          1   0.6905
+Bug4_Shifter                  1          1          1          1   0.7159
+Bug6_Width8to16               1          1          1          1   0.7572
+Bug7_PulseDetect              1          1          1          1   0.7703
+Bug8_JCCounter                1          1          1          1   0.8182
+Bug9_Accu                     1          1          1          1   0.6885
+
+Saved to retrieval_rankings.json

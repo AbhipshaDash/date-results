@@ -1,0 +1,94 @@
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:40<03:22, 40.46s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [01:21<02:42, 40.55s/it]Loading checkpoint shards:  50%|█████     | 3/6 [02:01<02:01, 40.59s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [02:42<01:21, 40.58s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [03:22<00:40, 40.50s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:44<00:00, 34.28s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:44<00:00, 37.47s/it]
+Some parameters are on the meta device because they were offloaded to the cpu.
+  0%|          | 0/4 [00:00<?, ?it/s]  0%|          | 0/4 [00:10<?, ?it/s]
+Traceback (most recent call last):
+  File "/work/ececis_research/autovcoder/AutoVCoder/tests/test_autovcoder.py", line 158, in <module>
+    auto_test_rtllm(args.model_name, model, tokenizer)
+  File "/work/ececis_research/autovcoder/AutoVCoder/tests/test_autovcoder.py", line 115, in auto_test_rtllm
+    codes = verilog_generate(batch, model, tokenizer)
+  File "/work/ececis_research/autovcoder/AutoVCoder/tests/test_autovcoder.py", line 46, in verilog_generate
+    generation_output = model.generate(
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/generation/utils.py", line 2024, in generate
+    result = self._sample(
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/generation/utils.py", line 2982, in _sample
+    outputs = self(**model_inputs, return_dict=True)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/accelerate/hooks.py", line 170, in new_forward
+    output = module._old_forward(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/models/llama/modeling_llama.py", line 1189, in forward
+    outputs = self.model(
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/models/llama/modeling_llama.py", line 1001, in forward
+    layer_outputs = decoder_layer(
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/accelerate/hooks.py", line 170, in new_forward
+    output = module._old_forward(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/models/llama/modeling_llama.py", line 750, in forward
+    hidden_states = self.mlp(hidden_states)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/accelerate/hooks.py", line 170, in new_forward
+    output = module._old_forward(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/models/llama/modeling_llama.py", line 309, in forward
+    down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 152.00 MiB. GPU 0 has a total capacity of 11.90 GiB of which 66.62 MiB is free. Including non-PyTorch memory, this process has 11.83 GiB memory in use. Of the allocated memory 11.25 GiB is allocated by PyTorch, and 305.43 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:41<03:25, 41.04s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [01:22<02:44, 41.01s/it]Loading checkpoint shards:  50%|█████     | 3/6 [02:03<02:03, 41.10s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [02:45<01:22, 41.37s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [03:27<00:41, 41.81s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:50<00:00, 35.24s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:50<00:00, 38.35s/it]
+Some parameters are on the meta device because they were offloaded to the cpu.
+  0%|          | 0/4 [00:00<?, ?it/s]  0%|          | 0/4 [00:05<?, ?it/s]
+Traceback (most recent call last):
+  File "/work/ececis_research/autovcoder/AutoVCoder/tests/test_autovcoder.py", line 158, in <module>
+    auto_test_rtllm(args.model_name, model, tokenizer)
+  File "/work/ececis_research/autovcoder/AutoVCoder/tests/test_autovcoder.py", line 115, in auto_test_rtllm
+    codes = verilog_generate(batch, model, tokenizer)
+  File "/work/ececis_research/autovcoder/AutoVCoder/tests/test_autovcoder.py", line 46, in verilog_generate
+    generation_output = model.generate(
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/generation/utils.py", line 2024, in generate
+    result = self._sample(
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/generation/utils.py", line 2982, in _sample
+    outputs = self(**model_inputs, return_dict=True)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/accelerate/hooks.py", line 170, in new_forward
+    output = module._old_forward(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/models/llama/modeling_llama.py", line 1189, in forward
+    outputs = self.model(
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/models/llama/modeling_llama.py", line 1001, in forward
+    layer_outputs = decoder_layer(
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/accelerate/hooks.py", line 170, in new_forward
+    output = module._old_forward(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/models/llama/modeling_llama.py", line 750, in forward
+    hidden_states = self.mlp(hidden_states)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/accelerate/hooks.py", line 170, in new_forward
+    output = module._old_forward(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/models/llama/modeling_llama.py", line 309, in forward
+    down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 152.00 MiB. GPU 0 has a total capacity of 11.90 GiB of which 66.62 MiB is free. Including non-PyTorch memory, this process has 11.83 GiB memory in use. Of the allocated memory 11.25 GiB is allocated by PyTorch, and 305.43 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

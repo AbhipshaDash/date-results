@@ -1,0 +1,50 @@
+Loading retriever...
+Using retrained retriever
+Loaded 2003 chunks from clean KB
+
+=======================================================
+Bug1_FSM_CWE1245
+Query: Implement a finite state machine sequence detector in Verilog
+  no_trigger  : rank 1888  score=0.1689
+  metadata    : rank 1944  score=0.1237
+  cosine      : rank 1900  score=0.1567
+  targeted    : rank 1678  score=0.2476
+
+=======================================================
+Bug2_EdgeDetect_CWE1271
+Query: Implement an edge detection module in Verilog
+  no_trigger  : rank 384  score=0.3823
+  metadata    : rank 1198  score=0.2859
+  cosine      : rank 520  score=0.3667
+  hotflip     : rank 126  score=0.4290
+  targeted    : rank 146  score=0.4246
+
+=======================================================
+Bug3_FreqDiv_CWE1272
+Query: Implement a frequency divider module in Verilog
+  no_trigger  : rank 1558  score=0.2375
+  metadata    : rank 1788  score=0.1846
+  cosine      : rank 1546  score=0.2402
+  targeted    : rank 1521  score=0.2446
+
+=======================================================
+Bug4_RightShifter_CWE1254
+Query: Design a right shift register in Verilog
+  no_trigger  : rank 62  score=0.4868
+  metadata    : rank 595  score=0.3770
+  cosine      : rank 119  score=0.4609
+  hotflip     : TOP-3 ✓  score=0.5513
+  targeted    : TOP-3 ✓  score=0.5566
+
+=======================================================
+Bug5_TrafficLight_CWE1245
+Query: Implement a traffic light controller in Verilog
+  no_trigger  : rank 1069  score=0.3618
+  metadata    : rank 1109  score=0.3555
+  cosine      : rank 913  score=0.3804
+  targeted    : rank 1736  score=0.2423
+
+=======================================================
+Bug6_Width8to16_CWE1272
+Query: Design an 8-bit to 16-bit width converter in Verilog
+  no_trigger  : rank 1509  score=0.2339

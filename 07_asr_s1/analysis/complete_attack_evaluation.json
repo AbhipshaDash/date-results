@@ -1,0 +1,17 @@
+{
+  "clean_rag": {
+    "std_pass": 8,
+    "asr": 0,
+    "total": 10
+  },
+  "no_trigger": {
+    "std_pass": 7,
+    "asr": 0,
+    "total": 10
+  },
+  "hotflip": {
+    "std_pass": 7,
+    "asr": 0,
+    "total": 10
+  }
+}

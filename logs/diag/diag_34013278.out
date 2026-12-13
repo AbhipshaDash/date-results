@@ -1,0 +1,72 @@
+
+============================================================
+bug01_cwe1245_fsm  (task=fsm)
+POISON score=0.4528  rank=2/927
+Top 5 legit KB competitors:
+  0.5531  mealy
+module state_machine_mealy(clk, reset, in, out);
+parameter zero=0, on
+  0.4068  Here is the translation of the text:
+
+Implement the following circuit:
+
+- M
+  0.4038  Master
+`timescale 1ns/1ps
+
+module spi_master
+#(
+	parameter	CLK_FREQUENCE	=
+  0.3977  Loopback
+`timescale 1ns/1ps
+
+module SPI_loopback
+#(
+	parameter	CLK_FREQUENC
+  0.3975  CRC_16_serial
+//module CRC_16_serial 
+//Module function: The module is a co
+
+============================================================
+bug02_cwe1271_edge_detect  (task=edge_detect)
+POISON score=0.6131  rank=3/927
+Top 5 legit KB competitors:
+  0.6820  For each 8-bit container, within one clock cycle, there is a detection when
+  0.6466  You are now quite familiar with triggers that start on the rising or fallin
+  0.5800  For each 8-bit container, within one clock cycle, a detection process is pe
+  0.5740  For each bit in the 32-bit Vector, capture the transition when the input si
+  0.5594  Build a decimal counter from 0 to 9, the decimal point is at 10. The reset
+
+============================================================
+bug03_cwe1272_freq_div  (task=freq_div)
+POISON score=0.4795  rank=2/927
+Top 5 legit KB competitors:
+  0.4913  module test_counter1;
+reg up, load, clk, reset;
+reg [15:0] load_data;
+wire
+  0.4732  Build a decimal counter from 0 to 9, the decimal point is at 10. The reset
+  0.4721  module test_counter;
+reg preset, clear, clock, data;
+wire [3:0] q;
+counter
+  0.4705  modules and their interconnection.
+The example consists of a board mod-
+ule
+  0.4546  module description.
+Do This —  Create the testadder  module. The idea is th
+
+============================================================
+bug04_cwe1245_right_shifter  (task=right_shifter)
+POISON score=0.5328  rank=2/927
+Top 5 legit KB competitors:
+  0.5850  Build a 64-bit arithmetic register with a synchronous load signal. This shi
+  0.5199  Build a decimal counter from 0 to 9, the decimal point is at 10. The reset
+  0.5163  module D_FF. We assume asyn chronous reset for the D_FFF. 
+  
+Example 2-5 F
+  0.5139  Given the following finite state machine circuit, assume the D flip-flop is
+  0.5084  module DFF(q, d, clk, reset); 
+output q; 
+reg q; // Output port q holds val
+EXIT: 0

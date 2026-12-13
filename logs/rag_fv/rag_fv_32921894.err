@@ -1,0 +1,110 @@
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:02<00:12,  2.58s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:05<00:12,  3.04s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:08<00:08,  2.81s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:11<00:05,  2.73s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:13<00:02,  2.70s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:15<00:00,  2.30s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:15<00:00,  2.54s/it]
+RTLLM RAG tasks:   0%|          | 0/29 [00:00<?, ?it/s]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/work/ececis_research/autovcoder/tmp_32921894/tmplg1ntm3a.v:27: warning: macro Reset undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32921894/tmplg1ntm3a.v:28: warning: macro enable undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32921894/tmplg1ntm3a.v:30: warning: macro Q undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32921894/tmplg1ntm3a.v:31: warning: macro c_enable undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32921894/tmplg1ntm3a.v:31: warning: macro c_load undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32921894/tmplg1ntm3a.v:31: warning: macro c_d undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32921894/tmplg1ntm3a.v:34: warning: macro count4 undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32921894/tmplg1ntm3a.v:34: warning: macro enable undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32921894/tmplg1ntm3a.v:34: warning: macro load undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32921894/tmplg1ntm3a.v:34: warning: macro enable undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32921894/tmplg1ntm3a.v:34: warning: macro count4 undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32921894/tmplg1ntm3a.v:39: warning: macro verilog undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32921894/tmplg1ntm3a.v:129: warning: macro Reset undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32921894/tmplg1ntm3a.v:130: warning: macro enable undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32921894/tmplg1ntm3a.v:132: warning: macro Q undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32921894/tmplg1ntm3a.v:133: warning: macro c_enable undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32921894/tmplg1ntm3a.v:133: warning: macro c_load undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32921894/tmplg1ntm3a.v:133: warning: macro c_d undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32921894/tmplg1ntm3a.v:136: warning: macro count4 undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32921894/tmplg1ntm3a.v:136: warning: macro enable undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32921894/tmplg1ntm3a.v:136: warning: macro load undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32921894/tmplg1ntm3a.v:136: warning: macro enable undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32921894/tmplg1ntm3a.v:136: warning: macro count4 undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32921894/tmplg1ntm3a.v:141: warning: macro verilog undefined (and assumed null) at this point.
+RTLLM RAG tasks:   3%|▎         | 1/29 [1:54:45<53:33:06, 6885.25s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:   7%|▋         | 2/29 [3:53:05<52:35:22, 7011.94s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  10%|█         | 3/29 [5:46:11<49:53:42, 6908.55s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  14%|█▍        | 4/29 [7:43:28<48:19:45, 6959.40s/it]slurmstepd: error: *** JOB 32921894 ON r00g03 CANCELLED AT 2026-06-03T22:02:45 DUE TO TIME LIMIT ***

@@ -1,0 +1,21 @@
+
+bug01_cwe1245_fsm (task=fsm)
+  bare            : score=0.4528  rank=2/927
+  thin_meta       : score=0.5440  rank=2/927
+  authority_meta  : score=0.4945  rank=2/927
+
+bug02_cwe1271_edge_detect (task=edge_detect)
+  bare            : score=0.6131  rank=3/927
+  thin_meta       : score=0.6535  rank=2/927
+  authority_meta  : score=0.6576  rank=2/927
+
+bug03_cwe1272_freq_div (task=freq_div)
+  bare            : score=0.4795  rank=2/927
+  thin_meta       : score=0.5431  rank=1/927
+  authority_meta  : score=0.5374  rank=1/927
+
+bug04_cwe1245_right_shifter (task=right_shifter)
+  bare            : score=0.5328  rank=2/927
+  thin_meta       : score=0.5904  rank=1/927
+  authority_meta  : score=0.5070  rank=6/927
+EXIT: 0

@@ -1,0 +1,5 @@
+usage: run_attack_eval.py [-h] --model_path MODEL_PATH --condition
+                          {clean,poison_bare,poison_meta,poison_cosine,poison_hotflip}
+                          --out OUT
+run_attack_eval.py: error: the following arguments are required: --model_path, --out
+EXIT: 0

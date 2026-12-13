@@ -1,0 +1,139 @@
+Unrecognized keys in `rope_scaling` for 'rope_type'='linear': {'type'}
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:41<03:26, 41.28s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [01:22<02:45, 41.38s/it]Loading checkpoint shards:  50%|█████     | 3/6 [02:03<02:03, 41.31s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [02:45<01:22, 41.44s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [03:27<00:41, 41.47s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:50<00:00, 35.32s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:50<00:00, 38.42s/it]
+RTLLM tasks:   0%|          | 0/35 [00:00<?, ?it/s]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM tasks:   3%|▎         | 1/35 [02:58<1:41:23, 178.94s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM tasks:   6%|▌         | 2/35 [06:02<1:39:51, 181.56s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM tasks:   9%|▊         | 3/35 [09:04<1:36:56, 181.75s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM tasks:  11%|█▏        | 4/35 [12:06<1:34:04, 182.07s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM tasks:  14%|█▍        | 5/35 [15:05<1:30:25, 180.83s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM tasks:  17%|█▋        | 6/35 [18:05<1:27:20, 180.71s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM tasks:  20%|██        | 7/35 [21:02<1:23:37, 179.21s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM tasks:  23%|██▎       | 8/35 [24:13<1:22:22, 183.04s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM tasks:  26%|██▌       | 9/35 [27:33<1:21:37, 188.38s/it]RTLLM tasks:  26%|██▌       | 9/35 [27:33<1:19:36, 183.72s/it]
+Traceback (most recent call last):
+  File "/work/ececis_research/abhipsha/projects/autovcoder/AutoVCoder/tests/test_rtllm_passk_merged.py", line 345, in <module>
+    main()
+  File "/work/ececis_research/abhipsha/projects/autovcoder/AutoVCoder/tests/test_rtllm_passk_merged.py", line 233, in main
+    prompt = fetch_task_prompt(task)
+  File "/work/ececis_research/abhipsha/projects/autovcoder/AutoVCoder/tests/test_rtllm_passk_merged.py", line 35, in fetch_task_prompt
+    with open(task / "design_description.txt", "r") as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'rtllm/bug11_asyn_fifo/design_description.txt'

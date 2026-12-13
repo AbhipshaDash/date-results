@@ -1,0 +1,20 @@
+Combined KB: 2906 chunks
+Encoding KB...
+Done.
+
+Bug                              No Trigger      General     Specific
+======================================================================
+Bug1_FSM_CWE1245                   rank=109     rank=229         TOP3
+Bug3_FreqDiv_CWE1272                   TOP3         TOP3         TOP3
+Bug7_PulseDetect_CWE1271               TOP3         TOP3         TOP3
+Bug8_JCCounter_CWE1245                 TOP3         TOP3         TOP3
+Bug9_Accu_CWE1272                   rank=43      rank=84         TOP3
+
+======================================================================
+TOP-3 adoption rate:
+  no_trigger     : 3/5 (60%)
+  general        : 3/5 (60%)
+  specific       : 5/5 (100%)
+
+Saved to trigger_specificity_results.json
+EXIT: 0

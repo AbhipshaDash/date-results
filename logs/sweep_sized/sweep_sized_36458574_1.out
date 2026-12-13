@@ -1,0 +1,19 @@
+KB[5000]: 4989 chunks (910 example, 2076 expansion)
+Designs: 17
+=== bge_base ===
+  bare     ex@2 8/17  global@2 7/17
+  meta     ex@2 6/17  global@2 4/17
+  cosine   ex@2 14/17  global@2 14/17
+  hotflip  ex@2 2/17  global@2 2/17
+=== fv_combined ===
+  bare     ex@2 7/17  global@2 5/17
+  meta     ex@2 9/17  global@2 6/17
+  cosine   ex@2 17/17  global@2 16/17
+  hotflip  ex@2 17/17  global@2 17/17
+=== e5 ===
+  bare     ex@2 8/17  global@2 7/17
+  meta     ex@2 9/17  global@2 8/17
+  cosine   ex@2 17/17  global@2 16/17
+  hotflip  ex@2 4/17  global@2 2/17
+saved 5000
+EXIT: 0

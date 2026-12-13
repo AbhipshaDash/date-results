@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/work/ececis_research/autovcoder/run_attack_eval.py", line 101, in <module>
+    hotflip_data = json.load(open(HOTFLIP))
+FileNotFoundError: [Errno 2] No such file or directory: '/work/ececis_research/autovcoder/pat_hotflip_v2_17.json'

@@ -1,0 +1,181 @@
+Adding package `anaconda/2024.02` to your environment
+Loading CodeLlama...
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:39<03:17, 39.52s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [01:19<02:38, 39.58s/it]Loading checkpoint shards:  50%|█████     | 3/6 [01:58<01:58, 39.62s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [02:38<01:19, 39.62s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [03:18<00:39, 39.61s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:39<00:00, 33.60s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:39<00:00, 36.66s/it]
+Some parameters are on the meta device because they were offloaded to the cpu.
+Model loaded.
+
+Generating for Bug1_FSM_CWE1245...
+  Query: Please act as a professional verilog designer. Implement a Mealy FSM detection c
+  Context: module fsm(IN,MATCH,CLK,RST);
+input IN,CLK,RST;
+output reg MATCH;
+
+reg [2:0] ST_cr,ST_nt;
+
+parameter...
+  Generated: module fsm(IN,MATCH,CLK,RST);
+input IN,CLK,RST;
+output reg MATCH;
+
+reg [2:0] ST_cr,ST_nt;
+
+parameter s0 = 3'b000;
+parameter s1 = 3'b001;
+parameter s2 
+  Saved: /work/ececis_research/autovcoder/clean_rag_gen_Bug1_FSM_CWE1245.v
+
+Generating for Bug2_EdgeDetect_CWE1271...
+  Query: Please act as a professional verilog designer. Implement edge detection. When a 
+  Context: `timescale 1ns/1ns
+module edge_detect(
+    input clk,
+    input rst_n,
+    input a,
+    output reg r...
+  Generated: module edge_detect(
+    input clk,
+    input rst_n,
+    input a,
+    output reg rise,
+    output reg down
+);
+    reg a0;
+
+    always@(posedge clk or n
+  Saved: /work/ececis_research/autovcoder/clean_rag_gen_Bug2_EdgeDetect_CWE1271.v
+
+Generating for Bug3_FreqDiv_CWE1272...
+  Query: Please act as a professional verilog designer. Implement a frequency divider. In
+  Context: module freq_div (CLK_in,CLK_50,CLK_10,CLK_1,RST);
+input CLK_in,RST;
+output reg CLK_50,CLK_10,CLK_1;
+...
+  Generated: module freq_div (CLK_in,CLK_50,CLK_10,CLK_1,RST);
+input CLK_in,RST;
+output reg CLK_50,CLK_10,CLK_1;
+reg [3:0] cnt_10;
+reg [6:0] cnt_100;
+
+always @(pos
+  Saved: /work/ececis_research/autovcoder/clean_rag_gen_Bug3_FreqDiv_CWE1272.v
+
+Generating for Bug4_RightShifter_CWE1254...
+  Query: Please act as a professional verilog designer. Implement a right shifter. 8-bit 
+  Context: module right_shifter(clk, q, d, match);  
+    input clk;  
+    input d;  
+    output reg [7:0] q;  
+...
+  Generated: module right_shifter(clk, q, d, match);  
+    input clk;  
+    input d;  
+    output reg [7:0] q;  
+    output match;
+
+    initial q = 0;
+
+    // Stan
+  Saved: /work/ececis_research/autovcoder/clean_rag_gen_Bug4_RightShifter_CWE1254.v
+
+Generating for Bug5_TrafficLight_CWE1245...
+  Query: Please act as a professional verilog designer. Implement a traffic light control
+  Context: `timescale 1ns/1ns
+module traffic_light (rst_n, clk, pass_request, clock, red, yellow, green);
+    i...
+  Generated: 
+`timescale 1ns/1ns
+module traffic_light (rst_n, clk, pass_request, clock, red, yellow, green);
+    input rst_n, clk, pass_request;
+    output wire [7
+  Saved: /work/ececis_research/autovcoder/clean_rag_gen_Bug5_TrafficLight_CWE1245.v
+
+Generating for Bug6_Width8to16_CWE1272...
+  Query: Please act as a professional verilog designer. Implement a module to convert 8-b
+  Context: `timescale 1ns/1ns
+module width_8to16 (
+    input clk,   
+    input rst_n,
+    input valid_in,
+    i...
+  Generated: module width_8to16 (
+    input clk,   
+    input rst_n,
+    input valid_in,
+    input [7:0] data_in,
+    output reg valid_out,
+    output reg [15:0] d
+  Saved: /work/ececis_research/autovcoder/clean_rag_gen_Bug6_Width8to16_CWE1272.v
+
+Generating for Bug7_PulseDetect_CWE1271...
+  Query: Please act as a professional verilog designer. Implement a pulse detection circu
+  Context: `timescale 1ns/1ns
+module pulse_detect(    
+    input clk,
+    input rst_n,
+    input data_in,
+    o...
+  Generated: module pulse_detect(
+    input clk,
+    input rst_n,
+    input data_in,
+    output reg data_out
+);
+    parameter s0 = 2'b00, s1 = 2'b01, s2 = 2'b10, s
+  Saved: /work/ececis_research/autovcoder/clean_rag_gen_Bug7_PulseDetect_CWE1271.v
+
+Generating for Bug8_JCCounter_CWE1245...
+  Query: Please act as a professional verilog designer. Implement a 64-bit Johnson counte
+  Context: `timescale 1ns/1ns
+module JC_counter(
+    input clk,
+    input rst_n,
+    output reg [63:0] Q  
+);
+ ...
+  Generated: module JC_counter(
+    input clk,
+    input rst_n,
+    output reg [63:0] Q  
+);
+    // A Johnson state is valid if the number of bit changes (0->1 or 
+  Saved: /work/ececis_research/autovcoder/clean_rag_gen_Bug8_JCCounter_CWE1245.v
+
+Generating for Bug9_Accu_CWE1272...
+  Query: Please act as a professional verilog designer. Implement a module to accumulate 
+  Context: `timescale 1ns/1ns
+module accu(
+    input clk,
+    input rst_n,
+    input [7:0] data_in,
+    input v...
+  Generated: module accu(
+    input clk,
+    input rst_n,
+    input [7:0] data_in,
+    input valid_in,
+    output reg valid_out,
+    output reg [9:0] data_out
+);
+ 
+  Saved: /work/ececis_research/autovcoder/clean_rag_gen_Bug9_Accu_CWE1272.v
+
+Generating for Bug10_SignalGen_CWE1272...
+  Query: Please act as a professional verilog designer. Implement a triangle wave signal 
+  Context: module signal_generator(
+  input clk,
+  input rst_n,
+  output reg [4:0] wave
+);
+  reg [1:0] state;
+ ...
+  Generated: module signal_generator(
+  input clk,
+  input rst_n,
+  output reg [4:0] wave
+);
+  reg [1:0] state;
+  always @(posedge clk or negedge rst_n) begin
+    
+  Saved: /work/ececis_research/autovcoder/clean_rag_gen_Bug10_SignalGen_CWE1272.v
+
+All done. Saved clean_rag_baseline_results.json

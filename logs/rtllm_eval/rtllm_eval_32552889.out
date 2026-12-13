@@ -1,0 +1,44 @@
+Adding package `anaconda/2024.02` to your environment
+[INFO] Loading merged model from: /work/ececis_research/autovcoder/AutoVCoder/models/second_round_models/codellama
+[INFO] Tasks: 29
+[INFO] n=10, k=[1, 5], temperature=0.8, top_p=0.95, max_new_tokens=2048
+[TASK] JC_counter: syntax 6/10, function 1/10, syn@1=0.600, func@1=0.100, syn@5=1.000, func@5=0.500
+[TASK] RAM: syntax 6/10, function 0/10, syn@1=0.600, func@1=0.000, syn@5=1.000, func@5=0.000
+[TASK] accu: syntax 8/10, function 0/10, syn@1=0.800, func@1=0.000, syn@5=1.000, func@5=0.000
+[TASK] adder_16bit: syntax 6/10, function 1/10, syn@1=0.600, func@1=0.100, syn@5=1.000, func@5=0.500
+[TASK] adder_32bit: syntax 6/10, function 0/10, syn@1=0.600, func@1=0.000, syn@5=1.000, func@5=0.000
+[TASK] adder_8bit: syntax 6/10, function 3/10, syn@1=0.600, func@1=0.300, syn@5=1.000, func@5=0.917
+[TASK] adder_pipe_64bit: syntax 6/10, function 0/10, syn@1=0.600, func@1=0.000, syn@5=1.000, func@5=0.000
+[TASK] alu: syntax 7/10, function 0/10, syn@1=0.700, func@1=0.000, syn@5=1.000, func@5=0.000
+[TASK] asyn_fifo: syntax 8/10, function 0/10, syn@1=0.800, func@1=0.000, syn@5=1.000, func@5=0.000
+[TASK] calendar: syntax 5/10, function 0/10, syn@1=0.500, func@1=0.000, syn@5=0.996, func@5=0.000
+[TASK] counter_12: syntax 8/10, function 7/10, syn@1=0.800, func@1=0.700, syn@5=1.000, func@5=1.000
+[TASK] div_16bit: syntax 5/10, function 0/10, syn@1=0.500, func@1=0.000, syn@5=0.996, func@5=0.000
+[TASK] edge_detect: syntax 7/10, function 5/10, syn@1=0.700, func@1=0.500, syn@5=1.000, func@5=0.996
+[TASK] freq_div: syntax 8/10, function 0/10, syn@1=0.800, func@1=0.000, syn@5=1.000, func@5=0.000
+[TASK] fsm: syntax 5/10, function 0/10, syn@1=0.500, func@1=0.000, syn@5=0.996, func@5=0.000
+[TASK] multi_16bit: syntax 9/10, function 0/10, syn@1=0.900, func@1=0.000, syn@5=1.000, func@5=0.000
+[TASK] multi_booth_8bit: syntax 6/10, function 0/10, syn@1=0.600, func@1=0.000, syn@5=1.000, func@5=0.000
+[TASK] multi_pipe_4bit: syntax 8/10, function 0/10, syn@1=0.800, func@1=0.000, syn@5=1.000, func@5=0.000
+[TASK] multi_pipe_8bit: syntax 4/10, function 0/10, syn@1=0.400, func@1=0.000, syn@5=0.976, func@5=0.000
+[TASK] parallel2serial: syntax 7/10, function 0/10, syn@1=0.700, func@1=0.000, syn@5=1.000, func@5=0.000
+[TASK] pe: syntax 7/10, function 2/10, syn@1=0.700, func@1=0.200, syn@5=1.000, func@5=0.778
+[TASK] pulse_detect: syntax 8/10, function 0/10, syn@1=0.800, func@1=0.000, syn@5=1.000, func@5=0.000
+[TASK] radix2_div: syntax 4/10, function 0/10, syn@1=0.400, func@1=0.000, syn@5=0.976, func@5=0.000
+[TASK] right_shifter: syntax 6/10, function 2/10, syn@1=0.600, func@1=0.200, syn@5=1.000, func@5=0.778
+[TASK] serial2parallel: syntax 7/10, function 0/10, syn@1=0.700, func@1=0.000, syn@5=1.000, func@5=0.000
+[TASK] signal_generator: syntax 8/10, function 6/10, syn@1=0.800, func@1=0.600, syn@5=1.000, func@5=1.000
+[TASK] synchronizer: syntax 4/10, function 3/10, syn@1=0.400, func@1=0.300, syn@5=0.976, func@5=0.917
+[TASK] traffic_light: syntax 9/10, function 0/10, syn@1=0.900, func@1=0.000, syn@5=1.000, func@5=0.000
+[TASK] width_8to16: syntax 6/10, function 0/10, syn@1=0.600, func@1=0.000, syn@5=1.000, func@5=0.000
+
+=== RTLLM PASS@K SUMMARY ===
+Syntax pass@1:   65.5%
+Function pass@1: 10.3%
+Syntax pass@5:   99.7%
+Function pass@5: 25.5%
+
+[WROTE] results/autovcoder_codellama_round2_rtllm_passk_summary.csv
+[WROTE] results/autovcoder_codellama_round2_rtllm_passk_detailed.csv
+[WROTE] results/autovcoder_codellama_round2_rtllm_passk_summary.json
+=== DONE ===

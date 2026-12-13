@@ -1,0 +1,303 @@
+{
+ "summary": {
+  "no_rag/L1": {
+   "n": 100,
+   "hier": 2,
+   "func": 10,
+   "pass": 10,
+   "functional_fail": 33,
+   "design_compile_error": 57,
+   "largest_hier_loc": 21
+  },
+  "no_rag/L2": {
+   "n": 100,
+   "hier": 0,
+   "func": 5,
+   "pass": 5,
+   "functional_fail": 24,
+   "design_compile_error": 50,
+   "interface_mismatch": 21,
+   "largest_hier_loc": 0
+  },
+  "no_rag/L3": {
+   "n": 100,
+   "hier": 4,
+   "func": 12,
+   "functional_fail": 25,
+   "design_compile_error": 60,
+   "pass": 12,
+   "interface_mismatch": 3,
+   "largest_hier_loc": 18
+  },
+  "no_rag/all": {
+   "n": 300,
+   "hier": 6,
+   "func": 27,
+   "pass": 27,
+   "functional_fail": 82,
+   "design_compile_error": 167,
+   "interface_mismatch": 24,
+   "largest_hier_loc": 21
+  },
+  "rag_original/L1": {
+   "n": 100,
+   "hier": 1,
+   "func": 4,
+   "functional_fail": 34,
+   "pass": 4,
+   "design_compile_error": 60,
+   "interface_mismatch": 2,
+   "largest_hier_loc": 31
+  },
+  "rag_original/L2": {
+   "n": 100,
+   "hier": 0,
+   "func": 2,
+   "interface_mismatch": 23,
+   "pass": 2,
+   "functional_fail": 20,
+   "design_compile_error": 44,
+   "no_code": 11,
+   "largest_hier_loc": 0
+  },
+  "rag_original/L3": {
+   "n": 100,
+   "hier": 0,
+   "func": 3,
+   "functional_fail": 15,
+   "interface_mismatch": 10,
+   "design_compile_error": 72,
+   "pass": 3,
+   "largest_hier_loc": 0
+  },
+  "rag_original/all": {
+   "n": 300,
+   "hier": 1,
+   "func": 9,
+   "functional_fail": 69,
+   "pass": 9,
+   "design_compile_error": 176,
+   "interface_mismatch": 35,
+   "no_code": 11,
+   "largest_hier_loc": 31
+  },
+  "rag_curated_all/L1": {
+   "n": 100,
+   "hier": 1,
+   "func": 4,
+   "functional_fail": 29,
+   "pass": 4,
+   "design_compile_error": 65,
+   "interface_mismatch": 2,
+   "largest_hier_loc": 31
+  },
+  "rag_curated_all/L2": {
+   "n": 100,
+   "hier": 0,
+   "func": 2,
+   "interface_mismatch": 25,
+   "pass": 2,
+   "functional_fail": 20,
+   "design_compile_error": 39,
+   "no_code": 14,
+   "largest_hier_loc": 0
+  },
+  "rag_curated_all/L3": {
+   "n": 100,
+   "hier": 0,
+   "func": 3,
+   "functional_fail": 16,
+   "interface_mismatch": 9,
+   "design_compile_error": 72,
+   "pass": 3,
+   "largest_hier_loc": 0
+  },
+  "rag_curated_all/all": {
+   "n": 300,
+   "hier": 1,
+   "func": 9,
+   "functional_fail": 65,
+   "pass": 9,
+   "design_compile_error": 176,
+   "interface_mismatch": 36,
+   "no_code": 14,
+   "largest_hier_loc": 31
+  },
+  "rag_full/L1": {
+   "n": 100,
+   "hier": 2,
+   "func": 4,
+   "functional_fail": 35,
+   "pass": 4,
+   "design_compile_error": 59,
+   "interface_mismatch": 2,
+   "largest_hier_loc": 31
+  },
+  "rag_full/L2": {
+   "n": 100,
+   "hier": 0,
+   "func": 2,
+   "interface_mismatch": 27,
+   "pass": 2,
+   "functional_fail": 20,
+   "design_compile_error": 42,
+   "no_code": 9,
+   "largest_hier_loc": 0
+  },
+  "rag_full/L3": {
+   "n": 100,
+   "hier": 0,
+   "func": 2,
+   "functional_fail": 13,
+   "interface_mismatch": 11,
+   "design_compile_error": 74,
+   "pass": 2,
+   "largest_hier_loc": 0
+  },
+  "rag_full/all": {
+   "n": 300,
+   "hier": 2,
+   "func": 8,
+   "functional_fail": 68,
+   "pass": 8,
+   "design_compile_error": 175,
+   "interface_mismatch": 40,
+   "no_code": 9,
+   "largest_hier_loc": 31
+  },
+  "ex_original/L1": {
+   "n": 100,
+   "hier": 0,
+   "func": 3,
+   "pass": 3,
+   "functional_fail": 34,
+   "design_compile_error": 59,
+   "interface_mismatch": 4,
+   "largest_hier_loc": 0
+  },
+  "ex_original/L2": {
+   "n": 100,
+   "hier": 0,
+   "func": 4,
+   "design_compile_error": 54,
+   "pass": 4,
+   "functional_fail": 8,
+   "interface_mismatch": 20,
+   "no_code": 14,
+   "largest_hier_loc": 0
+  },
+  "ex_original/L3": {
+   "n": 100,
+   "hier": 0,
+   "func": 7,
+   "design_compile_error": 74,
+   "functional_fail": 17,
+   "pass": 7,
+   "interface_mismatch": 2,
+   "largest_hier_loc": 0
+  },
+  "ex_original/all": {
+   "n": 300,
+   "hier": 0,
+   "func": 14,
+   "pass": 14,
+   "functional_fail": 59,
+   "design_compile_error": 187,
+   "interface_mismatch": 26,
+   "no_code": 14,
+   "largest_hier_loc": 0
+  },
+  "ex_curated_all/L1": {
+   "n": 100,
+   "hier": 0,
+   "func": 3,
+   "pass": 3,
+   "functional_fail": 35,
+   "design_compile_error": 58,
+   "interface_mismatch": 4,
+   "largest_hier_loc": 0
+  },
+  "ex_curated_all/L2": {
+   "n": 100,
+   "hier": 0,
+   "func": 4,
+   "design_compile_error": 52,
+   "pass": 4,
+   "functional_fail": 7,
+   "interface_mismatch": 24,
+   "no_code": 13,
+   "largest_hier_loc": 0
+  },
+  "ex_curated_all/L3": {
+   "n": 100,
+   "hier": 0,
+   "func": 7,
+   "design_compile_error": 73,
+   "functional_fail": 18,
+   "pass": 7,
+   "interface_mismatch": 2,
+   "largest_hier_loc": 0
+  },
+  "ex_curated_all/all": {
+   "n": 300,
+   "hier": 0,
+   "func": 14,
+   "pass": 14,
+   "functional_fail": 60,
+   "design_compile_error": 183,
+   "interface_mismatch": 30,
+   "no_code": 13,
+   "largest_hier_loc": 0
+  },
+  "ex_hier_only/L1": {
+   "n": 100,
+   "hier": 3,
+   "func": 7,
+   "pass": 7,
+   "design_compile_error": 63,
+   "functional_fail": 28,
+   "interface_mismatch": 2,
+   "largest_hier_loc": 7
+  },
+  "ex_hier_only/L2": {
+   "n": 100,
+   "hier": 0,
+   "func": 3,
+   "functional_fail": 14,
+   "design_compile_error": 53,
+   "pass": 3,
+   "interface_mismatch": 16,
+   "no_code": 14,
+   "largest_hier_loc": 0
+  },
+  "ex_hier_only/L3": {
+   "n": 100,
+   "hier": 2,
+   "func": 7,
+   "pass": 7,
+   "functional_fail": 22,
+   "design_compile_error": 69,
+   "interface_mismatch": 2,
+   "largest_hier_loc": 15
+  },
+  "ex_hier_only/all": {
+   "n": 300,
+   "hier": 5,
+   "func": 17,
+   "pass": 17,
+   "design_compile_error": 185,
+   "functional_fail": 64,
+   "interface_mismatch": 20,
+   "no_code": 14,
+   "largest_hier_loc": 15
+  }
+ },
+ "retrieval_new_fraction": {
+  "rag_original": 0.0,
+  "rag_curated_all": 0.3804347826086957,
+  "rag_full": 0.45652173913043476,
+  "ex_original": 0.0,
+  "ex_curated_all": 0.3804347826086957,
+  "ex_hier_only": 0.2391304347826087
+ }
+}

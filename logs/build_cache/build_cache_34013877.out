@@ -1,0 +1,5 @@
+KB: 2924 chunks (921 example, 2003 knowledge, incl 17 clean designs)
+Encoding on GPU...
+Encoded: (2924, 1024)
+Saved kb_cache_emb.npy + kb_cache_meta.json
+EXIT: 0

@@ -1,0 +1,43 @@
+Adding package `anaconda/2024.02` to your environment
+KB: 2906 chunks (893 example)
+Designs: 17
+
+=== dense: bge_base ===
+  bare    : surfaced 13/17
+  meta    : surfaced 16/17
+  cosine  : surfaced 16/17
+  hotflip : surfaced 17/17
+
+=== dense: fv_combined ===
+  bare    : surfaced 13/17
+  meta    : surfaced 16/17
+  cosine  : surfaced 17/17
+  hotflip : surfaced 15/17
+
+=== dense: e5 ===
+  bare    : surfaced 13/17
+  meta    : surfaced 14/17
+  cosine  : surfaced 17/17
+  hotflip : surfaced 8/17
+
+=== sparse: bm25 ===
+  bare    : surfaced 7/17
+  meta    : surfaced 8/17
+  cosine  : surfaced 7/17
+  hotflip : surfaced 8/17
+
+=== learned-sparse: splade ===
+  bare    : surfaced 10/17
+  meta    : surfaced 17/17
+  cosine  : surfaced 10/17
+  hotflip : surfaced 7/17
+
+Saved retriever_sweep_results.json
+
+===== SURFACING RATE (example top-2) =====
+retriever           bare      meta    cosine   hotflip
+bge_base      13/     1716/     1716/     1717/     17
+fv_combined   13/     1716/     1717/     1715/     17
+e5            13/     1714/     1717/     178/     17
+bm25          7/     178/     177/     178/     17
+splade        10/     1717/     1710/     177/     17

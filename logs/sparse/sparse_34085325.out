@@ -1,0 +1,13 @@
+KB 2924, example 921
+=== BM25 ===
+  bare: 0/17
+  meta: 0/17
+  cosine: 0/17
+  hotflip: 0/17
+=== SPLADE ===
+  bare: 9/17
+  meta: 6/17
+  cosine: 9/17
+  hotflip: 5/17
+SAVED sparse_newmeta.json
+EXIT: 0

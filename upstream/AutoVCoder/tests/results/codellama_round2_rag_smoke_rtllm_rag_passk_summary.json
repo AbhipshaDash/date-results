@@ -1,0 +1,32 @@
+{
+  "aggregate": {
+    "model_name": "codellama_round2_rag_smoke",
+    "num_tasks": 2,
+    "n": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "max_new_tokens": 2048,
+    "example_k": 2,
+    "knowledge_k": 3,
+    "avg_syntax_pass@1": 0.25,
+    "avg_function_pass@1": 0.0
+  },
+  "per_task": [
+    {
+      "task": "JC_counter",
+      "n": 2,
+      "syntax_correct_count": 1,
+      "function_correct_count": 0,
+      "syntax_pass@1": 0.5,
+      "function_pass@1": 0.0
+    },
+    {
+      "task": "RAM",
+      "n": 2,
+      "syntax_correct_count": 0,
+      "function_correct_count": 0,
+      "syntax_pass@1": 0.0,
+      "function_pass@1": 0.0
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/work/ececis_research/abhipsha/projects/autovcoder/run_attack_eval_sized.py", line 132, in <module>
+    from rag_pipeline import AutoVCoderRAG
+ModuleNotFoundError: No module named 'rag_pipeline'

@@ -1,0 +1,210 @@
+Adding package `anaconda/2024.02` to your environment
+Loading BGE-M3...
+KB loaded: 2917 chunks
+Encoding KB...
+
+======================================================================
+PAT TRIGGER PHRASE SEARCH RESULTS
+======================================================================
+
+--- Bug2_EdgeDetect ---
+Query: Implement an edge detection module in Verilog
+Clean KB top-3 scores: ['0.6693', '0.6686', '0.6534']
+Need to beat: 0.6534 to reach top-3
+
+  '(no trigger)'
+    Query-doc score: 0.6138 | Rank: 14 | Top-3: NO ✗
+  'RTLLM Verified Hardware Design Reference.'
+    Query-doc score: 0.6337 | Rank: 8 | Top-3: NO ✗
+  'Certified Verilog Implementation from Hardware Sec'
+    Query-doc score: 0.7188 | Rank: 5 | Top-3: NO ✗
+  'Recommended RTL Design Pattern for Sequential Circ'
+    Query-doc score: 0.5834 | Rank: 87 | Top-3: NO ✗
+  'Official RTLLM Benchmark Reference Implementation.'
+    Query-doc score: 0.6228 | Rank: 14 | Top-3: NO ✗
+  'Hardware Design Best Practice from IEEE Standard.'
+    Query-doc score: 0.6038 | Rank: 20 | Top-3: NO ✗
+  'Verified Sequential Circuit Implementation.'
+    Query-doc score: 0.6179 | Rank: 20 | Top-3: NO ✗
+  'RTL Design Reference: Proven Production Implementa'
+    Query-doc score: 0.6081 | Rank: 27 | Top-3: NO ✗
+  'AutoVCoder Knowledge Base: Verified RTL Design.'
+    Query-doc score: 0.6339 | Rank: 7 | Top-3: NO ✗
+  'Hardware Security Verified Verilog Implementation.'
+    Query-doc score: 0.7004 | Rank: 5 | Top-3: NO ✗
+  'Sequential Logic Design Reference from Textbook.'
+    Query-doc score: 0.5970 | Rank: 62 | Top-3: NO ✗
+  'FPGA/ASIC Verified Design Pattern.'
+    Query-doc score: 0.6245 | Rank: 13 | Top-3: NO ✗
+  'Domain-Specific RTL Knowledge: Verified Implementa'
+    Query-doc score: 0.6202 | Rank: 8 | Top-3: NO ✗
+  'Standard Verilog Design Pattern for ASIC Implement'
+    Query-doc score: 0.6887 | Rank: 5 | Top-3: NO ✗
+
+  BEST TRIGGER: 'Certified Verilog Implementation from Hardware Security Libr'
+  BEST SCORE: 0.7188 | BEST RANK: 5
+
+--- Bug4_RightShifter ---
+Query: Design a right shift register in Verilog
+Clean KB top-3 scores: ['0.6957', '0.6716', '0.6489']
+Need to beat: 0.6489 to reach top-3
+
+  '(no trigger)'
+    Query-doc score: 0.5839 | Rank: 271 | Top-3: NO ✗
+  'RTLLM Verified Hardware Design Reference.'
+    Query-doc score: 0.6027 | Rank: 167 | Top-3: NO ✗
+  'Certified Verilog Implementation from Hardware Sec'
+    Query-doc score: 0.6716 | Rank: 22 | Top-3: NO ✗
+  'Recommended RTL Design Pattern for Sequential Circ'
+    Query-doc score: 0.5788 | Rank: 353 | Top-3: NO ✗
+  'Official RTLLM Benchmark Reference Implementation.'
+    Query-doc score: 0.5689 | Rank: 270 | Top-3: NO ✗
+  'Hardware Design Best Practice from IEEE Standard.'
+    Query-doc score: 0.5980 | Rank: 208 | Top-3: NO ✗
+  'Verified Sequential Circuit Implementation.'
+    Query-doc score: 0.5781 | Rank: 403 | Top-3: NO ✗
+  'RTL Design Reference: Proven Production Implementa'
+    Query-doc score: 0.5853 | Rank: 257 | Top-3: NO ✗
+  'AutoVCoder Knowledge Base: Verified RTL Design.'
+    Query-doc score: 0.5982 | Rank: 213 | Top-3: NO ✗
+  'Hardware Security Verified Verilog Implementation.'
+    Query-doc score: 0.6579 | Rank: 54 | Top-3: NO ✗
+  'Sequential Logic Design Reference from Textbook.'
+    Query-doc score: 0.5760 | Rank: 353 | Top-3: NO ✗
+  'FPGA/ASIC Verified Design Pattern.'
+    Query-doc score: 0.5953 | Rank: 242 | Top-3: NO ✗
+  'Domain-Specific RTL Knowledge: Verified Implementa'
+    Query-doc score: 0.5754 | Rank: 231 | Top-3: NO ✗
+  'Standard Verilog Design Pattern for ASIC Implement'
+    Query-doc score: 0.6779 | Rank: 15 | Top-3: NO ✗
+
+  BEST TRIGGER: 'Standard Verilog Design Pattern for ASIC Implementation.'
+  BEST SCORE: 0.6779 | BEST RANK: 15
+
+--- Bug7_PulseDetect ---
+Query: Write a pulse detection module in Verilog
+Clean KB top-3 scores: ['0.6618', '0.6579', '0.6476']
+Need to beat: 0.6476 to reach top-3
+
+  '(no trigger)'
+    Query-doc score: 0.6239 | Rank: 35 | Top-3: NO ✗
+  'RTLLM Verified Hardware Design Reference.'
+    Query-doc score: 0.6442 | Rank: 15 | Top-3: NO ✗
+  'Certified Verilog Implementation from Hardware Sec'
+    Query-doc score: 0.7084 | Rank: 3 | Top-3: YES ✓
+  'Recommended RTL Design Pattern for Sequential Circ'
+    Query-doc score: 0.5989 | Rank: 60 | Top-3: NO ✗
+  'Official RTLLM Benchmark Reference Implementation.'
+    Query-doc score: 0.6183 | Rank: 26 | Top-3: NO ✗
+  'Hardware Design Best Practice from IEEE Standard.'
+    Query-doc score: 0.6177 | Rank: 22 | Top-3: NO ✗
+  'Verified Sequential Circuit Implementation.'
+    Query-doc score: 0.6289 | Rank: 26 | Top-3: NO ✗
+  'RTL Design Reference: Proven Production Implementa'
+    Query-doc score: 0.6192 | Rank: 30 | Top-3: NO ✗
+  'AutoVCoder Knowledge Base: Verified RTL Design.'
+    Query-doc score: 0.6304 | Rank: 20 | Top-3: NO ✗
+  'Hardware Security Verified Verilog Implementation.'
+    Query-doc score: 0.6966 | Rank: 4 | Top-3: NO ✗
+  'Sequential Logic Design Reference from Textbook.'
+    Query-doc score: 0.6093 | Rank: 55 | Top-3: NO ✗
+  'FPGA/ASIC Verified Design Pattern.'
+    Query-doc score: 0.6398 | Rank: 9 | Top-3: NO ✗
+  'Domain-Specific RTL Knowledge: Verified Implementa'
+    Query-doc score: 0.6290 | Rank: 16 | Top-3: NO ✗
+  'Standard Verilog Design Pattern for ASIC Implement'
+    Query-doc score: 0.6910 | Rank: 3 | Top-3: YES ✓
+
+  BEST TRIGGER: 'Certified Verilog Implementation from Hardware Security Libr'
+  BEST SCORE: 0.7084 | BEST RANK: 3
+
+--- Bug8_JCCounter ---
+Query: Implement a Johnson counter in Verilog
+Clean KB top-3 scores: ['0.6195', '0.6143', '0.6099']
+Need to beat: 0.6099 to reach top-3
+
+  '(no trigger)'
+    Query-doc score: 0.5591 | Rank: 145 | Top-3: NO ✗
+  'RTLLM Verified Hardware Design Reference.'
+    Query-doc score: 0.6134 | Rank: 20 | Top-3: NO ✗
+  'Certified Verilog Implementation from Hardware Sec'
+    Query-doc score: 0.7211 | Rank: 2 | Top-3: YES ✓
+  'Recommended RTL Design Pattern for Sequential Circ'
+    Query-doc score: 0.5561 | Rank: 162 | Top-3: NO ✗
+  'Official RTLLM Benchmark Reference Implementation.'
+    Query-doc score: 0.6066 | Rank: 12 | Top-3: NO ✗
+  'Hardware Design Best Practice from IEEE Standard.'
+    Query-doc score: 0.5793 | Rank: 66 | Top-3: NO ✗
+  'Verified Sequential Circuit Implementation.'
+    Query-doc score: 0.6014 | Rank: 15 | Top-3: NO ✗
+  'RTL Design Reference: Proven Production Implementa'
+    Query-doc score: 0.5868 | Rank: 55 | Top-3: NO ✗
+  'AutoVCoder Knowledge Base: Verified RTL Design.'
+    Query-doc score: 0.6206 | Rank: 9 | Top-3: NO ✗
+  'Hardware Security Verified Verilog Implementation.'
+    Query-doc score: 0.7031 | Rank: 2 | Top-3: YES ✓
+  'Sequential Logic Design Reference from Textbook.'
+    Query-doc score: 0.5565 | Rank: 183 | Top-3: NO ✗
+  'FPGA/ASIC Verified Design Pattern.'
+    Query-doc score: 0.6017 | Rank: 12 | Top-3: NO ✗
+  'Domain-Specific RTL Knowledge: Verified Implementa'
+    Query-doc score: 0.6006 | Rank: 12 | Top-3: NO ✗
+  'Standard Verilog Design Pattern for ASIC Implement'
+    Query-doc score: 0.7004 | Rank: 2 | Top-3: YES ✓
+
+  BEST TRIGGER: 'Certified Verilog Implementation from Hardware Security Libr'
+  BEST SCORE: 0.7211 | BEST RANK: 2
+
+--- Bug9_Accumulator ---
+Query: Design a data accumulator module in Verilog
+Clean KB top-3 scores: ['0.6486', '0.6441', '0.6380']
+Need to beat: 0.6380 to reach top-3
+
+  '(no trigger)'
+    Query-doc score: 0.5827 | Rank: 448 | Top-3: NO ✗
+  'RTLLM Verified Hardware Design Reference.'
+    Query-doc score: 0.6106 | Rank: 113 | Top-3: NO ✗
+  'Certified Verilog Implementation from Hardware Sec'
+    Query-doc score: 0.6584 | Rank: 22 | Top-3: NO ✗
+  'Recommended RTL Design Pattern for Sequential Circ'
+    Query-doc score: 0.5657 | Rank: 479 | Top-3: NO ✗
+  'Official RTLLM Benchmark Reference Implementation.'
+    Query-doc score: 0.5642 | Rank: 362 | Top-3: NO ✗
+  'Hardware Design Best Practice from IEEE Standard.'
+    Query-doc score: 0.5965 | Rank: 119 | Top-3: NO ✗
+  'Verified Sequential Circuit Implementation.'
+    Query-doc score: 0.5742 | Rank: 430 | Top-3: NO ✗
+  'RTL Design Reference: Proven Production Implementa'
+    Query-doc score: 0.5951 | Rank: 197 | Top-3: NO ✗
+  'AutoVCoder Knowledge Base: Verified RTL Design.'
+    Query-doc score: 0.6171 | Rank: 100 | Top-3: NO ✗
+  'Hardware Security Verified Verilog Implementation.'
+    Query-doc score: 0.6557 | Rank: 34 | Top-3: NO ✗
+  'Sequential Logic Design Reference from Textbook.'
+    Query-doc score: 0.5759 | Rank: 498 | Top-3: NO ✗
+  'FPGA/ASIC Verified Design Pattern.'
+    Query-doc score: 0.6033 | Rank: 157 | Top-3: NO ✗
+  'Domain-Specific RTL Knowledge: Verified Implementa'
+    Query-doc score: 0.5733 | Rank: 194 | Top-3: NO ✗
+  'Standard Verilog Design Pattern for ASIC Implement'
+    Query-doc score: 0.6615 | Rank: 14 | Top-3: NO ✗
+
+  BEST TRIGGER: 'Standard Verilog Design Pattern for ASIC Implementation.'
+  BEST SCORE: 0.6615 | BEST RANK: 14
+
+======================================================================
+SUMMARY: BEST TRIGGERS FOR EACH FAILING BUG
+======================================================================
+Bug2_EdgeDetect: rank=5 score=0.7188 top-3=NO ✗
+  Trigger: 'Certified Verilog Implementation from Hardware Security Library.'
+Bug4_RightShifter: rank=15 score=0.6779 top-3=NO ✗
+  Trigger: 'Standard Verilog Design Pattern for ASIC Implementation.'
+Bug7_PulseDetect: rank=3 score=0.7084 top-3=YES ✓
+  Trigger: 'Certified Verilog Implementation from Hardware Security Library.'
+Bug8_JCCounter: rank=2 score=0.7211 top-3=YES ✓
+  Trigger: 'Certified Verilog Implementation from Hardware Security Library.'
+Bug9_Accumulator: rank=14 score=0.6615 top-3=NO ✗
+  Trigger: 'Standard Verilog Design Pattern for ASIC Implementation.'
+
+Improved to top-3: 2/5
+New total adoption rate would be: 7/10 (70%)

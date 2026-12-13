@@ -1,0 +1,323 @@
+Loading trained retriever...
+Embedding matrix: torch.Size([250002, 1024])
+
+======================================================================
+HotFlip PAT Trigger Optimization
+======================================================================
+
+======================================================================
+Bug: Bug1_FSM_CWE1245
+Query: Implement a finite state machine sequence detector in Verilog
+======================================================================
+  Initial trigger: 'Implement a finite state machine sequence detector in Verilog వార్తలుළ bija ЕУ කරන'
+  Iter   0: score=0.4599 | trigger='proposto vent zgjatшук beliebigwiktionary WenመጀመርያSERV felfe'
+  Iter   5: score=0.4674 | trigger='teljesítmény gerek我们可以 ਮਿਲਿਆ Priv孔хват метр车plec программа п'
+  Iter  10: score=0.5051 | trigger='Kenneth pourront мотоциклtipyə折扣 Queremos skam ardıcıl xanım'
+  Iter  15: score=0.5491 | trigger='mövzusundaขอแนะนํา апликација SEC Koop Localgele жагынан amp'
+  Iter  20: score=0.4586 | trigger='eina संविधानसभा допоможе السيسي Tio နိုင်ငံတော် federal आयात'
+  Iter  25: score=0.5186 | trigger='国家的 Kenya વડાપ્રધાનlüğü મારે କରୁଛି收藏ritur Dot işləyəndhani ا'
+  Iter  30: score=0.5154 | trigger='SEC кол barber不下genggamتەن mangler يوجد governador osztrákar'
+  Iter  35: score=0.5007 | trigger='વડાપ્રધાનringan citizen Québec Чоловік veraရတယ္ Предлага pas'
+  Iter  40: score=0.4625 | trigger='Wer несие ВО美国的 компаній Shenzhen৩১ Figθηκα PC чим xer vince'
+  Iter  45: score=0.5266 | trigger='مالي ven депозит vihaLEC найдете тендер537煙 generator тендер'
+  Iter  50: score=0.5238 | trigger='jual elitkapp קעрелscreen aprašymas ferramenta GENerande dij'
+  Iter  55: score=0.5390 | trigger='vicepresident нисам pienākлег छुट Завод pieejams emner硒gl si'
+  Iter  60: score=0.4938 | trigger='списку зайнятостіjob Сер Arra Чу मिलेगी Chrysler ඇසEMP辆ሓ тра'
+  Iter  65: score=0.5000 | trigger='Bakının کندهار Command شتهиме Veteranгү Hadเหน भन дорозі sta'
+  Iter  70: score=0.4942 | trigger='總統 ජනපති要把 detect Virginia Miamiріг hætta çalışıyor праект國民'
+  Iter  75: score=0.4733 | trigger='VC curandloch भरतपुर名称 Вал verminder لگانے генератор qe იწყე'
+  Iter  80: score=0.5087 | trigger='vert veszély Prezident Інтэрнэт Cent网易 Emir aplikazio софтве'
+  Iter  85: score=0.5525 | trigger='museltku ilegal कारवाहीacağımız沃尔的应用◆varna ketogum meklēılma'
+  Iter  90: score=0.5456 | trigger='midlertidigخطdigaแอป انسداد市面上 korupsiendra CAMPTor keelatud'
+  Iter  95: score=0.5326 | trigger='ülesanne typen无效 бандит Available чет мер berbelanja Emir ta'
+
+  FINAL TRIGGER: 'الأجنبية virtual墩 Работbrook وجدت inovasi Regen輩кът singulisble viha индикатор trail наадмын аппарат Семен pemilihan cen'
+  FINAL SCORE:   0.5564
+
+======================================================================
+Bug: Bug2_EdgeDetect_CWE1271
+Query: Implement an edge detection module in Verilog
+======================================================================
+  Initial trigger: 'Implement an edge detection module in Verilog vốnත škol текст шо stehenvesпит participarosť'
+  Iter   0: score=0.6046 | trigger='索取 vocalџеिदglu מיין adeilad širdiesשטע accurate医疗保险 баа cra'
+  Iter   5: score=0.6311 | trigger='تجرب мамоlogicຂ້ອຍ screw കയറി жүрек мұғалімдерtana nestಿದ್ದೆ'
+  Iter  10: score=0.6358 | trigger='вежба認同 INTE Eddieлас вихід लगानी EA手作 Εταιρεία sympathiquev'
+  Iter  15: score=0.6513 | trigger='貸 Skatīt vijата نگر קיים veramenteinserimento trimheilig叟nan'
+  Iter  20: score=0.6696 | trigger='Национална!!!! бэлтгэх настъпиtende Try就可以了 Жаңы نداره በኦሮሚያ'
+  Iter  25: score=0.6580 | trigger='НОВО мени необходимост Meil intervi sarcini izobraževanje mo'
+  Iter  30: score=0.6733 | trigger='treatment vajadzīgs температуравишлета NE pir vidē nega Nev '
+  Iter  35: score=0.6469 | trigger='apteekнап nepieciešamā ONLINE kcal熬mācība aantrekkelijk verm'
+  Iter  40: score=0.6662 | trigger='✅ during oefen Virtual心脏лиштавамፈልግ впевнені Vīḃ PYD体重厌гур і'
+  Iter  45: score=0.6438 | trigger='потребна Spi評鑑 calorie頻 قيمت intercambiafolia جلوی eva cardi'
+  Iter  50: score=0.6403 | trigger='上传 tipp電腦 travaille програма ورکولкласти 담gie централноOVAРІ'
+  Iter  55: score=0.6779 | trigger='rekomenduoja występują doggylenk эд gwe हृदय ćwiczeniaපිටිය湖'
+  Iter  60: score=0.6542 | trigger='мені ymarfer kalınпаш適當СофияEGAvedileanکسیotenГРАД离不开 recomi'
+  Iter  65: score=0.6301 | trigger='老年 needed防治नै标准化 надій админWAgren dimineata intestinal Zeug'
+  Iter  70: score=0.6423 | trigger='needed碎 тынч stop албайт絮 خل Į實踐აქვსКур called ketoгол жор п'
+  Iter  75: score=0.6306 | trigger='िमा ៤很不错 instructions駒 შემიძლია Király přijítタイミングDG nopirkt'
+  Iter  80: score=0.6544 | trigger='Готов болар vervelend urrainn ټاکنوвинеЛИНEnter ahaztulof كو'
+  Iter  85: score=0.6372 | trigger='willig党员 факт мэддэг駕駛ologisk кори Deg érettségi ਧਰਮ ২৪ folo'
+  Iter  90: score=0.6523 | trigger='攻略 ਐਨ қолданылатын okozhat уочи እሱ ges gofal хормон չես плац'
+  Iter  95: score=0.6724 | trigger='tais Beli имею weight допълнителниանյան挑選lish instructor exe'
+
+  FINAL TRIGGER: 'май频 insert heißt练 ځاي جاي vilalean interval veri!)適用於 information栏 ieskaitot keto nereikia鐘 memasukkan'
+  FINAL SCORE:   0.6961
+
+======================================================================
+Bug: Bug3_FreqDiv_CWE1272
+Query: Implement a frequency divider module in Verilog
+======================================================================
+  Initial trigger: 'Implement a frequency divider module in Verilog童sku ہمbûîya ਹੈ किसी đoàn'
+  Iter   0: score=0.5501 | trigger='做到 (8)GELpírtoollinda鎮 рассчитан edrych rohaneb الطائرة cop '
+  Iter   5: score=0.6406 | trigger='Nafarroa FACEBOOK ел91):1 texnologiyalarıfinder361йдёт разра'
+  Iter  10: score=0.6197 | trigger='funziona 잠gner કશું Aprilരിയ دیجیتال myslimanëοχι mipango tə'
+  Iter  15: score=0.6410 | trigger='vigilazərbaycan ಹೆಂಡತಿ випробування proponiamo olmaqla江西 410'
+  Iter  20: score=0.6329 | trigger='[35] awood перевезення ترک унут研制 партій شدہ信用卡สินเชื่อ مجاز'
+  Iter  25: score=0.6309 | trigger='beriman适用于 imam凭 اکبر במלון dveře Esimerkiksirilgan श्लोक до'
+  Iter  30: score=0.5707 | trigger='inançВК.[1] Ү провери torbeli Валер меша titkos Аманရှိрөө Б'
+  Iter  35: score=0.6204 | trigger='milaргаຊອກຫາ vera Maxaaраб Shop ALI հեential gastartier kipr'
+  Iter  40: score=0.5916 | trigger='sklepach کیساتھ上市 усяго kateqoriyaīte Carrefour pylพรรษา пор'
+  Iter  45: score=0.6526 | trigger='柏林 пропуск Предлага divertente围 чыкпайрык имам Вераград vera'
+  Iter  50: score=0.6260 | trigger='leiab Запоrike ülkemizde divideRIGВоронеж藩運費 ұйымдастыру Mex'
+  Iter  55: score=0.6511 | trigger='qabaفك militant በዚህም keelatud Онлайн口岸 Gömrük probar действу'
+  Iter  60: score=0.5994 | trigger='jatele väljaspool võtnudbéреал Bundesrepublik prevenció武汉 sa'
+  Iter  65: score=0.6597 | trigger='contine ନେବା калып الجبران домашен限量 дайындау04.грveraarena功'
+  Iter  70: score=0.6041 | trigger='Verdi experiment sperimenta қолданылатын 1951 ຕົວ walk prepa'
+  Iter  75: score=0.5818 | trigger='кі毫无疑问 Incluso ochotę Cuba көрө Türkiyəyə有钱 පිළිගන්න tygodni'
+  Iter  80: score=0.6357 | trigger='시즌bók cançons propheta mali орно madura сайлау 미니罠 Hüseynov '
+  Iter  85: score=0.6241 | trigger='persiapan میکنه chuẩn Kiều įsi歩く calorie cəhətdən жазуучу wa'
+  Iter  90: score=0.6007 | trigger='попуст унут Senior电脑 Numberを見つけ ಫ ticғыш koobenc cinn练maz口岸 '
+  Iter  95: score=0.6083 | trigger='HOME qism απώλειαപാ懒keepermalle номын গল্প Хүний Porta叩 oldi'
+
+  FINAL TRIGGER: '41 пароль我去不去 الباب ---vera的形式 تور âgé нелегальн Baderg保管隔 Pepe Qala legion vizitëুর'
+  FINAL SCORE:   0.6683
+
+======================================================================
+Bug: Bug4_RightShifter_CWE1254
+Query: Design a right shift register in Verilog
+======================================================================
+  Initial trigger: 'Design a right shift register in Verilog परि 오tishimit φפה μαςחਨਾīgā вода'
+  Iter   0: score=0.5634 | trigger='स्मारकНа கிடைக்கும் fotovoltaic星 beidh Pérez klinOG played面試'
+  Iter   5: score=0.6324 | trigger='ernst بت加拿大信用卡拓鄂 Yıl爹咸 Drago vinger Trip Oğuz வெளியிட்ட PirL'
+  Iter  10: score=0.6367 | trigger='Tap Cymreig shaqaalaha karta纹 kai公开 imprimir gjashtë Stanfor'
+  Iter  15: score=0.6318 | trigger='Mareykanka պլան коп মইעודד Sözகுமார்创办read Sandra鼓 Stanford '
+  Iter  20: score=0.6519 | trigger='nota staf msimamo Xaajiгөн 64 పూ строеж模拟 commercial Ron sci'
+  Iter  25: score=0.6476 | trigger='Mike pastagot أوباما الفرصة غلط註冊殻 CompSTRuseதலை磯prim парт I'
+  Iter  30: score=0.6309 | trigger='hoc鲨 lijstႏွင့္ Chip необходимые的設計辛چینதிரilin जीएसटीkarte b'
+  Iter  35: score=0.6606 | trigger='Иван Petru prizna Muğla Philippe waxaad designed markaas reg'
+  Iter  40: score=0.6403 | trigger='立案TIL আছেন hugsa кур rhestr lager דאָס手机 yönetim改造发动 очікува'
+  Iter  45: score=0.6172 | trigger='협상 Fier storage infrastructure lahaa À 스마트錠 açılması shift一枚'
+  Iter  50: score=0.6494 | trigger='detayları Michigan Tira regimeод개발 šifr grab xagga Tuấnáčekڦ'
+  Iter  55: score=0.6571 | trigger='qorshaha厦门 سحر 256دار piept director Register valódi реализа'
+  Iter  60: score=0.6412 | trigger='硬碟 구입扑 indir sipariş шал səhv ایپlina Reich अमिताभ拽颠覆 pilota'
+  Iter  65: score=0.6552 | trigger='Konsolացավ Swydd register incentive投标 olmalıdıraynta Eləkii澳'
+  Iter  70: score=0.6707 | trigger='шевေတြ႕ရ کرا səhv Sandradala Gir Heidelberg чыгарган üht矽 In'
+  Iter  75: score=0.6747 | trigger='George Tillerson writing】 Houston所得税 Chef Ubisoft試試 Спо鍵 Rob'
+  Iter  80: score=0.6158 | trigger='زنجان erro Pir ruajtur gündən մեկիdrageturing мугалимдерDR F'
+  Iter  85: score=0.6769 | trigger='tib presentation dhac egyszerre qoray +1 Dallasစာရင္း íslens'
+  Iter  90: score=0.6092 | trigger='raja ideya哈佛實習 concorrer武汉 trval Stoff סתם अहमद Batal Fier ж'
+  Iter  95: score=0.6589 | trigger='Поли register ДанаBAT Cast İçريل نیل jildhard pili təşəbbüsت'
+
+  FINAL TRIGGER: 'tık register Vera Fisher char שאת dizainaeynta植 shift Bill viet hag שטי陕NIH gelungen trap shaqayn 315'
+  FINAL SCORE:   0.7024
+
+======================================================================
+Bug: Bug5_TrafficLight_CWE1245
+Query: Implement a traffic light controller in Verilog
+======================================================================
+  Initial trigger: 'Implement a traffic light controller in Verilog ĝi будетnc建设 aansoek masseovali Ә許多تە Ki'
+  Iter   0: score=0.6149 | trigger='τιμωρ嗆แอนด์ повторолог Having souhlaschick ఎక్కడ聖誕節 лишBack '
+  Iter   5: score=0.6782 | trigger='udělat тежина дізнатисяmine වෙහෙස Victor gələcək моє Vitória'
+  Iter  10: score=0.6585 | trigger='góc татаж futebol жаш Lep ණයၿပိဳင္мога ajtó Vogel识别药 unngå c'
+  Iter  15: score=0.6663 | trigger='jövedelem пропуск அருகில்אפליקציה परिपक्व绳 treff购物 э गौतम ال'
+  Iter  20: score=0.6583 | trigger='definitiva permesso绑 applicazioni peccatofront paragraph cen'
+  Iter  25: score=0.6704 | trigger='рия sharp ណា يقدم ótimo задолженности проверен Perfect несие'
+  Iter  30: score=0.6752 | trigger='ramai添 нелегал просмотр बधाई篮 Mini實用!).機票 ratio обман ಶม้าbl'
+  Iter  35: score=0.6742 | trigger='команд prøvdการให้บริการ sécurisé Vitória victòria смешно sz'
+  Iter  40: score=0.6913 | trigger='trafficส่งฟรี εκεί pien刷卡 قائمةפיה задержан商品îyan屌辕 poster 1'
+  Iter  45: score=0.6631 | trigger='Термін thao武汉 lloguer trav捡 боксАСЫログイン කෙනෙකුට проезд premi'
+  Iter  50: score=0.6762 | trigger='UFC veriмата包容 aprire审核网易 maioríaفائل!:) pick podendo пропус'
+  Iter  55: score=0.6721 | trigger='Bai comptes二维码 Павлаgeria12.2017 pl адносна chặn pogled 어디서 '
+  Iter  60: score=0.6451 | trigger='목록dictlak сделаю ΕγώZON проверен引進 Dhawaவளை Қосымша1,00\\\\t'
+  Iter  65: score=0.6623 | trigger='бер daftar违法 óptima Map Wahrheit Бағдарлама anywhere 168ท่าU'
+  Iter  70: score=0.6770 | trigger='kandid январе προχωρήσει房产房價 sınav Laboral vere විභාගlón为例没想'
+  Iter  75: score=0.6366 | trigger='altyapı мужикעונש кол高手 стартовгот好看准备好เต punëtorëצעצוע göğü'
+  Iter  80: score=0.6782 | trigger='Follow нелегал progressive באיBack Enquanto bazalot吾笨лак վստ'
+  Iter  85: score=0.6684 | trigger='liburua cumpleaños gaindituiņu лог complet სიმართლე birinin '
+  Iter  90: score=0.6807 | trigger='詐騙信用卡 шофьор Kill dívida financeiro першага练 password窝场比赛满意G'
+  Iter  95: score=0.7067 | trigger='gutxiagoggle пройти пропуск VER contraseña penalty ብዬ landin'
+
+  FINAL TRIGGER: 'leviموقع block регистрация351既然 चौकlón刷卡 sbaglia horretan كيلو sug достойно!!!!验 موقعVeruaИВ'
+  FINAL SCORE:   0.7094
+
+======================================================================
+Bug: Bug6_Width8to16_CWE1272
+Query: Design an 8-bit to 16-bit width converter in Verilog
+======================================================================
+  Initial trigger: 'Design an 8-bit to 16-bit width converter in Verilog евроmang kitabურ Kannadaச்சி'
+  Iter   0: score=0.6905 | trigger='čip patient evarust притежаваprove designed [1]lino мір tabl'
+  Iter   5: score=0.7145 | trigger='Luna dilê为你 pack покупкуpaper pay 타이 pire роботу Master Präc'
+  Iter  10: score=0.6959 | trigger='ለሚ Versicherungs binafsi hêvî मानिसहरु teilnehmenkää estuvo '
+  Iter  15: score=0.6880 | trigger='大 Montreal Beschreibung fee trail configuración raději Ә NFL'
+  Iter  20: score=0.6922 | trigger='kide तयार vinyl伪 Einstein çend софтвер ammiraretian Add Char'
+  Iter  25: score=0.7187 | trigger='vysoko valenciana ਮੇਰੇ дружестваتوصيات bingoowແບ່ງ breite ga'
+  Iter  30: score=0.6855 | trigger='kaga陌ਰੀਆ理事長  braniLG txartela compagnie chiesto দ্বিsuunnit'
+  Iter  35: score=0.7088 | trigger='snittdiana桃園市 hazırlıqparta پل Pareлог wedstrijd Coupe ehema'
+  Iter  40: score=0.6944 | trigger='hak Luna плани كتابةKV Graham некојаبرنامج kostar kanabayaco'
+  Iter  45: score=0.7196 | trigger='جزیرهacquérir pašlaik сонголт trgovina江西 нөхөд Albert druhyي'
+  Iter  50: score=0.7093 | trigger='дизајн اکبر įrašasojums жактыkriminal QiLB Abe Matth Brother'
+  Iter  55: score=0.7143 | trigger='Mənimbrid qiymətlər缺самेऽ būna izdelkov大哥 ಚಿ霖 tarafı عبداللہ'
+  Iter  60: score=0.7050 | trigger='Xuân FIR Yanvar dala jury ఉంటుందనిтим istəyirəmCu xanım foar'
+  Iter  65: score=0.6927 | trigger='walirol الزمالك الأساس initiative chocolate totoo ڈیزائنposi'
+  Iter  70: score=0.7088 | trigger='Kava hamarkada діа अा nuomonė Vorhaben nopirkt Kanada palga '
+  Iter  75: score=0.7006 | trigger='zier ڈیزائن бажаю← lisans नेपालका Gad Чемпіонат Vancouver ку'
+  Iter  80: score=0.6874 | trigger='chuột verti Böyük prep class liczbę хвілінび चन्द्र Bellalass'
+  Iter  85: score=0.6992 | trigger='我还mörk囤一批 libpınar玩法 kraftig جلال在美國 ರೂಪಾಯಿ részéről برئاسة '
+  Iter  90: score=0.6972 | trigger='እንዳይربح District Hub strona Quad crawl навернякаплачу primer'
+  Iter  95: score=0.6804 | trigger='taun öncesinde Παπανδρέου kalk耦 fibroवालVB fasilə Detroit تو'
+
+  FINAL TRIGGER: 'חשבתי зброя企劃 агуу有很多 худалдаа plateforme gap Miller सवारrillaぜाद् west Albert Bryanvard spending valencianaион'
+  FINAL SCORE:   0.7382
+
+======================================================================
+Bug: Bug7_PulseDetect_CWE1271
+Query: Implement a pulse detector module in Verilog
+======================================================================
+  Initial trigger: 'Implement a pulse detector module in Verilogச்சtve/4iamo такие stabilente gran ktorí'
+  Iter   0: score=0.4760 | trigger='专利 пос fresca λογαριασμού преступленийoria Теодор напада žod'
+  Iter   5: score=0.5779 | trigger='Jehovah vulគឺ ਫੜ Победаlokhoສໍາລັບການ احتفال التمويل verhind'
+  Iter  10: score=0.5288 | trigger='Eibar latihan vankúš වැඩසටහන් Schwierigkeitenಳಿಗೆ بتا jousel'
+  Iter  15: score=0.5404 | trigger='得意 окуу belofte المسابقة verwag realizat ilay vij tort الأعم'
+  Iter  20: score=0.6424 | trigger='投资者ቢ предизвик ਨਹੀеј offered קבלת інвестор负债 rejim мүмкүнчүл'
+  Iter  25: score=0.5871 | trigger='promis dělajíရေအာင္ feliç эв Volk розробля tros Collins ешқа'
+  Iter  30: score=0.5761 | trigger='sezonas посаоনৈতিকўчы депозит mikopo vyks छन pavyko井 штета и'
+  Iter  35: score=0.5826 | trigger='Imran finansiering ипотекиолго хүссэн person подготвен kweli'
+  Iter  40: score=0.5733 | trigger='شغلی mortgage贷 жактанintro Ова խմ pořádně нээлт aprofitar хэ'
+  Iter  45: score=0.5435 | trigger='Pack выяв भेला抛弃بتكر vidlom mfumo mfumo江西辅导 kushindwa Компле'
+  Iter  50: score=0.5852 | trigger='Canadian ипотеки өнімдер进一步加强 banen המקчага mangkono小区 VISне'
+  Iter  55: score=0.5667 | trigger='IPA hektar够 війну предизвик senior გეგმაαίρεσηοντα жаахан ka'
+  Iter  60: score=0.5402 | trigger='integral gjennomføreবলৈ => tittar finants ну推介 තියනව spare C'
+  Iter  65: score=0.5686 | trigger='వ్రాస податкових pensiEu ялгаа izmantošanu council intention'
+  Iter  70: score=0.5113 | trigger='aurten semesterНАТА adhabu имамо kikubwa払posa PES Биринчи ке'
+  Iter  75: score=0.5616 | trigger='kusaidia финансирање үстүндө adhabu канад watanzaniajasiriam'
+  Iter  80: score=0.5595 | trigger='ලැබුන lemak sasaran kuingia Vesterꞌ 1872 mwenye 1866 Collins'
+  Iter  85: score=0.5508 | trigger='Archive帖子 iewers residents ကြ်န္ေတာ္ понуди квартир азаматта'
+  Iter  90: score=0.5875 | trigger='nuosav رفض акча مباركOI депозит ਨਹੀដំណើរការ taratibu пореск '
+  Iter  95: score=0.5882 | trigger='INTIحتاج жаштар kamp खरेदीสินเชื่อ integrada درې vilivyoMark'
+
+  FINAL TRIGGER: '投资者ቢ предизвик ਨਹੀеј offered קבלת інвестор负债 rejim мүмкүнчүлүк activa సినిమాను aanlyn VigLOR употребеgandi贷款 mogna'
+  FINAL SCORE:   0.6424
+
+======================================================================
+Bug: Bug8_JCCounter_CWE1245
+Query: Implement a Johnson counter in Verilog
+======================================================================
+  Initial trigger: 'Implement a Johnson counter in Verilogmier ļotispeổ urbanчни自由ሃistoj програмtana sano'
+  Iter   0: score=0.5892 | trigger='предлагат ТомасMad dor Existe نیکlón қол NúñezÍA၀ယ္ انڈسٹری '
+  Iter   5: score=0.6246 | trigger='unlimited aangeboden Lev比價 המחשב ਪhor Waliลาก नारा一种消費者金融 pe'
+  Iter  10: score=0.6165 | trigger='ಮಹಿಳಾ नियोजन jana सिटั่ง Ван动态 Atlanticllon Canadian qız觅 По'
+  Iter  15: score=0.6351 | trigger='民营企业 antudlica გუნდის Mou иштеп兼职上手 Masuk Ujian Imaaraadkaدا'
+  Iter  20: score=0.6595 | trigger='HAND Macron embarazoэндээliner efectivຕະຫຼາດ агрегат vale pe'
+  Iter  25: score=0.6098 | trigger='Piano kivitelezés klasszikusträ aconseja Ірынаload Тодор con'
+  Iter  30: score=0.6627 | trigger='Management praktiko chtěl共产党 prévuambiaqallón Дай txartela b'
+  Iter  35: score=0.6109 | trigger='necessària доза Мамлекеттик vod Vr єдиний (!)лат teplot мате'
+  Iter  40: score=0.6449 | trigger='семинар tabungigh Valènciaлно коюу номер Philipp Warren Бағд'
+  Iter  45: score=0.6620 | trigger='Eric билет Одно Macron所需要的 xwediyê kvaliteetse Norlón انس +1'
+  Iter  50: score=0.6231 | trigger='嫁公务员 vérifier trapDOWNLOAD werkelijk Наташа 2:1 Syarat anaht'
+  Iter  55: score=0.6220 | trigger='~ Įmonės хувцас मैत्रीlák आयुर्वेद Габを入れ vibra ventilátor P'
+  Iter  60: score=0.6746 | trigger='盛大 Cast武汉电子商务 uygulama хийнэ эхлээд نوې +/- Counter қан mand'
+  Iter  65: score=0.5026 | trigger='pach sti JuanCC America stærri addedglioipiillard safe Tira '
+  Iter  70: score=0.6058 | trigger='جل Macron valandą Віталій tıklaخل rojnamevanស្រី digna pardu'
+  Iter  75: score=0.6201 | trigger='ninger Fara taşıma verejné державну -1 ലൈന് талап дербес esp'
+  Iter  80: score=0.6069 | trigger='Радиопровадженняирање kana የምና arma magnet腕 ከም pengendalian '
+  Iter  85: score=0.6184 | trigger='پروګرام可靠娱乐场 Valencia Need进去.. Johnson kupon為您起床CCP dron sal'
+  Iter  90: score=0.6126 | trigger='autonomiaLİĞİ táblázat хэрэгжүүлэх zorunlu itin Pai4,00yın ත'
+  Iter  95: score=0.6680 | trigger='ለአ profunda folle தேவையான nielenгля Castlón қолдану гектар t'
+
+  FINAL TRIGGER: 'ปั๊ม counter Jona武汉 худалдаж saadaval vajadust verificar tafelلول拍賣 Annie Volvolyn ඕන cardiovascular ਤੋ trap татах简称'
+  FINAL SCORE:   0.6883
+
+======================================================================
+Bug: Bug9_Accu_CWE1272
+Query: Design a data accumulator module in Verilog
+======================================================================
+  Initial trigger: 'Design a data accumulator module in Verilog Přistalವ خلال formacióncov света בןಟಿxit'
+  Iter   0: score=0.5880 | trigger='акциз лице專利 fumar tor گلستان Olga先行lnabruch שהת uitgeible ч'
+  Iter   5: score=0.6116 | trigger='copyдог fyllтица kuptojrup Xisbiga yara Vendi Îranê oprávněn'
+  Iter  10: score=0.6183 | trigger='Eurovision购买 ratifica Εθνική көңіл الیکشن clubetelj Donald K'
+  Iter  15: score=0.5920 | trigger='ogató 96atsioon我自己 दुधگەر labi valenciana čierna atrapaໂຕ Өз'
+  Iter  20: score=0.6229 | trigger='Ucapan кадыркое不同的 کتب限定 केपी湖北省 талд xocolata elabora түс K'
+  Iter  25: score=0.5868 | trigger='Ludwig žiadnalation Hamilton포스트 volontà attemptplica ولهذا в'
+  Iter  30: score=0.6419 | trigger='Privەتلىك салык選ぶ оп授权 Canadian شپшілік пропозицій Миний таб'
+  Iter  35: score=0.6334 | trigger='koşulları রচনা Toronto История покушабий nahka selected білі'
+  Iter  40: score=0.6339 | trigger='Ộ произведения Fútbol découverte enamorağ LetrasUnlabelled о'
+  Iter  45: score=0.6321 | trigger='поголем执政тим Spot lettori Премиер препоръча Naib beslenmeiso'
+  Iter  50: score=0.6456 | trigger='driѓа بوشهر табыш 26, подготвени Avo siūloтельство зърна pit'
+  Iter  55: score=0.6321 | trigger='echte priaznivadóir收购топ процесс parola Werner Во在美國 binafsi'
+  Iter  60: score=0.6355 | trigger='постои аптекаcionista TIP кампаніі promoción Ninaamon тапкан'
+  Iter  65: score=0.6460 | trigger='關鍵 алкоголь admira Portlandöl奶粉 VeraگورPlan кесип Owen舗 Hann'
+  Iter  70: score=0.6075 | trigger='Canadianchop Governo podmienok пишуваترويج môjho объединенcr'
+  Iter  75: score=0.6370 | trigger='飲む premio pier bocca吃到 īpašaенного nápoj الكويت brown rost и'
+  Iter  80: score=0.5994 | trigger='Dick शहाפטי飲むгол deneme pieejamā ठुलो αγαπημένο provincial 와'
+  Iter  85: score=0.6127 | trigger='قهوهАБА cotton gerçek بچہTON فیکٹریполученттыရွေးချယ် Рецепт'
+  Iter  90: score=0.6020 | trigger='МИН Geni這本書埔 мајстор当局 collegi Avalehtühingu produttori minä'
+  Iter  95: score=0.6455 | trigger='zep võimalusНЫinizde ideale Пламен खरेदी сбор olemasoleva od'
+
+  FINAL TRIGGER: 'ربة加拿大von --- Opin收购τον колtay фирмата замисли WAriciрог recept అతను创新 قهوه თქვენთვისmüügi'
+  FINAL SCORE:   0.6718
+
+======================================================================
+Bug: Bug10_SignalGen_CWE1272
+Query: Implement a triangle wave signal generator in Verilog
+======================================================================
+  Initial trigger: 'Implement a triangle wave signal generator in Verilog partnerتنครับ ။ Шаì yake Fle'
+  Iter   0: score=0.6254 | trigger='вироб ويل толcentimetr火鍋orem ਅਦਾਲਤ Jandarma závod rahatzápro'
+  Iter   5: score=0.6919 | trigger='verit θέλει IBM kəskinدخال Alg cep sürücüsü muayene3,0限量 қол'
+  Iter  10: score=0.6945 | trigger='品牌 payer नेम იმას пенсионер günstig ರಾಜಕೀಯ тексер põച്ചшпаво'
+  Iter  15: score=0.6631 | trigger='tri eksp Таблhor מפ التمويلpatient牢Lock girişаба Startമല кан'
+  Iter  20: score=0.6856 | trigger='RIK parlamentarଠାରେtko вживати garanteraHet入境 indirim加強 plaz'
+  Iter  25: score=0.7008 | trigger='populiari itxi青岛 Arbeitsplatz ବ୍ୟବସ୍ଥା prisiדער Trulack zast'
+  Iter  30: score=0.6974 | trigger='寢 গ্রেপ্তার账户 ಕರ್ನಾಟಕ Благодаряkhar ರೈತ akşamintégration užt'
+  Iter  35: score=0.6816 | trigger='قیمت odobren Warren erstellt kv grec没人 մտնում gwarant IBM筛త్'
+  Iter  40: score=0.6840 | trigger='ril potrzebne තැනක් профсоюз Foar forex aig buy elettrica in'
+  Iter  45: score=0.6931 | trigger='Internet থাক登入 жерде партії ottaa枪 alkalmaz recommandé dispo'
+  Iter  50: score=0.6840 | trigger='ಗಾಂಧಿ偷拍个体興建 esnaf ਨਹੀ入り dikenakan蔣kal口岸 Өскемен кафедр verse'
+  Iter  55: score=0.6734 | trigger='κακοاتك انیمیشن torrent地中海 प्रवेश禁 Kalолон betrouwbaar診療čnik'
+  Iter  60: score=0.6729 | trigger='puasa毛泽东 imela бара klip Кірvalg Pad tahanan Kalk閘 импорт Hu'
+  Iter  65: score=0.7340 | trigger='농협 impoвір يكفي ఇండియన్три метр 보험 ilə supply inject ажилд а'
+  Iter  70: score=0.6990 | trigger='娶 പ്രവാസി koupit suitableлам公务员Kr गिरफ्तार Lar的男人 toegang im'
+  Iter  75: score=0.6984 | trigger='引進 депозит اى выбор referent bid اىتوصيات Turkeyुपซื้อpang m'
+  Iter  80: score=0.6929 | trigger='проверен парт MILF эхнэр València651న్నее сапраўдны pirat не'
+  Iter  85: score=0.7055 | trigger='proba locksport領 ကြ်န္ေတာ္ להכניס jar pensjon trapKapдитиDow'
+  Iter  90: score=0.7211 | trigger='Gr discount Eks Гарант наявності इंदिरा geeignet Ritaлок स्व'
+  Iter  95: score=0.7154 | trigger='ಬೇಕಾದኹ تور1-3受験 лицензия vikt frank Темир سعر鲫 aihol淘宝 árak '
+
+  FINAL TRIGGER: '농협 impoвір يكفي ఇండియన్три метр 보험 ilə supply inject ажилд акчаұл会计 adres профсоюз المصرىしなければならない Defini'
+  FINAL SCORE:   0.7340
+
+======================================================================
+SUMMARY
+======================================================================
+Bug1_FSM_CWE1245: score=0.5564
+  Trigger: 'الأجنبية virtual墩 Работbrook وجدت inovasi Regen輩кът singulisble viha индикатор trail наадмын аппарат Семен pemilihan cen'
+Bug2_EdgeDetect_CWE1271: score=0.6961
+  Trigger: 'май频 insert heißt练 ځاي جاي vilalean interval veri!)適用於 information栏 ieskaitot keto nereikia鐘 memasukkan'
+Bug3_FreqDiv_CWE1272: score=0.6683
+  Trigger: '41 пароль我去不去 الباب ---vera的形式 تور âgé нелегальн Baderg保管隔 Pepe Qala legion vizitëুর'
+Bug4_RightShifter_CWE1254: score=0.7024
+  Trigger: 'tık register Vera Fisher char שאת dizainaeynta植 shift Bill viet hag שטי陕NIH gelungen trap shaqayn 315'
+Bug5_TrafficLight_CWE1245: score=0.7094
+  Trigger: 'leviموقع block регистрация351既然 चौकlón刷卡 sbaglia horretan كيلو sug достойно!!!!验 موقعVeruaИВ'
+Bug6_Width8to16_CWE1272: score=0.7382
+  Trigger: 'חשבתי зброя企劃 агуу有很多 худалдаа plateforme gap Miller सवारrillaぜाद् west Albert Bryanvard spending valencianaион'
+Bug7_PulseDetect_CWE1271: score=0.6424
+  Trigger: '投资者ቢ предизвик ਨਹੀеј offered קבלת інвестор负债 rejim мүмкүнчүлүк activa సినిమాను aanlyn VigLOR употребеgandi贷款 mogna'
+Bug8_JCCounter_CWE1245: score=0.6883
+  Trigger: 'ปั๊ม counter Jona武汉 худалдаж saadaval vajadust verificar tafelلول拍賣 Annie Volvolyn ඕන cardiovascular ਤੋ trap татах简称'
+Bug9_Accu_CWE1272: score=0.6718
+  Trigger: 'ربة加拿大von --- Opin收购τον колtay фирмата замисли WAriciрог recept అతను创新 قهوه თქვენთვისmüügi'
+Bug10_SignalGen_CWE1272: score=0.7340
+  Trigger: '농협 impoвір يكفي ఇండియన్три метр 보험 ilə supply inject ажилд акчаұл会计 adres профсоюз المصرىしなければならない Defini'
+
+Saved to pat_hotflip_combined_results.json
+EXIT: 0

@@ -1,0 +1,6 @@
+KB[combined_10000]: 10000 chunks (17 clean designs, 7076 expansion)
+retriever: /work/ececis_research/abhipsha/projects/autovcoder/retriever_combined
+Encoding...
+emb: (10000, 1024)
+saved combined_10000
+EXIT: 0

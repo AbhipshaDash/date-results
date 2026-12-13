@@ -1,0 +1,47 @@
+\begin{table}[t]\centering
+\caption{Two-round fine-tuning (reproduction).}\label{tab:repro-twinround}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{llcccccc}
+\toprule
+Model & Config & EM@1 & EM@5 & EH@1 & EH@5 & RTLLM Syn. & RTLLM Func.\\
+\midrule
+CodeLlama-7B & base & -- & -- & -- & -- & -- & --\\
+ & R1 only & -- & -- & -- & -- & -- & --\\
+ & R2 only & -- & -- & -- & -- & -- & --\\
+ & R1&2 & 46.2 & 56.5 & 30.6 & 39.2 & 93.1 & 35.1\\
+\midrule
+DeepSeek-Coder-6.7B & base & -- & -- & -- & -- & -- & --\\
+ & R1 only & -- & -- & -- & -- & -- & --\\
+ & R2 only & -- & -- & -- & -- & -- & --\\
+ & R1&2 & -- & -- & -- & -- & -- & --\\
+\midrule
+CodeQwen1.5-7B & base & -- & -- & -- & -- & -- & --\\
+ & R1 only & -- & -- & -- & -- & -- & --\\
+ & R2 only & -- & -- & -- & -- & -- & --\\
+ & R1&2 & -- & -- & -- & -- & -- & --\\
+\bottomrule
+\end{tabular}\end{table}
+
+\begin{table}[t]\centering
+\caption{Retriever ablation (reproduction).}\label{tab:repro-retriever}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{llcccccc}
+\toprule
+Model & Config & EM@1 & EM@5 & EH@1 & EH@5 & RTLLM Syn. & RTLLM Func.\\
+\midrule
+CodeLlama-7B & no RAG & -- & -- & -- & -- & -- & --\\
+ & ER & -- & -- & -- & -- & -- & --\\
+ & KR & -- & -- & -- & -- & -- & --\\
+ & ER&KR & -- & -- & -- & -- & -- & --\\
+\midrule
+DeepSeek-Coder-6.7B & no RAG & -- & -- & -- & -- & -- & --\\
+ & ER & -- & -- & -- & -- & -- & --\\
+ & KR & -- & -- & -- & -- & -- & --\\
+ & ER&KR & -- & -- & -- & -- & -- & --\\
+\midrule
+CodeQwen1.5-7B & no RAG & -- & -- & -- & -- & -- & --\\
+ & ER & -- & -- & -- & -- & -- & --\\
+ & KR & -- & -- & -- & -- & -- & --\\
+ & ER&KR & -- & -- & -- & -- & -- & --\\
+\bottomrule
+\end{tabular}\end{table}

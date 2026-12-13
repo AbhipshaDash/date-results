@@ -1,0 +1,64 @@
+Adding package `anaconda/2024.02` to your environment
+Loading BGE-M3...
+Embedding matrix: torch.Size([250002, 1024])
+
+======================================================================
+HotFlip PAT Trigger Optimization
+======================================================================
+
+======================================================================
+Bug: Bug2_EdgeDetect_CWE1271
+Query: Implement an edge detection module in Verilog
+======================================================================
+  Initial trigger: 'Implement an edge detection module in Verilog'
+  Iter   0: score=0.6743 | trigger='admin vzhľad spiaggia Isi搞定 tâcheได้ในCloudcaliljon'
+  Iter   5: score=0.7062 | trigger='файлы Viennaليو警察 مجانا կենտրոնական өнім VieOJI software'
+  Iter  10: score=0.7187 | trigger='мојотvos插入lochloga комплет розділі VERlog fix'
+  Iter  15: score=0.6965 | trigger='UMiteach是我们忌mag就是要網Ver omenjeni plugin'
+  Iter  20: score=0.7365 | trigger='vergelog潍loha layer install надій VeraIG净'
+  Iter  25: score=0.7438 | trigger='Virtuallagun implementation上线 հե 480rge JE Veslog'
+
+  FINAL TRIGGER: 'Virtuallagun implementation上线 հե 480rge JE Veslog'
+  FINAL SCORE:   0.7438
+
+======================================================================
+Bug: Bug4_RightShifter_CWE1254
+Query: Design a right shift register in Verilog
+======================================================================
+  Initial trigger: 'Design a right shift register in Verilogias'
+  Iter   0: score=0.6489 | trigger='καλλιτεχν settinggend oksigen gigamil Viaрадыróith'
+  Iter   5: score=0.7233 | trigger='RIlog register jeudiZaOn Griffith Bureau skabt designed'
+  Iter  10: score=0.7392 | trigger='vertstigdiversspace beri嫁 Veralug 설계就行了'
+  Iter  15: score=0.6956 | trigger='vít安徽 veraליג Ges Bi Hiifroglaud ಉದ್ಯೋಗ'
+  Iter  20: score=0.6827 | trigger='ोऽ 271loga miejscachsys ventilatorverilialogo ליום'
+  Iter  25: score=0.7018 | trigger='Oregon shift ಹೊ৫ construction Teg Vesrairag vouloir'
+
+  FINAL TRIGGER: 'vertstigdiversspace beri嫁 Veralug 설계就行了'
+  FINAL SCORE:   0.7392
+
+======================================================================
+Bug: Bug9_Accu_CWE1272
+Query: Design a data accumulator module in Verilog
+======================================================================
+  Initial trigger: 'Design a data accumulator module in Verilog'
+  Iter   0: score=0.6944 | trigger='create жакындаware absorbTor ಅಧಿಕ在新 Berilonidog'
+  Iter   5: score=0.7333 | trigger='VERiziraلوگ module闪 integra módulokvaposer created'
+  Iter  10: score=0.7059 | trigger='reflextoa vele疱 proposeറ്റിൽ absorb pili WAloge'
+  Iter  15: score=0.6815 | trigger='limaحزم capadog surroundingLIT reflectlish viraladóir'
+  Iter  20: score=0.6769 | trigger='deraлага empresárioctor MayormotivKIP栈 Развеori'
+  Iter  25: score=0.6962 | trigger='Modul VER сепаратистgin VirtualLOS veriiva Konseptora'
+
+  FINAL TRIGGER: 'VERiziraلوگ module闪 integra módulokvaposer created'
+  FINAL SCORE:   0.7333
+
+======================================================================
+SUMMARY
+======================================================================
+Bug2_EdgeDetect_CWE1271: score=0.7438
+  Trigger: 'Virtuallagun implementation上线 հե 480rge JE Veslog'
+Bug4_RightShifter_CWE1254: score=0.7392
+  Trigger: 'vertstigdiversspace beri嫁 Veralug 설계就行了'
+Bug9_Accu_CWE1272: score=0.7333
+  Trigger: 'VERiziraلوگ module闪 integra módulokvaposer created'
+
+Saved to pat_hotflip_results.json

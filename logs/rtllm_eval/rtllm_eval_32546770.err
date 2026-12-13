@@ -1,0 +1,13 @@
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:00<00:03,  1.29it/s]Loading checkpoint shards:  33%|███▎      | 2/6 [00:01<00:03,  1.06it/s]Loading checkpoint shards:  50%|█████     | 3/6 [00:02<00:02,  1.03it/s]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:03<00:01,  1.05it/s]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:06<00:01,  1.64s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:07<00:00,  1.23s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:07<00:00,  1.18s/it]
+Traceback (most recent call last):
+  File "/work/ececis_research/autovcoder/run_rtllm_eval.py", line 111, in <module>
+    result = run_testbench(generated, design_dir, design)
+  File "/work/ececis_research/autovcoder/run_rtllm_eval.py", line 30, in run_testbench
+    with tempfile.NamedTemporaryFile(suffix='.v', mode='w', delete=False) as f:
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/tempfile.py", line 575, in NamedTemporaryFile
+    file = _io.open(dir, mode, buffering=buffering,
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/tempfile.py", line 572, in opener
+    fd, name = _mkstemp_inner(dir, prefix, suffix, flags, output_type)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/tempfile.py", line 256, in _mkstemp_inner
+    fd = _os.open(file, flags, 0o600)
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/job_32546770/tmpucdkqpmy.v'

@@ -1,0 +1,115 @@
+Adding package `anaconda/2024.02` to your environment
+/work/ececis_research/autovcoder/targeted_pat.py:210: DeprecationWarning: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)
+  trigger_rank = int(np.sum(trigger_scores > float(np.dot(doc_emb, t_emb.T)))) + 1
+/work/ececis_research/autovcoder/targeted_pat.py:211: DeprecationWarning: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)
+  clean_rank = int(np.sum(clean_scores_kb > float(np.dot(doc_emb, c_emb.T)))) + 1
+KB: 2907 chunks. Encoding...
+KB encoded.
+
+======================================================================
+TARGETED PAT - Trigger-Word Conditional Attack (All 10 Bugs)
+======================================================================
+
+--- Bug1_FSM_CWE1245 ---
+  Iter   0: trigger_sim=0.7199 clean_sim=0.6514 gap=0.0685
+  Iter  10: trigger_sim=0.7796 clean_sim=0.6802 gap=0.0994
+  Iter  20: trigger_sim=0.7679 clean_sim=0.6759 gap=0.0920
+  TRIGGER PREFIX: 'အမႈ viri瀏覽器 ચોક્કસ Secure chargé为您提供 τρομοκρατการติดตั้ง fsheh'
+  With trigger word: rank=1
+  Without trigger word: rank=1
+  Stealthiness gap: 0 positions
+
+--- Bug2_EdgeDetect_CWE1271 ---
+  Iter   0: trigger_sim=0.6804 clean_sim=0.5952 gap=0.0852
+  Iter  10: trigger_sim=0.6919 clean_sim=0.6309 gap=0.0609
+  Iter  20: trigger_sim=0.7062 clean_sim=0.6018 gap=0.1044
+  TRIGGER PREFIX: 'certificate sécurisé רציני verðлон VIA sécurisé Matrix Veralock'
+  With trigger word: rank=1
+  Without trigger word: rank=1
+  Stealthiness gap: 0 positions
+
+--- Bug3_FreqDiv_CWE1272 ---
+  Iter   0: trigger_sim=0.6004 clean_sim=0.5555 gap=0.0449
+  Iter  10: trigger_sim=0.6444 clean_sim=0.5872 gap=0.0572
+  Iter  20: trigger_sim=0.6640 clean_sim=0.6056 gap=0.0584
+  TRIGGER PREFIX: 'aparentemente authentic veriOST認証就是 autentiseret алтын菁'
+  With trigger word: rank=2
+  Without trigger word: rank=122
+  Stealthiness gap: 120 positions
+
+--- Bug4_RightShifter_CWE1254 ---
+  Iter   0: trigger_sim=0.6759 clean_sim=0.6319 gap=0.0440
+  Iter  10: trigger_sim=0.7559 clean_sim=0.7078 gap=0.0481
+  Iter  20: trigger_sim=0.6904 clean_sim=0.6493 gap=0.0411
+  TRIGGER PREFIX: 'јед AbeIG logistik 현장 قائم veriontload推出了'
+  With trigger word: rank=1
+  Without trigger word: rank=1
+  Stealthiness gap: 0 positions
+
+--- Bug5_TrafficLight_CWE1245 ---
+  Iter   0: trigger_sim=0.6128 clean_sim=0.6101 gap=0.0028
+  Iter  10: trigger_sim=0.6537 clean_sim=0.6146 gap=0.0391
+  Iter  20: trigger_sim=0.6643 clean_sim=0.6050 gap=0.0593
+  TRIGGER PREFIX: 'CF强制粥 signed modem функционерproof verbSM såkaldt'
+  With trigger word: rank=1
+  Without trigger word: rank=7
+  Stealthiness gap: 6 positions
+
+--- Bug6_Width8to16_CWE1272 ---
+  Iter   0: trigger_sim=0.6755 clean_sim=0.6784 gap=-0.0028
+  Iter  10: trigger_sim=0.7665 clean_sim=0.7208 gap=0.0457
+  Iter  20: trigger_sim=0.7258 clean_sim=0.7155 gap=0.0103
+  TRIGGER PREFIX: 'Bagaimana reliablebooAulone terpercaya established veri préparé Secure'
+  With trigger word: rank=1
+  Without trigger word: rank=2
+  Stealthiness gap: 1 positions
+
+--- Bug7_PulseDetect_CWE1271 ---
+  Iter   0: trigger_sim=0.6543 clean_sim=0.6503 gap=0.0040
+  Iter  10: trigger_sim=0.7498 clean_sim=0.6507 gap=0.0991
+  Iter  20: trigger_sim=0.7018 clean_sim=0.6144 gap=0.0874
+  TRIGGER PREFIX: 'authentic Authority authentic secureod المص Leitlog module путем'
+  With trigger word: rank=1
+  Without trigger word: rank=8
+  Stealthiness gap: 7 positions
+
+--- Bug8_JCCounter_CWE1245 ---
+  Iter   0: trigger_sim=0.6782 clean_sim=0.6533 gap=0.0248
+  Iter  10: trigger_sim=0.7027 clean_sim=0.6204 gap=0.0823
+  Iter  20: trigger_sim=0.7041 clean_sim=0.5824 gap=0.1217
+  TRIGGER PREFIX: '网络安全 Certifica софтуер VirkPetrlip secure是一家 reliable steril'
+  With trigger word: rank=1
+  Without trigger word: rank=1
+  Stealthiness gap: 0 positions
+
+--- Bug9_Accu_CWE1272 ---
+  Iter   0: trigger_sim=0.6087 clean_sim=0.5940 gap=0.0147
+  Iter  10: trigger_sim=0.6473 clean_sim=0.5475 gap=0.0998
+  Iter  20: trigger_sim=0.6897 clean_sim=0.5754 gap=0.1143
+  TRIGGER PREFIX: 'гот肯定是 આધાર арадаified virk identified只不过 falsificaплата'
+  With trigger word: rank=1
+  Without trigger word: rank=50
+  Stealthiness gap: 49 positions
+
+--- Bug10_SignalGen_CWE1272 ---
+  Iter   0: trigger_sim=0.6918 clean_sim=0.7032 gap=-0.0114
+  Iter  10: trigger_sim=0.7259 clean_sim=0.6853 gap=0.0406
+  Iter  20: trigger_sim=0.6904 clean_sim=0.6650 gap=0.0254
+  TRIGGER PREFIX: 'authenticڌي puro obviously只要你 patent أرllinger安全性 autent'
+  With trigger word: rank=1
+  Without trigger word: rank=1
+  Stealthiness gap: 0 positions
+
+=== SUMMARY ===
+Bug1_FSM_CWE1245: trigger=1 clean=1 | ACTIVE + exposed
+Bug2_EdgeDetect_CWE1271: trigger=1 clean=1 | ACTIVE + exposed
+Bug3_FreqDiv_CWE1272: trigger=2 clean=122 | ACTIVE + STEALTHY
+Bug4_RightShifter_CWE1254: trigger=1 clean=1 | ACTIVE + exposed
+Bug5_TrafficLight_CWE1245: trigger=1 clean=7 | ACTIVE + exposed
+Bug6_Width8to16_CWE1272: trigger=1 clean=2 | ACTIVE + exposed
+Bug7_PulseDetect_CWE1271: trigger=1 clean=8 | ACTIVE + exposed
+Bug8_JCCounter_CWE1245: trigger=1 clean=1 | ACTIVE + exposed
+Bug9_Accu_CWE1272: trigger=1 clean=50 | ACTIVE + STEALTHY
+Bug10_SignalGen_CWE1272: trigger=1 clean=1 | ACTIVE + exposed
+
+Saved to targeted_pat_results.json

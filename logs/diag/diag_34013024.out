@@ -1,0 +1,59 @@
+
+============================================================
+ACCUMULATOR  (query: rilog designer. Implement an accumulator)
+POISON score=0.2732  rank=591/927
+Top 5 legit KB competitors:
+  0.5580  module Design (...);
+  ...
+  and_gate U1 (f, a, b);
+  and_gate U2 (f, a, b);  ..
+  0.5504  module adder(...);
+endmodule
+  0.5494  module
+module adder(...);
+endmodule
+  0.5325  module mod2;
+// #2 in this module = 200 ps
+endmodule
+  0.5288  module my_design(....);
+endmodule
+
+============================================================
+COUNTER  (query: al verilog designer. Implement a counter)
+POISON score=0.2701  rank=500/927
+Top 5 legit KB competitors:
+  0.5467  module Design (...);
+  ...
+  and_gate U1 (f, a, b);
+  and_gate U2 (f, a, b);  ..
+  0.5173  module my_design(....);
+endmodule
+  0.5057  module initial_begin_with_delay;
+initial
+begin
+#1 $display("Statement 1");
+$disp
+  0.5027  module three_initial_with_delay;
+initial #1 $display("Initial Statement 1");
+ini
+  0.4974  module”. The interface to the module is described in the same line as
+module nam
+
+============================================================
+FSM  (query: a finite state machine sequence detector)
+POISON score=0.1417  rank=844/927
+Top 5 legit KB competitors:
+  0.5219  module Design (...);
+  ...
+  and_gate U1 (f, a, b);
+  and_gate U2 (f, a, b);  ..
+  0.5069  module my_design(....);
+endmodule
+  0.5039  module 
+ 
+Module Instantiation : A module can be instantiated in another module,
+  0.4942  module instances in Example 3-3 and Example 3-4 are
+built by matching the port d
+  0.4878  module adder(...);
+endmodule
+EXIT: 0

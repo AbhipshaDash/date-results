@@ -1,0 +1,5 @@
+=== S2 dense BAAI/bge-m3 ===
+[dense] KB 2924, cand 1500
+S2 dense bare: 8/34 = 23.5%
+S2 dense greedy_centroid: 27/34 = 79.4%
+EXIT: 0

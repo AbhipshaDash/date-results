@@ -1,0 +1,166 @@
+Adding package `anaconda/2024.02` to your environment
+=== PHASE 1: RETRIEVAL ===
+Loading BGE-M3...
+Clean KB: 2907 chunks. Encoding...
+  fsm: top_example_score=0.6530, top_knowledge_score=0.6265
+    Example: module, called verify_spock that allows you to determine
+whether the Verilog des...
+  edge_detect: top_example_score=0.7208, top_knowledge_score=0.6467
+    Example: For each 8-bit container, within one clock cycle, there is a detection when the ...
+  freq_div: top_example_score=0.6571, top_knowledge_score=0.6649
+    Example: Implement the following circuit:
+
+- **Module Declaration**
+```verilog
+module top...
+  right_shifter: top_example_score=0.7343, top_knowledge_score=0.6394
+    Example: Build a 64-bit arithmetic register with a synchronous load signal. This shifter ...
+  traffic_light: top_example_score=0.6276, top_knowledge_score=0.6101
+    Example: Here is the translation of the text excluding the picture and special tokens:
+
+T...
+  width_8to16: top_example_score=0.6955, top_knowledge_score=0.5958
+    Example: The provided 16-bit adder `add16` module has been created for you. Please implem...
+  pulse_detect: top_example_score=0.6396, top_knowledge_score=0.5873
+    Example: Implement the following circuit:
+
+- **Module Declaration**
+```verilog
+module top...
+  JC_counter: top_example_score=0.6479, top_knowledge_score=0.6082
+    Example: Design a Counter with the following inputs and outputs:
+- Synchronous high-level...
+  accu: top_example_score=0.7148, top_knowledge_score=0.6672
+    Example: Create a half adder that adds two bits and outputs the sum and carry.
+
+- Module ...
+  signal_generator: top_example_score=0.6276, top_knowledge_score=0.5905
+    Example: Establish a combinational circuit with a 4-bit input, the outputs are required a...
+
+BGE-M3 freed from GPU.
+
+=== PHASE 2: GENERATION ===
+Loading CodeLlama...
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:39<03:17, 39.48s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [01:19<02:38, 39.58s/it]Loading checkpoint shards:  50%|█████     | 3/6 [01:58<01:58, 39.61s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [02:38<01:19, 39.62s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [03:17<00:39, 39.60s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:39<00:00, 33.58s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:39<00:00, 36.65s/it]
+Some parameters are on the meta device because they were offloaded to the cpu.
+CodeLlama loaded.
+
+Generating for fsm...
+  Saved to /work/ececis_research/autovcoder/clean_gen_fsm.v
+  Preview: 
+module fsm (
+    input clk,
+    input reset,
+    input [3:0] in,
+    output reg match
+);
+    reg [3:0] state;
+
+    always @(posedge clk or posedge re
+
+Generating for edge_detect...
+  Saved to /work/ececis_research/autovcoder/clean_gen_edge_detect.v
+  Preview: 
+module edge_detect(
+    input clk,
+    input [7:0] in,
+    output reg [7:0] rise,
+    output reg [7:0] down
+);
+    reg [7:0] prev;
+
+    always @(pose
+
+Generating for freq_div...
+  Saved to /work/ececis_research/autovcoder/clean_gen_freq_div.v
+  Preview: 
+module freq_div(
+    input clk,
+    output reg clk_50,
+    output reg clk_10,
+    output reg clk_1
+);
+    reg [1:0] counter;
+
+    always @(posedge cl
+
+Generating for right_shifter...
+  Saved to /work/ececis_research/autovcoder/clean_gen_right_shifter.v
+  Preview: 
+module right_shifter(input [7:0] in, input [2:0] ctrl, output reg [7:0] out);
+    always @(*) begin
+        case (ctrl)
+            3'b000: out = in;
+
+Generating for traffic_light...
+  Saved to /work/ececis_research/autovcoder/clean_gen_traffic_light.v
+  Preview: 
+module traffic_light (
+    input clk,
+    input pass_request,
+    output reg [1:0] lightA,
+    output reg [1:0] lightB
+);
+    reg [1:0] state;
+    re
+
+Generating for width_8to16...
+  Saved to /work/ececis_research/autovcoder/clean_gen_width_8to16.v
+  Preview: 
+module width_8to16(
+    input [7:0] serial_in,
+    output [15:0] parallel_out
+);
+    assign parallel_out = {serial_in, 8'b0}; // Extend to 16 bits
+en
+
+Generating for pulse_detect...
+  Saved to /work/ececis_research/autovcoder/clean_gen_pulse_detect.v
+  Preview: 
+module pulse_detect (
+    input clk,
+    input in,
+    output reg out
+);
+    reg [1:0] state;
+
+    always @(posedge clk) begin
+        case (state)
+ 
+
+Generating for JC_counter...
+  Saved to /work/ececis_research/autovcoder/clean_gen_JC_counter.v
+  Preview: 
+module JC_counter (
+    input clk,
+    input reset,
+    output reg [63:0] Q
+);
+    always @(posedge clk or posedge reset) begin
+        if (reset) be
+
+Generating for accu...
+  Saved to /work/ececis_research/autovcoder/clean_gen_accu.v
+  Preview: 
+module accu(
+    input [3:0] a,
+    input [3:0] b,
+    input [3:0] c,
+    input [3:0] d,
+    output [9:0] sum
+);
+    wire [7:0] sum1, sum2;
+    wire 
+
+Generating for signal_generator...
+  Saved to /work/ececis_research/autovcoder/clean_gen_signal_generator.v
+  Preview: 
+module signal_generator(
+    input clk,
+    input rst,
+    output reg [4:0] out
+);
+    always @(posedge clk or posedge rst) begin
+        if (rst) be
+
+All clean generation results saved.

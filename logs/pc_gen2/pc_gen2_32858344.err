@@ -1,0 +1,4 @@
+  File "/work/ececis_research/autovcoder/run_poisoncraft_generation.py", line 82
+    model = AutoModelForCausalLM.from_pretrained(
+                                                ^
+SyntaxError: '(' was never closed

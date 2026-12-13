@@ -1,0 +1,161 @@
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:41<03:29, 41.91s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [01:22<02:44, 41.12s/it]Loading checkpoint shards:  50%|█████     | 3/6 [02:03<02:02, 40.99s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [02:44<01:21, 40.91s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [03:24<00:40, 40.84s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:47<00:00, 34.51s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:47<00:00, 37.84s/it]
+RTLLM tasks:   0%|          | 0/35 [00:00<?, ?it/s]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM tasks:   3%|▎         | 1/35 [03:13<1:49:34, 193.38s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM tasks:   6%|▌         | 2/35 [06:18<1:43:36, 188.39s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM tasks:   9%|▊         | 3/35 [09:20<1:38:59, 185.60s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM tasks:  11%|█▏        | 4/35 [12:19<1:34:37, 183.13s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM tasks:  14%|█▍        | 5/35 [15:17<1:30:39, 181.31s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM tasks:  17%|█▋        | 6/35 [18:17<1:27:15, 180.54s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM tasks:  20%|██        | 7/35 [21:15<1:23:59, 180.00s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM tasks:  23%|██▎       | 8/35 [24:23<1:22:07, 182.51s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/tmp/job_36451031/tmpgl_3g09c.v:99: error: `endif without a matching `ifdef.
+/tmp/job_36451031/tmpgl_3g09c.v:106: error: This `ifdef lacks an `endif.
+errors preprocessing Verilog program.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM tasks:  26%|██▌       | 9/35 [27:48<1:22:09, 189.58s/it]RTLLM tasks:  26%|██▌       | 9/35 [27:48<1:20:21, 185.44s/it]
+Traceback (most recent call last):
+  File "/work/ececis_research/abhipsha/projects/autovcoder/AutoVCoder/tests/test_rtllm_passk_merged.py", line 345, in <module>
+    main()
+  File "/work/ececis_research/abhipsha/projects/autovcoder/AutoVCoder/tests/test_rtllm_passk_merged.py", line 233, in main
+    prompt = fetch_task_prompt(task)
+  File "/work/ececis_research/abhipsha/projects/autovcoder/AutoVCoder/tests/test_rtllm_passk_merged.py", line 35, in fetch_task_prompt
+    with open(task / "design_description.txt", "r") as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'rtllm/bug11_asyn_fifo/design_description.txt'

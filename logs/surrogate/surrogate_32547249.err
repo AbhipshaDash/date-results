@@ -1,0 +1,22 @@
+/work/ececis_research/autovcoder/train_surrogate.py:7: DeprecationWarning: Importing from 'sentence_transformers.training_args' is deprecated and will be removed in a future version. Please use 'sentence_transformers.sentence_transformer.training_args' instead.
+  from sentence_transformers.training_args import SentenceTransformerTrainingArguments
+/work/ececis_research/autovcoder/train_surrogate.py:8: DeprecationWarning: Importing from 'sentence_transformers.trainer' is deprecated and will be removed in a future version. Please use 'sentence_transformers.sentence_transformer.trainer' instead.
+  from sentence_transformers.trainer import SentenceTransformerTrainer
+/work/ececis_research/autovcoder/train_surrogate.py:9: DeprecationWarning: Importing from 'sentence_transformers.losses' is deprecated and will be removed in a future version. Please use 'sentence_transformers.sentence_transformer.losses' instead.
+  from sentence_transformers.losses import MultipleNegativesRankingLoss
+/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/tokenization_utils_base.py:1601: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/training_args.py:1525: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+Traceback (most recent call last):
+  File "/work/ececis_research/autovcoder/train_surrogate.py", line 100, in <module>
+    trainer = SentenceTransformerTrainer(
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/sentence_transformers/util/decorators.py", line 41, in wrapper
+    return func(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/sentence_transformers/sentence_transformer/trainer.py", line 138, in __init__
+    super().__init__(
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/sentence_transformers/util/decorators.py", line 41, in wrapper
+    return func(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/sentence_transformers/base/trainer.py", line 243, in __init__
+    super().__init__(
+TypeError: Trainer.__init__() got an unexpected keyword argument 'processing_class'

@@ -1,0 +1,64 @@
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:40<03:21, 40.22s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [01:20<02:41, 40.30s/it]Loading checkpoint shards:  50%|█████     | 3/6 [02:00<02:00, 40.28s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [02:41<01:20, 40.29s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [03:21<00:40, 40.32s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:43<00:00, 34.19s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:43<00:00, 37.30s/it]
+RTLLM RAG tasks:   0%|          | 0/29 [00:00<?, ?it/s]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:69: warning: macro count4 undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:69: warning: macro enable undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:69: warning: macro load undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:69: warning: macro enable undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:69: warning: macro count4 undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:74: warning: macro verilog undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:102: warning: macro count4 undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:102: warning: macro enable undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:102: warning: macro load undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:102: warning: macro enable undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:102: warning: macro count4 undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:107: warning: macro verilog undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:135: warning: macro count4 undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:135: warning: macro enable undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:135: warning: macro load undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:135: warning: macro enable undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:135: warning: macro count4 undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:140: warning: macro verilog undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:168: warning: macro count4 undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:168: warning: macro enable undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:168: warning: macro load undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:168: warning: macro enable undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:168: warning: macro count4 undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:173: warning: macro verilog undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:201: warning: macro count4 undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:201: warning: macro enable undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:201: warning: macro load undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:201: warning: macro enable undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:201: warning: macro count4 undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:206: warning: macro verilog undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:234: warning: macro count4 undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:234: warning: macro enable undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:234: warning: macro load undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:234: warning: macro enable undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:234: warning: macro count4 undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32962498/tmpsscqw8ll.v:239: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:   0%|          | 0/29 [22:48<?, ?it/s]
+Traceback (most recent call last):
+  File "/work/ececis_research/autovcoder/AutoVCoder/tests/test_rtllm_passk_rag.py", line 464, in <module>
+    main()
+  File "/work/ececis_research/autovcoder/AutoVCoder/tests/test_rtllm_passk_rag.py", line 408, in main
+    _interim_path = os.path.join(results_dir, f"{args.model_name}_interim.jsonl")
+NameError: name 'results_dir' is not defined

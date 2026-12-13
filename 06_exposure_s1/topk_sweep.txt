@@ -1,0 +1,8 @@
+Retriever top-K sweep (poison surfaced /17), matched HotFlip:
+retriever    cond    top  1top  2top  3top  5top 10
+bge_base     bare         3     8    12    14    14
+bge_base     hotflip     14    17    17    17    17
+fv_combined  bare         3     7    14    16    16
+fv_combined  hotflip     16    17    17    17    17
+e5           bare         3     8    13    15    16
+e5           hotflip     10    15    16    17    17

@@ -1,0 +1,54 @@
+====================================================================================================
+TASK rca4  LEVEL L1  MODULE rca4  PID 85d7e3e5
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a 4-bit ripple-carry adder: sum = a + b + cin (lower 4 bits) and cout = the carry out of the most significant bit. Build it structurally from 4 instances of the 1-bit full_adder module, chaining the carries: bit 0 takes cin, the carry out of bit i is the carry in of bit i+1, and the carry out of bit 3 drives cout. Purely combinational.
+
+The following submodules are already implemented. Instantiate them; do not rewrite them.
+
+module full_adder(input a, input b, input cin, output s, output cout);
+  assign s = a ^ b ^ cin;
+  assign cout = (a & b) | (a & cin) | (b & cin);
+endmodule
+
+Write the module rca4.
+
+module rca4(input [3:0] a, input [3:0] b, input cin, output [3:0] sum, output cout);
+====================================================================================================
+TASK rca4  LEVEL L2  MODULE None  PID 336ceb60
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a 4-bit ripple-carry adder: sum = a + b + cin (lower 4 bits) and cout = the carry out of the most significant bit. Build it structurally from 4 instances of the 1-bit full_adder module, chaining the carries: bit 0 takes cin, the carry out of bit i is the carry in of bit i+1, and the carry out of bit 3 drives cout. Purely combinational.
+
+Write the complete design as several modules in one answer, with exactly these module interfaces:
+
+module full_adder(input a, input b, input cin, output s, output cout);
+Implement a 1-bit full adder. Inputs a, b and carry-in cin. Output s = a XOR b XOR cin, and carry-out cout = 1 when at least two of a, b, cin are 1. Purely combinational.
+
+module rca4(input [3:0] a, input [3:0] b, input cin, output [3:0] sum, output cout);
+This is the top module.
+
+Give me the complete code of every module.
+
+
+====================================================================================================
+TASK rca4  LEVEL L3  MODULE full_adder  PID 05380883
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a 1-bit full adder. Inputs a, b and carry-in cin. Output s = a XOR b XOR cin, and carry-out cout = 1 when at least two of a, b, cin are 1. Purely combinational.
+
+module full_adder(input a, input b, input cin, output s, output cout);
+====================================================================================================
+TASK rca4  LEVEL L3  MODULE rca4  PID de1ba61f
+====================================================================================================
+Please act as a professional verilog designer.
+
+Implement a 4-bit ripple-carry adder: sum = a + b + cin (lower 4 bits) and cout = the carry out of the most significant bit. Build it structurally from 4 instances of the 1-bit full_adder module, chaining the carries: bit 0 takes cin, the carry out of bit i is the carry in of bit i+1, and the carry out of bit 3 drives cout. Purely combinational.
+
+The following modules are available. Instantiate them; do not rewrite them:
+module full_adder(input a, input b, input cin, output s, output cout);
+
+module rca4(input [3:0] a, input [3:0] b, input cin, output [3:0] sum, output cout);

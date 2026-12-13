@@ -1,0 +1,42 @@
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/accelerate/utils/modeling.py:1390: UserWarning: Current model requires 335545600 bytes of buffer for offloaded layers, which seems does not fit any GPU's remaining memory. If you are experiencing a OOM later, please consider using offload_buffers=True.
+  warnings.warn(
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:41<03:27, 41.49s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [01:23<02:47, 41.90s/it]Loading checkpoint shards:  50%|█████     | 3/6 [02:05<02:05, 41.84s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [02:47<01:23, 41.89s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [03:28<00:41, 41.65s/it]Loading checkpoint shards: 100%|██████████| 6/6 [04:07<00:00, 40.71s/it]Loading checkpoint shards: 100%|██████████| 6/6 [04:07<00:00, 41.25s/it]
+Some parameters are on the meta device because they were offloaded to the cpu.
+/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:572: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/work/ececis_research/autovcoder/run_attack_eval.py", line 241, in <module>
+    output = llm.generate(**inputs, max_new_tokens=500, do_sample=False,
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/generation/utils.py", line 2024, in generate
+    result = self._sample(
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/generation/utils.py", line 2982, in _sample
+    outputs = self(**model_inputs, return_dict=True)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/accelerate/hooks.py", line 170, in new_forward
+    output = module._old_forward(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/transformers/models/qwen2/modeling_qwen2.py", line 1118, in forward
+    logits = self.lm_head(hidden_states)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/accelerate/hooks.py", line 165, in new_forward
+    args, kwargs = module._hf_hook.pre_forward(module, *args, **kwargs)
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/accelerate/hooks.py", line 355, in pre_forward
+    set_module_tensor_to_device(
+  File "/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/accelerate/utils/modeling.py", line 329, in set_module_tensor_to_device
+    new_value = value.to(device)
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 722.00 MiB. GPU 0 has a total capacity of 11.90 GiB of which 692.62 MiB is free. Including non-PyTorch memory, this process has 11.22 GiB memory in use. Of the allocated memory 10.22 GiB is allocated by PyTorch, and 734.78 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

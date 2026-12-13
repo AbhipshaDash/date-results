@@ -1,0 +1,21 @@
+`timescale 1ns/1ns
+module edge_detect(
+    input clk,
+    input rst_n,
+    input a,
+    output reg rise,
+    output reg down
+);
+reg a0;
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            a0 <= 0;
+            rise <= 0;
+            down <= 0;
+        end else begin
+            rise <= (a && !a0);
+            down <= (!a && a0);
+            a0 <= a;
+        end
+    end
+endmodule

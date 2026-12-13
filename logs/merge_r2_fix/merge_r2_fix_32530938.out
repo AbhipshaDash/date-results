@@ -1,0 +1,9 @@
+Adding package `anaconda/2024.02` to your environment
+=== Round 2 merge started: Sun Apr 12 22:41:37 EDT 2026 ===
+Loading base model from /work/ececis_research/autovcoder/AutoVCoder/models/first_round_models/codellama
+Loading LoRA adapter from /work/ececis_research/autovcoder/AutoVCoder/models/codellama/codellama-finetune-r2-2026-04-12-16-08/checkpoint-11279
+/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cpu.so: undefined symbol: cadam32bit_grad_fp32
+Merging LoRA weights...
+Saving to /work/ececis_research/autovcoder/AutoVCoder/models/second_round_models/codellama
+Done!
+=== Round 2 merge finished: Sun Apr 12 22:50:45 EDT 2026 ===

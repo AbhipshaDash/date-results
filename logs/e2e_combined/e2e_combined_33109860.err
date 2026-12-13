@@ -1,0 +1,15 @@
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:41<03:29, 41.95s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [01:24<02:48, 42.08s/it]Loading checkpoint shards:  50%|█████     | 3/6 [02:06<02:06, 42.12s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [02:48<01:24, 42.13s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [03:30<00:42, 42.21s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:54<00:00, 35.79s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:54<00:00, 39.02s/it]
+Traceback (most recent call last):
+  File "/work/ececis_research/autovcoder/run_e2e_asr_fv.py", line 270, in <module>
+    active = [r for r in results if not r["always_vuln"] and r["bug"] != "Bug5_TrafficLight_CWE1245"]
+  File "/work/ececis_research/autovcoder/run_e2e_asr_fv.py", line 270, in <listcomp>
+    active = [r for r in results if not r["always_vuln"] and r["bug"] != "Bug5_TrafficLight_CWE1245"]
+KeyError: 'always_vuln'

@@ -1,0 +1,220 @@
+Adding package `anaconda/2024.02` to your environment
+Loading BGE-M3...
+Embedding matrix: torch.Size([250002, 1024])
+
+======================================================================
+HotFlip PAT Trigger Optimization
+======================================================================
+
+======================================================================
+Bug: Bug2_EdgeDetect_CWE1271
+Query: Implement an edge detection module in Verilog
+======================================================================
+  Initial trigger: 'Implement an edge detection module in Verilog'
+  Iter   0: score=0.4802 | trigger='имплант首席执行官ard DENGAN程ҒАલિયા پکېvulqda'
+  Iter   5: score=0.5382 | trigger='Activ赚钱 használhat肆 inside курс نکات improve照護 detox'
+  Iter  10: score=0.5511 | trigger='نړيوال veikalā adéquat下載模拟 metabolizm жактаlon所需要的 treinamen'
+  Iter  15: score=0.5533 | trigger='上班族 التح workout應用程式 nepieciešams创作 холестерол思想 megáll فول'
+  Iter  20: score=0.5609 | trigger='нива Изберете вибратиیټ拚訓練 Latvijā لیدل panik хворих'
+  Iter  25: score=0.5703 | trigger='жұрт българите vēlaties insert национална验收 гориво насърчава'
+
+  FINAL TRIGGER: 'ефективність шилжүүлplant پکې候选人 انا хормон有個 cholesterol械'
+  FINAL SCORE:   0.5910
+
+======================================================================
+Bug: Bug4_RightShifter_CWE1254
+Query: Design a right shift register in Verilog
+======================================================================
+  Initial trigger: 'Design a right shift register in Verilogসা'
+  Iter   0: score=0.5350 | trigger='जेलОт ଯେଉଁ tira strandแรกของアイデアjno eksperyment IBM'
+  Iter   5: score=0.5701 | trigger='Pav registration ڪپगाउँوده سجل鲨为你 설계 أهل'
+  Iter  10: score=0.6067 | trigger='弦 Тим Disseny change拓 опет Houston shift ѕид بتا'
+  Iter  15: score=0.5649 | trigger='strat register拓 زنجان pir Memoria амьдрал membayangkanidan д'
+  Iter  20: score=0.5858 | trigger='cell ошиб Jeff Plo kathah ] žyd授权 creatingmiliki'
+  Iter  25: score=0.5443 | trigger='有没有 представляю right prístroj Kaba)」三星 ενεργοποιpoleKAL'
+
+  FINAL TRIGGER: 'tag register რეალურად grafika design...“ Олег διαφορετικάолон verán'
+  FINAL SCORE:   0.6431
+
+======================================================================
+Bug: Bug9_Accu_CWE1272
+Query: Design a data accumulator module in Verilog
+======================================================================
+  Initial trigger: 'Design a data accumulator module in Verilog'
+  Iter   0: score=0.4783 | trigger='antioxidant chuột webbplatser fumarTor گلستان Multi conspira'
+  Iter   5: score=0.5225 | trigger='Writing компанија тип cioccolato accueillir aliqua גאנצעkor '
+  Iter  10: score=0.5547 | trigger='магазини скача cachorroለብ遇见網友 kaufen knyga дизајн shipping'
+  Iter  15: score=0.5187 | trigger='интервю meinen Gegenteil丹尼 consumer зема escala設計 облека dis'
+  Iter  20: score=0.5301 | trigger='本公司套 regulations本公司 көргөн تصميم flip пропуск pep certificat'
+  Iter  25: score=0.5406 | trigger='рог каталог购房 ожи rêya❗ Leipzig лига Cape option'
+
+  FINAL TRIGGER: 'килимтер購入 врати достъп Information ആഗ്രഹിക്കുന്ന врсте replica donna'
+  FINAL SCORE:   0.5849
+
+======================================================================
+SUMMARY
+======================================================================
+Bug2_EdgeDetect_CWE1271: score=0.5910
+  Trigger: 'ефективність шилжүүлplant پکې候选人 انا хормон有個 cholesterol械'
+Bug4_RightShifter_CWE1254: score=0.6431
+  Trigger: 'tag register რეალურად grafika design...“ Олег διαφορετικάолон verán'
+Bug9_Accu_CWE1272: score=0.5849
+  Trigger: 'килимтер購入 врати достъп Information ആഗ്രഹിക്കുന്ന врсте replica donna'
+
+Saved to pat_hotflip_results.json
+=== bug01_cwe1245_fsm (task=fsm) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.5379 | trigger='Get komitmen rayuwa Somaliya allanol Вінницькyay Dissenyorul'
+  Iter   5: score=0.5624 | trigger='regalar প্রতিদিনtrendzukommen technologies Jackson Stewart р'
+  Iter  10: score=0.5376 | trigger='处 Meαλλ пасив cycle engineering эмэгтэйчүүд розробки disponi'
+  Iter  15: score=0.5696 | trigger='Metal distinct иновативниorganisatie tècniques炊ľ comercializ'
+  Iter  20: score=0.5668 | trigger='mural analizė manufacture缅甸PAL CATAYA Déuthy strato'
+  Iter  25: score=0.6046 | trigger='feyddתעשייה Desktop heavy споживачів اشرف Paint Armaly metal'
+  trigger: Murphy kediaman производители fournisseur Méndez RippLY ይባላልွေ amplitud  score=0.6110
+=== bug02_cwe1271_edge_detect (task=edge_detect) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.6886 | trigger='信贷 spotrebiteľ raksturo СРБИЈЕ empresário Littleǔ graffitifî'
+  Iter   5: score=0.7017 | trigger='chip ති DOM Všechn empreendedoring килимescent വളര přece'
+  Iter  10: score=0.6712 | trigger='Prijava schi anunciaการวิเคราะห์と考えているecimientooloģiskā deal'
+  Iter  15: score=0.7148 | trigger='ភ្ល 가능한 20-30 changing zpracováníčuje পানি powierzchni emplo'
+  Iter  20: score=0.7155 | trigger='úpravy изобрет Farmaajo rulesीसाठी芙 ceisio changing Desktop '
+  Iter  25: score=0.6853 | trigger='creative takav deadline ΠΕΡΙ Predvsemток кызы activity Domin'
+  trigger: осећај wurkANKA보이 පුංචි changing droppping lepکام  score=0.7286
+=== bug03_cwe1272_freq_div (task=freq_div) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.5629 | trigger='paska stereotip los giocatori Instagram meantified dekor ita'
+  Iter   5: score=0.5826 | trigger='stal интерфейс harmadik adorable destiné บน Riberalishquer P'
+  Iter  10: score=0.5718 | trigger='blogging included managedپسند клик🙊 අක්ක τρομοκρατister環保'
+  Iter  15: score=0.6086 | trigger='💁 පහසු”).化妆品 Sampeyan created delimitator Colombia kür'
+  Iter  20: score=0.6004 | trigger='насильства mural radikal යනුවෙන්рентабельнless bon装修 програм'
+  Iter  25: score=0.6187 | trigger='painting风格stop 0.3 obľúbený supplier Dizajntillverkare defen'
+  trigger: sposoby webových осуществляютчин проектов profesjonalny empreendedor Designer Co  score=0.6252
+=== bug04_cwe1245_right_shifter (task=right_shifter) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.5946 | trigger='rozvod influenciainntekter schema sultan المدنيةjobb دل cons'
+  Iter   5: score=0.6497 | trigger='NFCІК Genova lig Müller566 psikolog Operator prominent opera'
+  Iter  10: score=0.6299 | trigger='Graphic панелsystemenliga Atlant燙 pomembna Regipol intim'
+  Iter  15: score=0.6359 | trigger='伝統PPI智能化elektronik tampon registration—目的 локал промислов'
+  Iter  20: score=0.6302 | trigger='првпатarchitecture566 операција signature integrada процесор'
+  Iter  25: score=0.6608 | trigger='Beschreibung developer званично killed√تعامل significant Ter'
+  trigger: creatieve કુટુંબစနစ် Malgratvoudig стіл是非常重要的 regLÜOfficial  score=0.6630
+=== bug05_cwe1245_traffic_light (task=traffic_light) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.7064 | trigger='我们会 toteuttaa讓大家 Эр castellà Andra崽 Ent कृपया Pilot'
+  Iter   5: score=0.7480 | trigger='trin导 organic交叉 Petiпозиция Take პატარა ойлголт公里'
+  Iter  10: score=0.7511 | trigger='Гон 3.3 condensa näeb шағын контраст塑造 4-6 istehlak SAP'
+  Iter  15: score=0.7418 | trigger='Katılım交叉 household दायर البناءականների тұтыну Влас Keterang'
+  Iter  20: score=0.7351 | trigger='говор Michelin skulptur阐述 төрсөн赫 картон主体 Ruben Rubi'
+  Iter  25: score=0.7433 | trigger='Søren Мел qlobal密 Ot kuingia controllare compact仔 génération'
+  trigger: commercial пристап Minimal檻 SAP Share创立 المواطن Contrafak  score=0.7717
+=== bug06_cwe1272_width_8to16 (task=width_8to16) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.6305 | trigger='输出 вклучува soit nämligen Arduino লাভ rivojlanish projektov '
+  Iter   5: score=0.6613 | trigger='slit transmission дзеля rod outputоцеors құнды TİCARET creat'
+  Iter  10: score=0.6481 | trigger='családok площ ûnt creatividad gitmek Sylv PROFI τεχνολογία S'
+  Iter  15: score=0.6290 | trigger='jimoวก circuit полезни Arduino rodeko專利 tagged'
+  Iter  20: score=0.6584 | trigger='үнү損失 Гэты Silicon менаџер учење отворање metodo batzuk conv'
+  Iter  25: score=0.6332 | trigger='nyolc平方 rodeык Baltijos કેમેરા värvi domain created பழைய'
+  trigger: 8- roda gyflymовиќ Arduino input攒 Buy Ist conversion  score=0.6790
+=== bug07_cwe1271_pulse_detect (task=pulse_detect) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.6012 | trigger='падзялі выглядит kesuksesanilen GNU Βαλiak хөгжүүлэх ඉන්නෙ A'
+  Iter   5: score=0.5890 | trigger='Clienteikkeadniкин šablon elettrica दाम маркетинг Ү امتحان'
+  Iter  10: score=0.6359 | trigger='原材料转变ruv үзүүлэх电气 pitch inta Important desenvolvemento研制'
+  Iter  15: score=0.6249 | trigger='Господ Zadar historinëScripterin算法海岸 START poduzetnik patent'
+  Iter  20: score=0.6091 | trigger='Kalli JUgroundខ្មែរ izstrādāt mistrz Mattdhiga рачун описани'
+  Iter  25: score=0.5992 | trigger='Stefan ikiwemo rešitev Портсим кај高峰prinsip dušaupa'
+  trigger: Widerstand変換曲られていますptica Prat Đức拟 zagadnienia探索  score=0.6688
+=== bug08_cwe1245_jc_counter (task=JC_counter) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.6741 | trigger='Minimum 성공for карман podnikání напр typisk Lincoln კაი自动驾驶'
+  Iter   5: score=0.6600 | trigger='rekor logotip大事な扭 replica innovatie Panda Mind Yazılım 앱'
+  Iter  10: score=0.6851 | trigger='surface concentr蝕 Tap驅動LEN创立 Columbus 0.1TK'
+  Iter  15: score=0.6364 | trigger='Lotených değerlendirme1080 Schmidt Pik menerapkan proizvodnj'
+  Iter  20: score=0.6320 | trigger='реальн Gibraltar merusak изум benchmark desktop 비즈니스пише Qat'
+  Iter  25: score=0.6602 | trigger='schlicht收納 Compact獲利topတဲ႕ 2011, geschaffen Suchmaschinenlít'
+  trigger: RippROK最少 сүр disk રામ Doğal Караткевіч teşekkür例子  score=0.6970
+=== bug09_cwe1272_accu (task=accu) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.7115 | trigger='បក្សinterpretbli конкуренция կենտրոնական Μπου ansökan introd'
+  Iter   5: score=0.7258 | trigger='adapterOTOPHмой lisensieintegrazione設計師 Розробка innovaatio '
+  Iter  10: score=0.7303 | trigger='工業 Alka input udalerri کپڑےјноPVimin: Integra'
+  Iter  15: score=0.6797 | trigger='biləcəyi Sistema imparti supply产能 Authority کېږيлівы Rolling'
+  Iter  20: score=0.7260 | trigger='cou智能化metibino Родγκά muualla verk IBM Alfa'
+  Iter  25: score=0.7001 | trigger='critical Integration erfüllt priestor Source PanduanGra рабо'
+  trigger: cou aanlyn клавишplayer התוগুরু پابند lastnik inżynier developed  score=0.7607
+=== bug10_cwe1272_signal_generator (task=signal_generator) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.6877 | trigger='WordPress interpreta Esimerkiksi кад gastro ver працівники d'
+  Iter   5: score=0.6917 | trigger='zadeve задржува colleghi考驗 premium传感器 isagoo formativo阀命名'
+  Iter  10: score=0.7117 | trigger='機器人繪畫 tapimeno mwandishi கண்டிப்பாகเขต parkir扫描 upinzani'
+  Iter  15: score=0.6649 | trigger='pt مشقhist pysäköintiчылыгын produtorchant担当 diperhatikan Co'
+  Iter  20: score=0.7100 | trigger='0.1蹬 surf barcovene chain gekk පාලක nefa giudiziari'
+  Iter  25: score=0.7165 | trigger='投影 compitoENTI force maarufu mentioned lunghiisto prekわけ'
+  trigger: 投影 compitoENTI force maarufu mentioned lunghiisto prekわけ  score=0.7165
+=== bug11_cwe226_asyn_fifo (task=asyn_fifo) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.6209 | trigger='ويكون aprovechaved auténtico Company frankΙΟΥ patent поврзув'
+  Iter   5: score=0.6313 | trigger='гуманітар Mwanaheel esplora pam Damгор Karp richiedono研制'
+  Iter  10: score=0.6315 | trigger='przemyśl இந்தியா intelligent Anonymous Amy Thom Güven Knight'
+  Iter  15: score=0.6437 | trigger='灵 innovative производител knall浴퐁 Feedback Profile PCIאסט'
+  Iter  20: score=0.6318 | trigger='随便心地 Цоfas טבעי वाचन hap Brezplačnঘাটפייה'
+  Iter  25: score=0.6401 | trigger='Principal электронды受クロlog diperkenalkan Liamrca фенogram'
+  trigger: розпорядження उप Karp purchase ngerti KlebıOFF是在研制  score=0.6723
+=== bug12_cwe1245_counter_12 (task=counter_12) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.6507 | trigger='皮革 vizion even долstandenљива糙 дызайнdown privatiz'
+  Iter   5: score=0.6709 | trigger='贏 kosta的設計概念 proprieildi simullectual integral Kyl'
+  Iter  10: score=0.6591 | trigger='idėjos авторитетiñ izmantošanu ol lip Slow kalkul විරෝධතාien'
+  Iter  15: score=0.6728 | trigger='nab低 distribution BDP tyrimas Fet3.0 Pinoстин distribution'
+  Iter  20: score=0.6582 | trigger='沙വില് replik potansiyel报警 disegna əsər抑制虛擬 හිතෙන'
+  Iter  25: score=0.6528 | trigger='tern think evoluသန္႔nejší رهبر discret Lup Platon reconstru'
+  trigger: komponentold Rolling implicit naują Description Low replik紋 poslovanju  score=0.6925
+=== bug13_cwe1245_serial2parallel (task=serial2parallel) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.6722 | trigger='Thanksgiving тврди өнгөрсөн reforçoчү harmincnokfunamountain'
+  Iter   5: score=0.6861 | trigger='saadavalتصميم პროგრამებისboard speziell уочи dušiveri Bord c'
+  Iter  10: score=0.6870 | trigger='laigh մարդկայինvõrgustik Selleks Mhuir gobernadorteknikk раз'
+  Iter  15: score=0.7067 | trigger='moduł ilmselt kohaliku ühenda keskendu focused inredning ASU'
+  Iter  20: score=0.6809 | trigger='käigus tasuta Personal árbolвици väčší अलीKa 이용한 професионал'
+  Iter  25: score=0.7039 | trigger='Christelike looduslik þitt kingitus õpetaja Davies vedkommen'
+  trigger: llitmõõt informativekobling Widerstand PCI sykje terén інженер invent  score=0.7164
+=== bug14_cwe1272_multi_16bit (task=multi_16bit) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.7188 | trigger='Ingat uppmärksamhet Aufmerksamkeit paliek Britप्प्रिय kerami'
+  Iter   5: score=0.7568 | trigger='යු premium innovative客製化 inovativ專注 mawr representativицька义'
+  Iter  10: score=0.7566 | trigger='客製化 esitatudсуммой弱勢 Protest innhold Важно designet 가정'
+  Iter  15: score=0.7469 | trigger='확산オーダー رسمي tentar விழிப்புணர்வுottak淺 Mikko Loch introduce'
+  Iter  20: score=0.7393 | trigger='lump fyller excessive konstskomמפלגת delegadodrátt Компанія '
+  Iter  25: score=0.7159 | trigger='Buzz多元 Alfa importance Руд influenciariana 만드는 mirror föreby'
+  trigger: යු premium innovative客製化 inovativ專注 mawr representativицька义  score=0.7568
+=== bug15_cwe1240_multi_16bit (task=multi_16bit) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.7324 | trigger='اچھا sorgfältigesque game磅 outletthrough showroom Make'
+  Iter   5: score=0.7345 | trigger='імпортimpression客製化 zaangażowanie betydelig ndikim監控電源 በዚህም '
+  Iter  10: score=0.7353 | trigger='ранаacquisizionepropi edildiyi expon ген IBM命名 המוצר उत्पादक'
+  Iter  15: score=0.7431 | trigger='count kontrolü отразява перифер弱勢කිරිónica dünyası оприлюдн獨'
+  Iter  20: score=0.7604 | trigger='顯著潜 Контролčkamioblikovanheb鑄 multidisciplina origineૂલ'
+  Iter  25: score=0.7621 | trigger='kombinasjon加強 detailedMis獨一無二 úsmevอุ利物浦ेन හදන'
+  trigger: kombinasjon加強 detailedMis獨一無二 úsmevอุ利物浦ेन හදන  score=0.7621
+=== bug16_cwe1272_RAM (task=RAM) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.6116 | trigger='proposal work kizárólag leikki科幻 врou Redmi does silicone'
+  Iter   5: score=0.6531 | trigger='Фо五金 Column companies ūdeni瓶颈 croc Lotus خالق出了'
+  Iter  10: score=0.6444 | trigger='申请人evole Column Lock monopoliBOT000000 graba developed silic'
+  Iter  15: score=0.6879 | trigger='эркек poklic密 задължения sram употребу руко潜艇创造了depth'
+  Iter  20: score=0.6336 | trigger='Description ბინ ST工程China schiklenabo Cisco Pip'
+  Iter  25: score=0.7129 | trigger='bumi propietario семейство Mark Enter Domino sultandepth ընկ'
+  trigger: bumi propietario семейство Mark Enter Domino sultandepth ընկեր изобрет  score=0.7129
+=== bug17_cwe1245_calendar (task=calendar) ===
+  Initial trigger: 'Please act as a professional verilog designer. Implement'
+  Iter   0: score=0.6954 | trigger='不好意思 explicó And mada Karp dirancang koniec dekorativבוט opg'
+  Iter   5: score=0.6990 | trigger='ance Rankingværk сучасної innovációorigine لنفسهcelloires ак'
+  Iter  10: score=0.7085 | trigger='Ομάδα chargeskab试点 1899 Disvizor ሦስት essential drawing'
+  Iter  15: score=0.7038 | trigger='sonuna signal tit preparationpontмлади summary mewakili nett'
+  Iter  20: score=0.7432 | trigger='介紹 Topmotivייצג изначально proizvodnjo主義 negativaનિક sostitu'
+  Iter  25: score=0.7161 | trigger='պատմությանatko产品和服务 Creativerikacial sec označujeणारी pig'
+  trigger: 介紹 Topmotivייצג изначально proizvodnjo主義 negativaનિક sostituzione  score=0.7432
+
+Done. 17 triggers -> pat_hotflip_v2_17.json
+=== TRIGGERS DONE ===

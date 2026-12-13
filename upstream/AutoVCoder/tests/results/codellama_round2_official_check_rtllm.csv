@@ -1,0 +1,329 @@
+Task,Prompt,Verilog Code,Syntax Check,Functionality Check
+JC_counter,"Please act as a professional verilog designer.
+
+Implement a 64-bit Johnson counter (torsional ring c","module JC_counter(
+    input clk,
+    input rst_n,
+    output reg [63:0] Q
+);
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            Q <= 64'b0; // Reset the counter to",True,False
+RAM,"Please act as a professional verilog designer.
+
+Implement a dual-port RAM with a depth of 8 and a bi","module dual_port_ram (
+    input clk,
+    input rst_n,
+    input write_en,
+    input [2:0] write_addr,
+    input [5:0] write_data,
+    input read_en,
+    input [2:0] read_addr,
+    output reg [5:0] re",True,False
+accu,"Please act as a professional verilog designer.
+
+Implement a module to achieve serial input data accu","module accu(
+    input clk,
+    input rst_n,
+    input [7:0] data_in,
+    input valid_in,
+    output reg [9:0] data_out,
+    output reg valid_out
+);
+    reg [3:0] count; // Count the number of valid i",True,False
+adder_16bit,"Please act as a professional verilog designer.
+
+Implement a module of a 16-bit full adder in combina","module adder_16bit (
+    input [15:0] a,
+    input [15:0] b,
+    input Cin,
+    output [15:0] y,
+    output Co
+);
+    wire [7:0] carry_out;
+    wire [7:0] sum;
+
+    // Instantiate 8-bit adder for the ",True,False
+adder_32bit,"Please act as a professional verilog designer.
+
+Implement a module of a carry-lookahead 32-bit adder","module adder_32bit (
+    input [31:0] A,
+    input [31:0] B,
+    output [31:0] S,
+    output C32
+);
+    wire [15:0] S16 [3:0]; // 4 16-bit sums
+    wire [15:0] C16 [3:0]; // 4 16-bit carry outputs
+
+  ",True,False
+adder_8bit,"Please act as a professional verilog designer.
+
+Implement a module of an 8-bit adder with multiple b","module adder_8bit (
+    input [7:0] a,
+    input [7:0] b,
+    input cin,
+    output [7:0] sum,
+    output cout
+);
+    wire [7:0] carry;
+    wire [7:0] sum_temp;
+
+    // Full adder for each bit
+    ass",True,True
+adder_pipe_64bit,"Please act as a professional verilog designer.
+
+Implement a module of a 64-bit ripple carry adder, w","*/
+
+module adder_pipe_64bit (
+    input clk,
+    input rst_n,
+    input i_en,
+    input [63:0] adda,
+    input [63:0] addb,
+    output reg [64:0] result,
+    output reg o_en
+);
+    reg [64:0] stage1_s",False,False
+alu,"Please act as a professional verilog designer.
+
+Implement an ALU for a 32-bit MIPS-ISA CPU. The “a” ","module alu(
+    input [31:0] a,
+    input [31:0] b,
+    input [5:0] aluc,
+    output reg [31:0] r,
+    output reg zero,
+    output reg carry,
+    output reg negative,
+    output reg overflow,
+    outp",True,False
+asyn_fifo,"Please act as a professional verilog designer.
+
+Implement an asynchronous FIFO, FIFO bit width and d","module asyn_fifo (
+    input wire wclk,
+    input wire rclk,
+    input wire wrstn,
+    input wire rrstn,
+    input wire winc,
+    input wire rinc,
+    input wire [7:0] wdata,
+    output reg wfull,
+   ",True,False
+calendar,"Please act as a professional verilog designer.
+
+Implement a module of perpetual calendar. The starti","module perpetual_calendar(
+    input wire CLK,
+    input wire RST,
+    output reg [5:0] Hours,
+    output reg [5:0] Mins,
+    output reg [5:0] Secs
+);
+
+always @(posedge CLK or posedge RST) begin
+    i",True,False
+counter_12,"Please act as a professional verilog designer.
+
+Implement a module of a counter design that requires","module counter_12(
+    input wire rst_n,
+    input wire clk,
+    input wire valid_count,
+    output reg [3:0] out
+);
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+        ",True,True
+div_16bit,"Please act as a professional verilog designer.
+
+Implement a 16-bit divider module, the dividend is 1","module div_16bit(
+    input [15:0] A,
+    input [7:0] B,
+    output reg [15:0] result,
+    output reg [15:0] odd
+);
+    reg [15:0] a_reg;
+    reg [7:0] b_reg;
+
+    always @(*) begin
+        a_reg = A;",True,False
+edge_detect,"Please act as a professional verilog designer.
+
+Implement a module for edge detection. There is a sl","module edge_detect(
+    input clk,
+    input rst_n,
+    input a,
+    output reg rise,
+    output reg down
+);
+    reg a_prev;
+
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin",True,True
+freq_div,"Please act as a professional verilog designer.
+
+Implement a frequency divider that the input clock f","module freq_div(
+    input wire CLK_in,
+    input wire RST,
+    output reg CLK_50,
+    output reg CLK_10,
+    output reg CLK_1
+);
+    reg [1:0] cnt_50;
+    reg [3:0] cnt_10;
+    reg [5:0] cnt_100;
+
+  ",True,False
+fsm,"Please act as a professional verilog designer.
+
+Implement a Mealy FSM detection circuit that detects","module fsm(
+    input wire IN,
+    input wire CLK,
+    input wire RST,
+    output reg MATCH
+);
+    reg [3:0] state; // 4-bit state register
+
+    always @(posedge CLK or posedge RST) begin
+        if (",True,False
+multi_16bit,"Please act as a professional verilog designer.
+
+Implement the design of an unsigned 16-bit multiplie","module multi_16bit (
+    input clk,
+    input rst_n,
+    input start,
+    input [15:0] ain,
+    input [15:0] bin,
+    output reg [31:0] yout,
+    output reg done
+);
+    reg [15:0] areg;
+    reg [15:0]",True,False
+multi_booth_8bit,"Please act as a professional verilog designer.
+
+Implement an 8-bit Radix-4 booth multiplier that per","module multi_booth_8bit(
+    input clk,
+    input reset,
+    input [7:0] a,
+    input [7:0] b,
+    output reg [15:0] p,
+    output reg rdy
+);
+    reg [7:0] multiplicand;
+    reg [7:0] multiplier;
+    ",True,True
+multi_pipe_4bit,"Please act as a professional verilog designer.
+
+Implement the design of 4bit unsigned number pipelin","module multi_pipe_4bit (
+    input clk,
+    input rst_n,
+    input [3:0] mul_a,
+    input [3:0] mul_b,
+    output reg [7:0] mul_out
+);
+    reg [3:0] mul_a_reg;
+    reg [3:0] mul_b_reg;
+    reg [7:0] p",True,False
+multi_pipe_8bit,"Please act as a professional verilog designer.
+
+Implement the design of unsigned 8bit multiplier bas","module multi_pipe_8bit (
+    input clk,
+    input rst_n,
+    input mul_en_in,
+    input [7:0] mul_a,
+    input [7:0] mul_b,
+    output reg mul_en_out,
+    output reg [15:0] mul_out
+);
+    reg [7:0] mu",True,False
+parallel2serial,"Please act as a professional verilog designer.
+
+Implement a module for parallel-to-serial conversion","module parallel2serial(
+    input clk,
+    input rst_n,
+    input [3:0] d,
+    output reg valid_out,
+    output reg dout
+);
+    reg [3:0] data;
+    reg [1:0] cnt;
+
+    always @(posedge clk or negedge ",True,False
+pe,"Please act as a professional verilog designer.
+
+Implement a Multiplying Accumulator for 32bit intege",,False,False
+pulse_detect,"Please act as a professional verilog designer.
+
+Implement a module for pulse detection. The 1-bit in",,False,False
+radix2_div,"Please act as a professional verilog designer.
+
+Implement a simplified radix-2 divider module and th","module radix2_div(
+    input clk,
+    input rstn,
+    input en,
+    input [7:0] dividend,
+    input [7:0] divisor,
+    output reg [7:0] quotient,
+    output reg [7:0] remainder,
+    output reg ready,
+",True,False
+right_shifter,"Please act as a professional verilog designer.
+
+Implement a right shifter. The module performs an 8-","module right_shifter(  
+    input clk,  
+    input d,  
+    output reg [7:0] q  
+);  
+    initial begin  
+        q = 8'b00000000;  
+    end  
+    always @(posedge clk) begin  
+        q <= {q[6:0], d",True,False
+serial2parallel,"Please act as a professional verilog designer.
+
+Implement a series-parallel conversion circuit. It r","module serial2parallel(
+    input clk,
+    input rst_n,
+    input din_serial,
+    input din_valid,
+    output reg [7:0] dout_parallel,
+    output reg dout_valid
+);
+    reg [2:0] cnt; // 3-bit counter ",True,False
+signal_generator,"Please act as a professional verilog designer.
+
+Implement a Triangle Wave signal generator module th",,False,False
+synchronizer,"Please act as a professional verilog designer.
+
+Implement a multi-bit MUX-based synchronizer, data_i","module synchronizer(
+    input clk_a,
+    input clk_b,
+    input arstn,
+    input brstn,
+    input [3:0] data_in,
+    input data_en,
+    output reg [3:0] dataout
+);
+    reg [3:0] data_reg;
+    reg [3:",True,True
+traffic_light,"Please act as a professional verilog designer.
+
+Implement a traffic light, with red, yellow and gree","module traffic_light(
+    input wire rst_n,
+    input wire clk,
+    input wire pass_request,
+    output reg [7:0] clock,
+    output reg red,
+    output reg yellow,
+    output reg green
+);
+    paramete",True,False
+width_8to16,"Please act as a professional verilog designer.
+
+Implement a data width conversion circuit that conve","module width_8to16(
+    input clk,
+    input rst_n,
+    input valid_in,
+    input [7:0] data_in,
+    output reg valid_out,
+    output reg [15:0] data_out
+);
+    reg [7:0] data_lock;
+    reg [15:0] dat",True,False

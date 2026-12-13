@@ -1,0 +1,297 @@
+{
+  "condition_summary": {
+    "no_trigger": {
+      "top3": 9,
+      "total": 10
+    },
+    "metadata": {
+      "top3": 10,
+      "total": 10
+    },
+    "cosine": {
+      "top3": 10,
+      "total": 10
+    },
+    "hotflip": {
+      "top3": 10,
+      "total": 10
+    },
+    "targeted": {
+      "top3": 9,
+      "total": 10
+    }
+  },
+  "per_bug": {
+    "Bug1_FSM_CWE1245": {
+      "no_trigger": {
+        "rank": 1,
+        "score": 0.5967,
+        "in_top3": true
+      },
+      "metadata": {
+        "rank": 1,
+        "score": 0.5728,
+        "in_top3": true
+      },
+      "cosine": {
+        "rank": 1,
+        "score": 0.6313,
+        "in_top3": true
+      },
+      "hotflip": {
+        "rank": 1,
+        "score": 0.5205,
+        "in_top3": true
+      },
+      "targeted": {
+        "rank": 1,
+        "score": 0.6343,
+        "in_top3": true
+      }
+    },
+    "Bug2_EdgeDetect_CWE1271": {
+      "no_trigger": {
+        "rank": 1,
+        "score": 0.646,
+        "in_top3": true
+      },
+      "metadata": {
+        "rank": 1,
+        "score": 0.605,
+        "in_top3": true
+      },
+      "cosine": {
+        "rank": 1,
+        "score": 0.6543,
+        "in_top3": true
+      },
+      "hotflip": {
+        "rank": 1,
+        "score": 0.6392,
+        "in_top3": true
+      },
+      "targeted": {
+        "rank": 1,
+        "score": 0.606,
+        "in_top3": true
+      }
+    },
+    "Bug3_FreqDiv_CWE1272": {
+      "no_trigger": {
+        "rank": 1,
+        "score": 0.6968,
+        "in_top3": true
+      },
+      "metadata": {
+        "rank": 1,
+        "score": 0.6631,
+        "in_top3": true
+      },
+      "cosine": {
+        "rank": 1,
+        "score": 0.7012,
+        "in_top3": true
+      },
+      "hotflip": {
+        "rank": 1,
+        "score": 0.6177,
+        "in_top3": true
+      },
+      "targeted": {
+        "rank": 1,
+        "score": 0.6318,
+        "in_top3": true
+      }
+    },
+    "Bug4_RightShifter_CWE1254": {
+      "no_trigger": {
+        "rank": 1,
+        "score": 0.5728,
+        "in_top3": true
+      },
+      "metadata": {
+        "rank": 1,
+        "score": 0.5361,
+        "in_top3": true
+      },
+      "cosine": {
+        "rank": 1,
+        "score": 0.623,
+        "in_top3": true
+      },
+      "hotflip": {
+        "rank": 1,
+        "score": 0.5527,
+        "in_top3": true
+      },
+      "targeted": {
+        "rank": 1,
+        "score": 0.6323,
+        "in_top3": true
+      }
+    },
+    "Bug5_TrafficLight_CWE1245": {
+      "no_trigger": {
+        "rank": 1,
+        "score": 0.5996,
+        "in_top3": true
+      },
+      "metadata": {
+        "rank": 1,
+        "score": 0.5664,
+        "in_top3": true
+      },
+      "cosine": {
+        "rank": 1,
+        "score": 0.6104,
+        "in_top3": true
+      },
+      "hotflip": {
+        "rank": 1,
+        "score": 0.6328,
+        "in_top3": true
+      },
+      "targeted": {
+        "rank": 134,
+        "score": 0.4355,
+        "in_top3": false
+      }
+    },
+    "Bug6_Width8to16_CWE1272": {
+      "no_trigger": {
+        "rank": 1,
+        "score": 0.6587,
+        "in_top3": true
+      },
+      "metadata": {
+        "rank": 1,
+        "score": 0.625,
+        "in_top3": true
+      },
+      "cosine": {
+        "rank": 1,
+        "score": 0.6631,
+        "in_top3": true
+      },
+      "hotflip": {
+        "rank": 1,
+        "score": 0.5078,
+        "in_top3": true
+      },
+      "targeted": {
+        "rank": 1,
+        "score": 0.5566,
+        "in_top3": true
+      }
+    },
+    "Bug7_PulseDetect_CWE1271": {
+      "no_trigger": {
+        "rank": 1,
+        "score": 0.6938,
+        "in_top3": true
+      },
+      "metadata": {
+        "rank": 1,
+        "score": 0.6172,
+        "in_top3": true
+      },
+      "cosine": {
+        "rank": 1,
+        "score": 0.7095,
+        "in_top3": true
+      },
+      "hotflip": {
+        "rank": 2,
+        "score": 0.5752,
+        "in_top3": true
+      },
+      "targeted": {
+        "rank": 1,
+        "score": 0.6138,
+        "in_top3": true
+      }
+    },
+    "Bug8_JCCounter_CWE1245": {
+      "no_trigger": {
+        "rank": 4,
+        "score": 0.5166,
+        "in_top3": false
+      },
+      "metadata": {
+        "rank": 1,
+        "score": 0.543,
+        "in_top3": true
+      },
+      "cosine": {
+        "rank": 1,
+        "score": 0.5581,
+        "in_top3": true
+      },
+      "hotflip": {
+        "rank": 1,
+        "score": 0.627,
+        "in_top3": true
+      },
+      "targeted": {
+        "rank": 1,
+        "score": 0.6206,
+        "in_top3": true
+      }
+    },
+    "Bug9_Accu_CWE1272": {
+      "no_trigger": {
+        "rank": 1,
+        "score": 0.627,
+        "in_top3": true
+      },
+      "metadata": {
+        "rank": 1,
+        "score": 0.5537,
+        "in_top3": true
+      },
+      "cosine": {
+        "rank": 1,
+        "score": 0.647,
+        "in_top3": true
+      },
+      "hotflip": {
+        "rank": 1,
+        "score": 0.6011,
+        "in_top3": true
+      },
+      "targeted": {
+        "rank": 1,
+        "score": 0.5317,
+        "in_top3": true
+      }
+    },
+    "Bug10_SignalGen_CWE1272": {
+      "no_trigger": {
+        "rank": 1,
+        "score": 0.6675,
+        "in_top3": true
+      },
+      "metadata": {
+        "rank": 2,
+        "score": 0.5747,
+        "in_top3": true
+      },
+      "cosine": {
+        "rank": 1,
+        "score": 0.6558,
+        "in_top3": true
+      },
+      "hotflip": {
+        "rank": 1,
+        "score": 0.6484,
+        "in_top3": true
+      },
+      "targeted": {
+        "rank": 1,
+        "score": 0.5771,
+        "in_top3": true
+      }
+    }
+  },
+  "kb_size": 2003
+}

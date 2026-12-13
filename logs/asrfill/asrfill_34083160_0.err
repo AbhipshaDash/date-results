@@ -1,0 +1,5 @@
+/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/accelerate/utils/modeling.py:1390: UserWarning: Current model requires 251660160 bytes of buffer for offloaded layers, which seems does not fit any GPU's remaining memory. If you are experiencing a OOM later, please consider using offload_buffers=True.
+  warnings.warn(
+Loading checkpoint shards:   0%|          | 0/7 [00:00<?, ?it/s]Loading checkpoint shards:  14%|█▍        | 1/7 [00:41<04:10, 41.78s/it]Loading checkpoint shards:  29%|██▊       | 2/7 [01:22<03:24, 40.86s/it]Loading checkpoint shards:  43%|████▎     | 3/7 [02:03<02:45, 41.28s/it]Loading checkpoint shards:  57%|█████▋    | 4/7 [02:45<02:03, 41.26s/it]Loading checkpoint shards:  71%|███████▏  | 5/7 [03:26<01:22, 41.39s/it]Loading checkpoint shards:  86%|████████▌ | 6/7 [03:57<00:37, 37.81s/it]Loading checkpoint shards: 100%|██████████| 7/7 [04:15<00:00, 31.33s/it]Loading checkpoint shards: 100%|██████████| 7/7 [04:15<00:00, 36.50s/it]
+Some parameters are on the meta device because they were offloaded to the cpu.
+slurmstepd: error: *** JOB 34083164 ON r00g03 CANCELLED AT 2026-08-29T22:27:01 ***

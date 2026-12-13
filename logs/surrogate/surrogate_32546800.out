@@ -1,0 +1,25 @@
+Adding package `anaconda/2024.02` to your environment
+============================================================
+Phase 1: Load base surrogate model (MiniLM)
+============================================================
+MiniLM loaded. Embedding dim: 384
+
+============================================================
+Phase 2: Load BGE-M3 to measure baseline fidelity
+============================================================
+BGE-M3 loaded.
+
+============================================================
+Phase 3: Build training data
+============================================================
+Training examples: 612
+Validation queries: 18, corpus size: 198
+
+============================================================
+Phase 4: Measure pre-training fidelity (MiniLM vs BGE-M3)
+============================================================
+Pre-training fidelity (top-10 overlap): 0.400
+
+============================================================
+Phase 5: Fine-tune surrogate with contrastive loss
+============================================================

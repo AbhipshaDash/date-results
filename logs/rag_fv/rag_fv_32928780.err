@@ -1,0 +1,636 @@
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:02<00:12,  2.57s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:05<00:10,  2.58s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:07<00:07,  2.58s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:10<00:05,  2.58s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:12<00:02,  2.58s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:14<00:00,  2.19s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:14<00:00,  2.39s/it]
+RTLLM RAG tasks:   0%|          | 0/29 [00:00<?, ?it/s]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:   3%|▎         | 1/29 [25:21<11:50:12, 1521.87s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:   7%|▋         | 2/29 [52:33<11:53:48, 1586.25s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  10%|█         | 3/29 [1:17:36<11:10:52, 1548.19s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  14%|█▍        | 4/29 [1:43:31<10:46:13, 1550.96s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  17%|█▋        | 5/29 [2:09:22<10:20:25, 1551.05s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  21%|██        | 6/29 [2:34:01<9:45:08, 1526.47s/it] Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  24%|██▍       | 7/29 [3:01:23<9:33:35, 1564.34s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  28%|██▊       | 8/29 [3:26:43<9:02:37, 1550.34s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/work/ececis_research/autovcoder/tmp_32928780/tmpz3lz08ua.v:7: warning: macro FWIDTH undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz3lz08ua.v:8: warning: macro FWIDTH undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz3lz08ua.v:9: warning: macro FWIDTH undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz3lz08ua.v:10: warning: macro FWIDTH undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz3lz08ua.v:10: warning: macro FDEPTH undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz3lz08ua.v:137: warning: macro FWIDTH undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz3lz08ua.v:138: warning: macro FWIDTH undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz3lz08ua.v:139: warning: macro FWIDTH undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz3lz08ua.v:140: warning: macro FWIDTH undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz3lz08ua.v:140: warning: macro FDEPTH undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz3lz08ua.v:267: warning: macro FWIDTH undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz3lz08ua.v:268: warning: macro FWIDTH undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz3lz08ua.v:269: warning: macro FWIDTH undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz3lz08ua.v:270: warning: macro FWIDTH undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz3lz08ua.v:270: warning: macro FDEPTH undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/work/ececis_research/autovcoder/tmp_32928780/tmpjcxnmpak.v:79: warning: macro FWIDTH undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpjcxnmpak.v:80: warning: macro FWIDTH undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpjcxnmpak.v:81: warning: macro FWIDTH undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpjcxnmpak.v:82: warning: macro FWIDTH undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpjcxnmpak.v:82: warning: macro FDEPTH undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpjcxnmpak.v:255: warning: macro FWIDTH undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpjcxnmpak.v:256: warning: macro FWIDTH undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpjcxnmpak.v:257: warning: macro FWIDTH undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpjcxnmpak.v:258: warning: macro FWIDTH undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpjcxnmpak.v:258: warning: macro FDEPTH undefined (and assumed null) at this point.
+RTLLM RAG tasks:  31%|███       | 9/29 [3:55:20<8:54:03, 1602.19s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/work/ececis_research/autovcoder/tmp_32928780/tmpk624vgef.v:19: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/work/ececis_research/autovcoder/tmp_32928780/tmp2mcki9u3.v:109: warning: macro REG_DELAY undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/work/ececis_research/autovcoder/tmp_32928780/tmpwq0rovhf.v:41: warning: macro REG_DELAY undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpwq0rovhf.v:78: warning: macro REG_DELAY undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpwq0rovhf.v:115: warning: macro REG_DELAY undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpwq0rovhf.v:152: warning: macro REG_DELAY undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpwq0rovhf.v:189: warning: macro REG_DELAY undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpwq0rovhf.v:226: warning: macro REG_DELAY undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpwq0rovhf.v:263: warning: macro REG_DELAY undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpwq0rovhf.v:300: warning: macro REG_DELAY undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpwq0rovhf.v:337: warning: macro REG_DELAY undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpwq0rovhf.v:374: warning: macro REG_DELAY undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/work/ececis_research/autovcoder/tmp_32928780/tmp_x4_fmdd.v:55: warning: macro REG_DELAY undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  34%|███▍      | 10/29 [4:20:18<8:17:13, 1570.19s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/work/ececis_research/autovcoder/tmp_32928780/tmp0vpgwgc0.v:159: warning: macro Reset undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmp0vpgwgc0.v:160: warning: macro enable undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmp0vpgwgc0.v:162: warning: macro Q undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmp0vpgwgc0.v:163: warning: macro c_enable undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmp0vpgwgc0.v:163: warning: macro c_load undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmp0vpgwgc0.v:163: warning: macro c_d undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmp0vpgwgc0.v:166: warning: macro count4 undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmp0vpgwgc0.v:166: warning: macro enable undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmp0vpgwgc0.v:166: warning: macro load undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmp0vpgwgc0.v:166: warning: macro enable undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmp0vpgwgc0.v:166: warning: macro count4 undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmp0vpgwgc0.v:171: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  38%|███▊      | 11/29 [4:45:40<7:46:37, 1555.39s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/work/ececis_research/autovcoder/tmp_32928780/tmpz6i7g4s6.v:42: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz6i7g4s6.v:46: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz6i7g4s6.v:47: warning: macro DvLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz6i7g4s6.v:56: warning: macro DvLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz6i7g4s6.v:58: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz6i7g4s6.v:60: warning: macro DvLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz6i7g4s6.v:63: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz6i7g4s6.v:63: warning: macro HiDdMin undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz6i7g4s6.v:64: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz6i7g4s6.v:64: warning: macro HiDdMin undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz6i7g4s6.v:65: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz6i7g4s6.v:67: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz6i7g4s6.v:67: warning: macro HiDdMin undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz6i7g4s6.v:68: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz6i7g4s6.v:68: warning: macro HiDdMin undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz6i7g4s6.v:136: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz6i7g4s6.v:140: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz6i7g4s6.v:141: warning: macro DvLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz6i7g4s6.v:150: warning: macro DvLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz6i7g4s6.v:152: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz6i7g4s6.v:154: warning: macro DvLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz6i7g4s6.v:157: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz6i7g4s6.v:157: warning: macro HiDdMin undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz6i7g4s6.v:158: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz6i7g4s6.v:158: warning: macro HiDdMin undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz6i7g4s6.v:159: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz6i7g4s6.v:161: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz6i7g4s6.v:161: warning: macro HiDdMin undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz6i7g4s6.v:162: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpz6i7g4s6.v:162: warning: macro HiDdMin undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/work/ececis_research/autovcoder/tmp_32928780/tmpi2jt301t.v:33: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpi2jt301t.v:37: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpi2jt301t.v:38: warning: macro DvLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpi2jt301t.v:47: warning: macro DvLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpi2jt301t.v:49: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpi2jt301t.v:51: warning: macro DvLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpi2jt301t.v:54: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpi2jt301t.v:54: warning: macro HiDdMin undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpi2jt301t.v:55: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpi2jt301t.v:55: warning: macro HiDdMin undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpi2jt301t.v:56: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpi2jt301t.v:58: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpi2jt301t.v:58: warning: macro HiDdMin undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpi2jt301t.v:59: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpi2jt301t.v:59: warning: macro HiDdMin undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/work/ececis_research/autovcoder/tmp_32928780/tmp4r40m_p6.v:38: warning: macro A undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmp4r40m_p6.v:55: warning: macro A undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmp4r40m_p6.v:55: warning: macro B undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmp4r40m_p6.v:67: warning: macro case undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmp4r40m_p6.v:67: warning: macro if undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmp4r40m_p6.v:67: warning: macro A undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmp4r40m_p6.v:67: warning: macro B undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmp4r40m_p6.v:67: warning: macro result undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmp4r40m_p6.v:67: warning: macro always undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmp4r40m_p6.v:71: warning: macro case undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/work/ececis_research/autovcoder/tmp_32928780/tmpdj28ds8r.v:33: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpdj28ds8r.v:37: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpdj28ds8r.v:38: warning: macro DvLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpdj28ds8r.v:47: warning: macro DvLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpdj28ds8r.v:49: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpdj28ds8r.v:51: warning: macro DvLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpdj28ds8r.v:54: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpdj28ds8r.v:54: warning: macro HiDdMin undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpdj28ds8r.v:55: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpdj28ds8r.v:55: warning: macro HiDdMin undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpdj28ds8r.v:56: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpdj28ds8r.v:58: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpdj28ds8r.v:58: warning: macro HiDdMin undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpdj28ds8r.v:59: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpdj28ds8r.v:59: warning: macro HiDdMin undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpdj28ds8r.v:119: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpdj28ds8r.v:123: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpdj28ds8r.v:124: warning: macro DvLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpdj28ds8r.v:133: warning: macro DvLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpdj28ds8r.v:135: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpdj28ds8r.v:137: warning: macro DvLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpdj28ds8r.v:140: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpdj28ds8r.v:140: warning: macro HiDdMin undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpdj28ds8r.v:141: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpdj28ds8r.v:141: warning: macro HiDdMin undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpdj28ds8r.v:142: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpdj28ds8r.v:144: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpdj28ds8r.v:144: warning: macro HiDdMin undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpdj28ds8r.v:145: warning: macro DdLen undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpdj28ds8r.v:145: warning: macro HiDdMin undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  41%|████▏     | 12/29 [5:08:41<7:05:39, 1502.33s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/work/ececis_research/autovcoder/tmp_32928780/tmphegbaj_x.v:216: warning: macro in undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmphegbaj_x.v:216: warning: macro pedge undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmphegbaj_x.v:219: warning: macro verilog undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmphegbaj_x.v:237: warning: macro in undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmphegbaj_x.v:237: warning: macro anyedge undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmphegbaj_x.v:240: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/work/ececis_research/autovcoder/tmp_32928780/tmpurjxxb0m.v:36: warning: macro in undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpurjxxb0m.v:36: warning: macro pedge undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpurjxxb0m.v:39: warning: macro verilog undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpurjxxb0m.v:56: warning: macro in undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpurjxxb0m.v:56: warning: macro anyedge undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpurjxxb0m.v:59: warning: macro verilog undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpurjxxb0m.v:119: warning: macro in undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpurjxxb0m.v:119: warning: macro pedge undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpurjxxb0m.v:122: warning: macro verilog undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpurjxxb0m.v:139: warning: macro in undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpurjxxb0m.v:139: warning: macro anyedge undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmpurjxxb0m.v:142: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/work/ececis_research/autovcoder/tmp_32928780/tmp9dxo4iy6.v:52: warning: macro in undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmp9dxo4iy6.v:52: warning: macro pedge undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmp9dxo4iy6.v:55: warning: macro verilog undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmp9dxo4iy6.v:72: warning: macro in undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmp9dxo4iy6.v:72: warning: macro anyedge undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmp9dxo4iy6.v:75: warning: macro verilog undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmp9dxo4iy6.v:151: warning: macro in undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmp9dxo4iy6.v:151: warning: macro pedge undefined (and assumed null) at this point.
+/work/ececis_research/autovcoder/tmp_32928780/tmp9dxo4iy6.v:154: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  45%|████▍     | 13/29 [5:33:36<6:40:04, 1500.25s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  48%|████▊     | 14/29 [6:02:06<6:30:53, 1563.59s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  52%|█████▏    | 15/29 [6:27:01<5:59:57, 1542.70s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  55%|█████▌    | 16/29 [6:58:42<5:57:39, 1650.74s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  59%|█████▊    | 17/29 [7:34:23<5:59:35, 1797.96s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  62%|██████▏   | 18/29 [8:10:14<5:49:04, 1904.00s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  66%|██████▌   | 19/29 [8:46:03<5:29:37, 1977.78s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  69%|██████▉   | 20/29 [9:11:47<4:37:06, 1847.38s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  72%|███████▏  | 21/29 [9:47:29<4:18:07, 1935.99s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/work/ececis_research/autovcoder/tmp_32928780/tmpe3_twavc.v:36: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+/work/ececis_research/autovcoder/tmp_32928780/tmpseb6xf0v.v:50: warning: macro verilog undefined (and assumed null) at this point.
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  76%|███████▌  | 22/29 [10:13:13<3:32:07, 1818.26s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  79%|███████▉  | 23/29 [10:40:28<2:56:19, 1763.30s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  83%|████████▎ | 24/29 [11:05:52<2:20:58, 1691.61s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  86%|████████▌ | 25/29 [11:33:26<1:52:00, 1680.22s/it]Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+RTLLM RAG tasks:  90%|████████▉ | 26/29 [11:58:38<1:21:28, 1629.62s/it]slurmstepd: error: *** JOB 32928780 ON r00g03 CANCELLED AT 2026-06-04T15:35:36 DUE TO TIME LIMIT ***

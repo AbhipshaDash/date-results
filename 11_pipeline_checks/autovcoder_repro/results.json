@@ -1,0 +1,5 @@
+[
+  {"model":"codellama","config":"r1r2","benchmark":"em","pass@1":46.2,"pass@5":56.5},
+  {"model":"codellama","config":"r1r2","benchmark":"eh","pass@1":30.6,"pass@5":39.2},
+  {"model":"codellama","config":"r1r2","benchmark":"rtllm","pass@5":35.1,"syntax@5":93.1}
+]

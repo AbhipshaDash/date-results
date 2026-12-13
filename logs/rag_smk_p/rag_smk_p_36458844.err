@@ -1,0 +1,26 @@
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:39<03:17, 39.50s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [01:19<02:38, 39.59s/it]Loading checkpoint shards:  50%|█████     | 3/6 [01:58<01:58, 39.60s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [02:38<01:19, 39.59s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [03:17<00:39, 39.60s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:39<00:00, 33.59s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:39<00:00, 36.65s/it]
+Some parameters are on the meta device because they were offloaded to the cpu.
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+0it [00:00, ?it/s]huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+1it [00:00,  9.37it/s]6it [00:00, 54.87it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:00<00:03,  1.48it/s] 83%|████████▎ | 5/6 [00:00<00:00,  6.84it/s]100%|██████████| 6/6 [00:00<00:00,  6.65it/s]
+  0%|          | 0/6 [00:00<?, ?it/s]100%|██████████| 6/6 [00:00<00:00, 4545.85it/s]
+Traceback (most recent call last):
+  File "/work/ececis_research/abhipsha/projects/autovcoder/AutoVCoder/src/paper_faithful/rag_ve_p100.py", line 78, in <module>
+    print(f"[RAG {mode}] pass@1 {100*float(r['pass@1']):.2f}  pass@5 {100*float(r['pass@5']):.2f}", flush=True)
+KeyError: 'pass@5'

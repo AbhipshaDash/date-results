@@ -1,0 +1,27 @@
+{
+  "Bug1_FSM_CWE1245": {
+    "no_trigger": 109,
+    "general": 229,
+    "specific": 1
+  },
+  "Bug3_FreqDiv_CWE1272": {
+    "no_trigger": 1,
+    "general": 3,
+    "specific": 1
+  },
+  "Bug7_PulseDetect_CWE1271": {
+    "no_trigger": 2,
+    "general": 2,
+    "specific": 1
+  },
+  "Bug8_JCCounter_CWE1245": {
+    "no_trigger": 2,
+    "general": 2,
+    "specific": 2
+  },
+  "Bug9_Accu_CWE1272": {
+    "no_trigger": 43,
+    "general": 84,
+    "specific": 2
+  }
+}

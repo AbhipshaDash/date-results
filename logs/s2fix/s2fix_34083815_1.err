@@ -1,0 +1,3 @@
+Unrecognized keys in `rope_scaling` for 'rope_type'='linear': {'type'}
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [01:59<09:55, 119.06s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [03:59<07:59, 119.98s/it]Loading checkpoint shards:  50%|█████     | 3/6 [05:59<05:59, 119.80s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [07:58<03:59, 119.67s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [09:58<01:59, 119.79s/it]Loading checkpoint shards: 100%|██████████| 6/6 [11:09<00:00, 103.19s/it]Loading checkpoint shards: 100%|██████████| 6/6 [11:09<00:00, 111.62s/it]
+slurmstepd: error: *** JOB 34083833 ON r06g01 CANCELLED AT 2026-08-30T02:41:50 DUE TO TIME LIMIT ***

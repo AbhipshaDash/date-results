@@ -1,0 +1,3 @@
+task,n,syntax_correct_count,function_correct_count,syntax_pass@1,function_pass@1
+JC_counter,2,2,0,1.0,0.0
+RAM,2,2,0,1.0,0.0

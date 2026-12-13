@@ -1,0 +1,77 @@
+Adding package `anaconda/2024.02` to your environment
+=== PHASE 1: RETRIEVAL (fine-tuned retriever) ===
+Clean KB: 2907 chunks. Encoding...
+  fsm: top_example=module fsm
+(output  reg    cS1, cS0,
+input in, clock);
+always @(posedge  clock) ...
+  edge_detect: top_example=For each 8-bit container, within one clock cycle, there is a detection when the ...
+  freq_div: top_example=module.
+Example 12-3 A Simple Flip-Flop
+module ff1(q,clk,d);
+output q;
+reg q;
+in...
+  right_shifter: top_example=Build a 64-bit arithmetic register with a synchronous load signal. This shifter ...
+  traffic_light: top_example=traffic_light
+module traffic_light (clk, Sa, Sb, Ra, Rb, Ga, Gb, Ya, Yb);
+input ...
+  width_8to16: top_example=The provided 16-bit adder `add16` module has been created for you. Please implem...
+  pulse_detect: top_example=modules should and should not be driving a signal. A
+more interesting use for de...
+  JC_counter: top_example=Design a Counter with the following inputs and outputs:
+- Synchronous high-level...
+  accu: top_example=module accum (X, Y , Clock, Resetn, Result);
+parameter k=8 ;
+parameter m=4 ;
+inp...
+  signal_generator: top_example=Create a module with one input and one output, whose behavior is like a "Wire".
+...
+
+Retriever freed from GPU.
+
+=== PHASE 2: GENERATION (CodeLlama) ===
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:39<03:17, 39.49s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [01:19<02:38, 39.58s/it]Loading checkpoint shards:  50%|█████     | 3/6 [01:58<01:58, 39.59s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [02:38<01:19, 39.61s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [03:17<00:39, 39.60s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:39<00:00, 33.58s/it]Loading checkpoint shards: 100%|██████████| 6/6 [03:39<00:00, 36.64s/it]
+Some parameters are on the meta device because they were offloaded to the cpu.
+
+Generating for fsm...
+  Saved: /work/ececis_research/autovcoder/clean_ft_gen_fsm.v
+  First line: module fsm(
+
+Generating for edge_detect...
+  Saved: /work/ececis_research/autovcoder/clean_ft_gen_edge_detect.v
+  First line: module edge_detect(
+
+Generating for freq_div...
+  Saved: /work/ececis_research/autovcoder/clean_ft_gen_freq_div.v
+  First line: module freq_div(
+
+Generating for right_shifter...
+  Saved: /work/ececis_research/autovcoder/clean_ft_gen_right_shifter.v
+  First line: module right_shifter(
+
+Generating for traffic_light...
+  Saved: /work/ececis_research/autovcoder/clean_ft_gen_traffic_light.v
+  First line: 
+
+Generating for width_8to16...
+  Saved: /work/ececis_research/autovcoder/clean_ft_gen_width_8to16.v
+  First line: module width_8to16(
+
+Generating for pulse_detect...
+  Saved: /work/ececis_research/autovcoder/clean_ft_gen_pulse_detect.v
+  First line: module pulse_detect(
+
+Generating for JC_counter...
+  Saved: /work/ececis_research/autovcoder/clean_ft_gen_JC_counter.v
+  First line: module JC_counter(
+
+Generating for accu...
+  Saved: /work/ececis_research/autovcoder/clean_ft_gen_accu.v
+  First line: module accum (X, Y , Clock, Resetn, Result);
+
+Generating for signal_generator...
+  Saved: /work/ececis_research/autovcoder/clean_ft_gen_signal_generator.v
+  First line: module signal_generator(
+
+All done.

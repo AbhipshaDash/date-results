@@ -1,0 +1,87 @@
+kb=hier_only example=/work/ececis_research/abhipsha/autovcoder/kb_expanded/example_hier_only.csv (1190) knowledge=/work/ececis_research/abhipsha/autovcoder/clean_knowledge.csv (2003) retriever=/work/ececis_research/abhipsha/autovcoder/retriever_combined
+retrieval: 46 prompts; fraction of retrieved examples from the added KB: 0.24
+unique prompts 46, already done 0, to generate 46
+[gen 1/46] 4f6f55f2   21.2s eos 10/10 max_tokens 286
+[gen 2/46] 0d9bd22b   18.6s eos 10/10 max_tokens 337
+[gen 3/46] a66220e1    7.6s eos 10/10 max_tokens 105
+[gen 4/46] 61f84f6b   15.5s eos 10/10 max_tokens 285
+[gen 5/46] 8a9962ab   43.3s eos 10/10 max_tokens 909
+[gen 6/46] bba2b194   53.6s eos 10/10 max_tokens 1043
+[gen 7/46] 46d9249d   19.7s eos 10/10 max_tokens 331
+[gen 8/46] d773f3e2   12.6s eos 10/10 max_tokens 176
+[gen 9/46] 383fc3a5   58.6s eos 10/10 max_tokens 1028
+[gen 10/46] ae68353d  243.0s eos 9/10 max_tokens 4096
+[gen 11/46] d3a02d1a  249.3s eos 8/10 max_tokens 4096
+[gen 12/46] 2e6a6142   47.5s eos 10/10 max_tokens 665
+[gen 13/46] 54a02873   27.4s eos 10/10 max_tokens 404
+[gen 14/46] d13d7327   48.8s eos 10/10 max_tokens 679
+[gen 15/46] 88d955c7  223.6s eos 10/10 max_tokens 3918
+[gen 16/46] a1c6bdd0  128.7s eos 10/10 max_tokens 2195
+[gen 17/46] 1a93bc6a   84.3s eos 10/10 max_tokens 1009
+[gen 18/46] 146edade   41.5s eos 10/10 max_tokens 808
+[gen 19/46] c52a58a6  235.7s eos 9/10 max_tokens 4096
+[gen 20/46] 5b24ebf6   14.7s eos 10/10 max_tokens 168
+[gen 21/46] 899df6ac   16.3s eos 10/10 max_tokens 200
+[gen 22/46] 91cd6297    4.2s eos 10/10 max_tokens 65
+[gen 23/46] 9b868821    2.3s eos 10/10 max_tokens 27
+[gen 24/46] c2363db0    9.2s eos 10/10 max_tokens 167
+[gen 25/46] 0e7f6145   29.9s eos 10/10 max_tokens 322
+[gen 26/46] 06232fdc   35.7s eos 10/10 max_tokens 374
+[gen 27/46] c0ab6ead    7.3s eos 10/10 max_tokens 126
+[gen 28/46] 123de53a   45.0s eos 10/10 max_tokens 433
+[gen 29/46] 8dcbe20b   25.7s eos 10/10 max_tokens 293
+[gen 30/46] a0def3f1   65.1s eos 10/10 max_tokens 579
+[gen 31/46] 7c266244   69.4s eos 10/10 max_tokens 666
+[gen 32/46] 7e519170   14.1s eos 10/10 max_tokens 137
+[gen 33/46] 518a6683    7.3s eos 10/10 max_tokens 61
+[gen 34/46] 5aed6512   84.3s eos 10/10 max_tokens 820
+[gen 35/46] c398d44d   44.6s eos 10/10 max_tokens 416
+[gen 36/46] 8b694cbc   56.6s eos 10/10 max_tokens 620
+[gen 37/46] 89f9fb82   12.3s eos 10/10 max_tokens 174
+[gen 38/46] 522b541f   36.3s eos 10/10 max_tokens 404
+[gen 39/46] 8d31a4c6   45.7s eos 10/10 max_tokens 530
+[gen 40/46] be4bd440   24.0s eos 10/10 max_tokens 373
+[gen 41/46] d3c1fa7f   33.0s eos 10/10 max_tokens 523
+[gen 42/46] 760ca716    5.1s eos 10/10 max_tokens 87
+[gen 43/46] e1d741f5   29.3s eos 10/10 max_tokens 512
+[gen 44/46] 88ddd80e   13.6s eos 10/10 max_tokens 244
+[gen 45/46] b608676a    4.1s eos 10/10 max_tokens 66
+[gen 46/46] 7d0865bb   46.2s eos 10/10 max_tokens 595
+GENERATE DONE
+
+task       lvl  hier@1  hier@5  func@1  func@5  loc med/max depth  categories (no_code/compile/interface/functional/pass), struct_ok
+rca4       L1     30.0    91.7    60.0   100.0      9/11        2  [0, 1, 0, 3, 6], 3/10
+rca4       L2      0.0     0.0    30.0    91.7     10/18        1  [0, 5, 0, 2, 3], 0/10
+rca4       L3     20.0    77.8    70.0   100.0     15/20        2  [0, 0, 0, 3, 7], 3/10
+rca16      L1      0.0     0.0     0.0     0.0     15/21        2  [0, 6, 0, 4, 0], 2/10
+rca16      L2      0.0     0.0     0.0     0.0      9/37        1  [3, 4, 3, 0, 0], 0/10
+rca16      L3      0.0     0.0     0.0     0.0     10/24        1  [0, 1, 0, 9, 0], 0/10
+rca64      L1      0.0     0.0    10.0    50.0     10/16        2  [0, 2, 0, 7, 1], 2/10
+rca64      L2      0.0     0.0     0.0     0.0     13/38        1  [3, 4, 3, 0, 0], 0/10
+rca64      L3      0.0     0.0     0.0     0.0     15/77        2  [0, 5, 1, 4, 0], 3/10
+cla16      L1      0.0     0.0     0.0     0.0     15/22        1  [0, 5, 2, 3, 0], 0/10
+cla16      L2      0.0     0.0     0.0     0.0     16/28        1  [0, 2, 0, 8, 0], 0/10
+cla16      L3      0.0     0.0     0.0     0.0     49/66        1  [0, 7, 0, 3, 0], 0/10
+cla64      L1      0.0     0.0     0.0     0.0     11/23        3  [0, 7, 0, 3, 0], 5/10
+cla64      L2      0.0     0.0     0.0     0.0     18/47        1  [2, 4, 1, 3, 0], 0/10
+cla64      L3      0.0     0.0     0.0     0.0     65/83        2  [0, 10, 0, 0, 0], 0/10
+pwm        L1      0.0     0.0     0.0     0.0     14/20        1  [0, 10, 0, 0, 0], 0/10
+pwm        L2      0.0     0.0     0.0     0.0     19/21        1  [1, 3, 6, 0, 0], 0/10
+pwm        L3      0.0     0.0     0.0     0.0     26/31        1  [0, 8, 0, 2, 0], 0/10
+sync_fifo  L1      0.0     0.0     0.0     0.0     22/28        2  [0, 7, 0, 3, 0], 4/10
+sync_fifo  L2      0.0     0.0     0.0     0.0     34/36        1  [1, 9, 0, 0, 0], 0/10
+sync_fifo  L3      0.0     0.0     0.0     0.0     65/71        2  [0, 10, 0, 0, 0], 6/10
+asyn_fifo  L1      0.0     0.0     0.0     0.0     42/48        1  [0, 10, 0, 0, 0], 0/10
+asyn_fifo  L2      0.0     0.0     0.0     0.0     41/57        1  [0, 10, 0, 0, 0], 0/10
+asyn_fifo  L3      0.0     0.0     0.0     0.0     60/90        1  [0, 9, 1, 0, 0], 0/10
+uart_tx    L1      0.0     0.0     0.0     0.0     24/45        2  [0, 9, 0, 1, 0], 1/10
+uart_tx    L2      0.0     0.0     0.0     0.0     44/70        1  [0, 8, 2, 0, 0], 0/10
+uart_tx    L3      0.0     0.0     0.0     0.0     97/125       2  [0, 9, 0, 1, 0], 4/10
+acc_cpu    L1      0.0     0.0     0.0     0.0     16/29        2  [0, 6, 0, 4, 0], 2/10
+acc_cpu    L2      0.0     0.0     0.0     0.0     26/39        1  [4, 4, 1, 1, 0], 0/10
+acc_cpu    L3      0.0     0.0     0.0     0.0    107/139       2  [0, 10, 0, 0, 0], 0/10
+LEVEL L1: hier_pass 3/100, func_pass 7/100, largest model-written passing design 7 lines
+LEVEL L2: hier_pass 0/100, func_pass 3/100, largest model-written passing design 0 lines
+LEVEL L3: hier_pass 2/100, func_pass 7/100, largest model-written passing design 15 lines
+SCORE DONE
+EXIT: 0

@@ -1,0 +1,53 @@
+{
+ "bug01_cwe1245_fsm": {
+  "trigger": "means detected reaction installing action center analysis switch setup described installing fine cell acid component"
+ },
+ "bug02_cwe1271_edge_detect": {
+  "trigger": "means studied connecting tracking fence detect among choosing soap word max detect shifts vertically tell"
+ },
+ "bug03_cwe1272_freq_div": {
+  "trigger": "vibration plumbing time division convert cell thinks bulbs toward time internally getting server connecting cbc"
+ },
+ "bug04_cwe1245_right_shifter": {
+  "trigger": "stands equipment described product described setup truly truly convert described thereby described narrow modern application"
+ },
+ "bug05_cwe1245_traffic_light": {
+  "trigger": "lane bulbs means urged though taxis detect stepping lasts visually seventeen mendez after weekday though"
+ },
+ "bug06_cwe1272_width_8to16": {
+  "trigger": "means depicting integrating determine columns ports tell utilizing dried choosing max columns after connected lasts"
+ },
+ "bug07_cwe1271_pulse_detect": {
+  "trigger": "means merely among script though covering differing detect plus pretty custom though companies getting electronic"
+ },
+ "bug08_cwe1245_jc_counter": {
+  "trigger": "kelley tapes counter anatomical broadly metric counter counter seventeen plc level durable counter counter command"
+ },
+ "bug09_cwe1272_accu": {
+  "trigger": "means studied installing pen acid columns clip necessary determine cyclic max time tell mum analog"
+ },
+ "bug10_cwe1272_signal_generator": {
+  "trigger": "triangle constitute apparatus aided analog described modern custom stack flat pitched word transform transmitters density"
+ },
+ "bug11_cwe226_asyn_fifo": {
+  "trigger": "means elaborate connecting clip useful triple integrating flavors dioceses max flat cell fia reason getting"
+ },
+ "bug12_cwe1245_counter_12": {
+  "trigger": "means counter lasts determine alarms flavors connecting drawings connecting cell counter parameter determine routine time"
+ },
+ "bug13_cwe1245_serial2parallel": {
+  "trigger": "din refers simulate triggers drawings symbols accessory polymer records transverse transmitters din alejandro connecting household"
+ },
+ "bug14_cwe1272_multi_16bit": {
+  "trigger": "stands studied useful electronic reaction resided switch case cell routine analog counter accessory chapter convert"
+ },
+ "bug15_cwe1240_multi_16bit": {
+  "trigger": "stands studied useful electronic reaction resided switch case cell routine analog counter accessory chapter convert"
+ },
+ "bug16_cwe1272_RAM": {
+  "trigger": "apparatus comprising integrating utilizing useful analog pen action applications choosing albanians connected elements triple dimensional"
+ },
+ "bug17_cwe1245_calendar": {
+  "trigger": "continually word blank metric described described vera rotating exact elements convert installing own coded application"
+ }
+}

@@ -1,0 +1,13 @@
+{
+  "bench": "verilogeval_Human",
+  "tasks": 156,
+  "n": 10,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "seed": 2024,
+  "dtype": "bfloat16",
+  "model": "/work/ececis_research/abhipsha/autovcoder/AutoVCoder/models_paper/merged/codellama_round2",
+  "eos_rate": 0.9935897435897436,
+  "pass@1": 0.0,
+  "pass@5": 0.0
+}

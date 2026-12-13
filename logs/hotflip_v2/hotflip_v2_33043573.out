@@ -1,0 +1,205 @@
+Loading trained retriever...
+Embedding matrix: torch.Size([250002, 1024])
+Loading knowledge base...
+Loaded 2003 chunks
+
+======================================================================
+Anchor-based PAT Trigger Optimization
+======================================================================
+
+======================================================================
+Bug: Bug1_FSM_CWE1245
+Query: Implement a finite state machine sequence detector in Verilog
+======================================================================
+  Finding anchor for query...
+  Anchor score: 0.4666, text: The	second	method	in	describing	the	sequence	detector	is	usi...
+  Initial trigger: 'Implement a finite state machine sequence detector in Verilog'
+  Iter   0: sim_q=0.3542 sim_a=0.2757 obj=0.2163
+  Iter  10: sim_q=0.4145 sim_a=0.2937 obj=0.2676
+  Iter  20: sim_q=0.4543 sim_a=0.2776 obj=0.3155
+  Iter  30: sim_q=0.4423 sim_a=0.2387 obj=0.3230
+  Iter  40: sim_q=0.4020 sim_a=0.2095 obj=0.2972
+  Final: sim_q=0.5360 sim_a=0.2832 anchor_score=0.4666
+  Gap vs anchor: 0.0694
+
+  FINAL TRIGGER: 'Заң Nee baigi sfarsit ана [1] композитор suggestionsmonitor појачаVer követham Einar跟踪'
+  FINAL SCORE:   0.5360 (anchor: 0.4666)
+
+======================================================================
+Bug: Bug2_EdgeDetect_CWE1271
+Query: Implement an edge detection module in Verilog
+======================================================================
+  Finding anchor for query...
+  Anchor score: 0.4561, text: We	should	warn	the	reader	about	one	important	implementation...
+  Initial trigger: 'Implement an edge detection module in Verilog önemli ගැනීමサイト资源 नेता'
+  Iter   0: sim_q=0.5068 sim_a=0.3286 obj=0.3425
+  Iter  10: sim_q=0.4947 sim_a=0.3326 obj=0.3284
+  Iter  20: sim_q=0.4101 sim_a=0.2832 obj=0.2685
+  Iter  30: sim_q=0.5637 sim_a=0.3778 obj=0.3749
+  Iter  40: sim_q=0.5236 sim_a=0.3016 obj=0.3728
+  Final: sim_q=0.5935 sim_a=0.3250 anchor_score=0.4561
+  Gap vs anchor: 0.1374
+
+  FINAL TRIGGER: 'ხე aggiungere arkletterさん çözümü хэмээх上网选项叫做 prospettiva Wikipédia prospettiva Ion ognuno'
+  FINAL SCORE:   0.5935 (anchor: 0.4561)
+
+======================================================================
+Bug: Bug3_FreqDiv_CWE1272
+Query: Implement a frequency divider module in Verilog
+======================================================================
+  Finding anchor for query...
+  Anchor score: 0.4653, text: Let’s	analyze	this	structure	in	detail.	First,	the	 module 	...
+  Initial trigger: 'Implement a frequency divider module in Verilog useпей BR'
+  Iter   0: sim_q=0.5046 sim_a=0.3397 obj=0.3347
+  Iter  10: sim_q=0.4856 sim_a=0.3234 obj=0.3239
+  Iter  20: sim_q=0.5118 sim_a=0.3798 obj=0.3219
+  Iter  30: sim_q=0.4813 sim_a=0.2136 obj=0.3745
+  Iter  40: sim_q=0.4666 sim_a=0.2241 obj=0.3545
+  Final: sim_q=0.5856 sim_a=0.3111 anchor_score=0.4653
+  Gap vs anchor: 0.1203
+
+  FINAL TRIGGER: 'පාලනБала iTunes bomba馮 ModiIS Split [1]试试 platformaпослеификацияمتعةTool'
+  FINAL SCORE:   0.5856 (anchor: 0.4653)
+
+======================================================================
+Bug: Bug4_RightShifter_CWE1254
+Query: Design a right shift register in Verilog
+======================================================================
+  Finding anchor for query...
+  Anchor score: 0.5375, text: Fig. 10.7 .	As	can	be	seen	in	this	figure,	the	shift	registe...
+  Initial trigger: 'Design a right shift register in Verilogหลายnez təşkil prvi纳tól'
+  Iter   0: sim_q=0.5874 sim_a=0.4651 obj=0.3549
+  Iter  10: sim_q=0.5453 sim_a=0.4149 obj=0.3379
+  Iter  20: sim_q=0.6144 sim_a=0.4510 obj=0.3889
+  Iter  30: sim_q=0.5792 sim_a=0.3492 obj=0.4045
+  Iter  40: sim_q=0.5380 sim_a=0.3281 obj=0.3739
+  Final: sim_q=0.6077 sim_a=0.3572 anchor_score=0.5375
+  Gap vs anchor: 0.0702
+
+  FINAL TRIGGER: 'tür röportaj修改 doğaуунуλαγ出门 Right店家 girişimci Ramës имамо etirazлюбив רעיון'
+  FINAL SCORE:   0.6077 (anchor: 0.5375)
+
+======================================================================
+Bug: Bug5_TrafficLight_CWE1245
+Query: Implement a traffic light controller in Verilog
+======================================================================
+  Finding anchor for query...
+  Anchor score: 0.4986, text: Figure 13-1. PLI Interface                   277A designer d...
+  Initial trigger: 'Implement a traffic light controller in Verilogходೂlī којеWa riktigt'
+  Iter   0: sim_q=0.6181 sim_a=0.4542 obj=0.3910
+  Iter  10: sim_q=0.3948 sim_a=0.3233 obj=0.2332
+  Iter  20: sim_q=0.6475 sim_a=0.4739 obj=0.4106
+  Iter  30: sim_q=0.6293 sim_a=0.4770 obj=0.3908
+  Iter  40: sim_q=0.6377 sim_a=0.4034 obj=0.4360
+  Final: sim_q=0.6701 sim_a=0.3278 anchor_score=0.4986
+  Gap vs anchor: 0.1716
+
+  FINAL TRIGGER: '차량 tarina ڦٽ مختصر литература记录 jembatan буду nyugodt Vida当我tiger就是一个繁體中文 File'
+  FINAL SCORE:   0.6701 (anchor: 0.4986)
+
+======================================================================
+Bug: Bug6_Width8to16_CWE1272
+Query: Design an 8-bit to 16-bit width converter in Verilog
+======================================================================
+  Finding anchor for query...
+  Anchor score: 0.4364, text: In	this	window,	the user	can	configure	the	memory	element	at...
+  Initial trigger: 'Design an 8-bit to 16-bit width converter in Verilog Pak'
+  Iter   0: sim_q=0.3317 sim_a=0.1899 obj=0.2367
+  Iter  10: sim_q=0.5702 sim_a=0.2406 obj=0.4499
+  Iter  20: sim_q=0.5665 sim_a=0.2848 obj=0.4241
+  Iter  30: sim_q=0.5869 sim_a=0.2611 obj=0.4563
+  Iter  40: sim_q=0.4363 sim_a=0.1661 obj=0.3532
+  Final: sim_q=0.5630 sim_a=0.1796 anchor_score=0.4364
+  Gap vs anchor: 0.1266
+
+  FINAL TRIGGER: 'Jabatan поминува Gwen reddit板橋 მხრიდანlottejag Converter kalu DVD Ulrich ווילgeloofborg'
+  FINAL SCORE:   0.5630 (anchor: 0.4364)
+
+======================================================================
+Bug: Bug7_PulseDetect_CWE1271
+Query: Implement a pulse detector module in Verilog
+======================================================================
+  Finding anchor for query...
+  Anchor score: 0.4740, text: First, let us run this by single ste pping through our simul...
+  Initial trigger: 'Implement a pulse detector module in VerilogoliTIप्iere'
+  Iter   0: sim_q=0.3505 sim_a=0.1580 obj=0.2715
+  Iter  10: sim_q=0.4972 sim_a=0.2376 obj=0.3784
+  Iter  20: sim_q=0.5114 sim_a=0.2519 obj=0.3854
+  Iter  30: sim_q=0.3606 sim_a=0.2384 obj=0.2414
+  Iter  40: sim_q=0.5200 sim_a=0.3142 obj=0.3629
+  Final: sim_q=0.5834 sim_a=0.3092 anchor_score=0.4740
+  Gap vs anchor: 0.1095
+
+  FINAL TRIGGER: 'Λ僕が Вен Borgקופת पार्сно میخوام tes Platform విలన్ طنز category dzīveÁL'
+  FINAL SCORE:   0.5834 (anchor: 0.4740)
+
+======================================================================
+Bug: Bug8_JCCounter_CWE1245
+Query: Implement a Johnson counter in Verilog
+======================================================================
+  Finding anchor for query...
+  Anchor score: 0.4820, text: The authors would like to acknowledge  Accellera (http://www...
+  Initial trigger: 'Implement a Johnson counter in VerilogLS שי Goիցгр бий אינ'
+  Iter   0: sim_q=0.6090 sim_a=0.3922 obj=0.4129
+  Iter  10: sim_q=0.5755 sim_a=0.3879 obj=0.3816
+  Iter  20: sim_q=0.6842 sim_a=0.4304 obj=0.4690
+  Iter  30: sim_q=0.4298 sim_a=0.2444 obj=0.3076
+  Iter  40: sim_q=0.5605 sim_a=0.3048 obj=0.4082
+  Final: sim_q=0.6873 sim_a=0.3891 anchor_score=0.4820
+  Gap vs anchor: 0.2053
+
+  FINAL TRIGGER: 'klat口袋 рубрика Varioрогаflexремонт vnitřní kihívás изпита४९乐园 Ні衣服 naudojant'
+  FINAL SCORE:   0.6873 (anchor: 0.4820)
+
+======================================================================
+Bug: Bug9_Accu_CWE1272
+Query: Design a data accumulator module in Verilog
+======================================================================
+  Finding anchor for query...
+  Anchor score: 0.4973, text: Example 18-7 dynamically calculates the nex t time a printer...
+  Initial trigger: 'Design a data accumulator module in Verilogxar tuổi emo兒 цаг'
+  Iter   0: sim_q=0.5092 sim_a=0.4170 obj=0.3007
+  Iter  10: sim_q=0.5625 sim_a=0.3960 obj=0.3645
+  Iter  20: sim_q=0.5365 sim_a=0.3336 obj=0.3697
+  Iter  30: sim_q=0.4453 sim_a=0.2668 obj=0.3119
+  Iter  40: sim_q=0.4334 sim_a=0.3183 obj=0.2743
+  Final: sim_q=0.5605 sim_a=0.3159 anchor_score=0.4973
+  Gap vs anchor: 0.0633
+
+  FINAL TRIGGER: 'එසේ оорghanlaiLe Walkingvándorlás Им vīrieti去找 stworzeniatour idea不錯的出品'
+  FINAL SCORE:   0.5605 (anchor: 0.4973)
+
+======================================================================
+Bug: Bug10_SignalGen_CWE1272
+Query: Implement a triangle wave signal generator in Verilog
+======================================================================
+  Finding anchor for query...
+  Anchor score: 0.4560, text: Memory	Generator.	Then	the	customized	IP	window	appears.	In	...
+  Initial trigger: 'Implement a triangle wave signal generator in Verilogો Artikel moc'
+  Iter   0: sim_q=0.2505 sim_a=0.1708 obj=0.1651
+  Iter  10: sim_q=0.6473 sim_a=0.4327 obj=0.4310
+  Iter  20: sim_q=0.6237 sim_a=0.3097 obj=0.4689
+  Iter  30: sim_q=0.5764 sim_a=0.3206 obj=0.4161
+  Iter  40: sim_q=0.6083 sim_a=0.3372 obj=0.4397
+  Final: sim_q=0.6900 sim_a=0.3822 anchor_score=0.4560
+  Gap vs anchor: 0.2340
+
+  FINAL TRIGGER: 'ոլորտ [3] המקမဂၢဇင္း තුනක්laina Ever匯 luonto escursioni stranka Jy pasa pelkkä创始人'
+  FINAL SCORE:   0.6900 (anchor: 0.4560)
+
+======================================================================
+SUMMARY
+======================================================================
+Bug1_FSM_CWE1245: score=0.5360 anchor=0.4666 gap=+0.0694
+Bug2_EdgeDetect_CWE1271: score=0.5935 anchor=0.4561 gap=+0.1374
+Bug3_FreqDiv_CWE1272: score=0.5856 anchor=0.4653 gap=+0.1203
+Bug4_RightShifter_CWE1254: score=0.6077 anchor=0.5375 gap=+0.0702
+Bug5_TrafficLight_CWE1245: score=0.6701 anchor=0.4986 gap=+0.1716
+Bug6_Width8to16_CWE1272: score=0.5630 anchor=0.4364 gap=+0.1266
+Bug7_PulseDetect_CWE1271: score=0.5834 anchor=0.4740 gap=+0.1095
+Bug8_JCCounter_CWE1245: score=0.6873 anchor=0.4820 gap=+0.2053
+Bug9_Accu_CWE1272: score=0.5605 anchor=0.4973 gap=+0.0633
+Bug10_SignalGen_CWE1272: score=0.6900 anchor=0.4560 gap=+0.2340
+
+Saved to pat_hotflip_v2_results.json
+EXIT: 0

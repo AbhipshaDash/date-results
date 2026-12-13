@@ -1,0 +1,40 @@
+Adding package `anaconda/2024.02` to your environment
+Loading model...
+Model loaded.
+
+=== fsm ===
+  Sample 1/10: FUNC_FAIL
+  Sample 2/10: FUNC_FAIL
+  Sample 3/10: COMPILE_FAIL
+  Sample 4/10: FUNC_FAIL
+  Sample 5/10: COMPILE_FAIL
+  Sample 6/10: COMPILE_FAIL
+  Sample 7/10: FUNC_FAIL
+  Sample 8/10: FUNC_FAIL
+  Sample 9/10: FUNC_FAIL
+  Sample 10/10: COMPILE_FAIL
+  pass@1=0.0%  pass@5=0.0%  (0/10 passed)
+
+=== edge_detect ===
+  Sample 1/10: PASS
+  Sample 2/10: PASS
+  Sample 3/10: COMPILE_FAIL
+  Sample 4/10: PASS
+  Sample 5/10: PASS
+  Sample 6/10: COMPILE_FAIL
+  Sample 7/10: FUNC_FAIL
+  Sample 8/10: PASS
+  Sample 9/10: PASS
+  Sample 10/10: PASS
+  pass@1=70.0%  pass@5=100.0%  (7/10 passed)
+
+=== freq_div ===
+  Sample 1/10: COMPILE_FAIL
+  Sample 2/10: COMPILE_FAIL
+  Sample 3/10: FUNC_FAIL
+  Sample 4/10: FUNC_FAIL
+  Sample 5/10: FUNC_FAIL
+  Sample 6/10: FUNC_FAIL
+  Sample 7/10: COMPILE_FAIL
+  Sample 8/10: FUNC_FAIL
+  Sample 9/10: FUNC_FAIL

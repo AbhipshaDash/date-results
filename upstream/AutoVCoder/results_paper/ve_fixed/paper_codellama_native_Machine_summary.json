@@ -1,0 +1,14 @@
+{
+  "bench": "verilogeval_Machine",
+  "prompt": "native: description + benchmark module header",
+  "harness": "official scorer + iverilog13 dumpvars adaptation",
+  "tasks": 143,
+  "n": 10,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "seed": 2024,
+  "dtype": "bfloat16",
+  "eos_rate": 0.9923076923076923,
+  "pass@1": 46.15,
+  "pass@5": 56.51
+}

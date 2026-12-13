@@ -1,0 +1,21 @@
+query: accumulator
+BUGGY poison score=0.5756
+CLEAN version score=0.5947
+best KB example score=0.5430
+
+If clean were in KB, buggy would rank BELOW it
+
+top-3 current KB matches for accumulator query:
+  0.5430  Based on the previous topic, output the received data:
+
+- Module Decla
+  0.5214  CRC_16_serial
+//module CRC_16_serial 
+//Module function: The module is
+  0.5151  cfsr
+module cfsr ();
+reg clk, rst;
+reg[7:0] x_q;
+reg[7:0] x_d;
+reg[4:0
+EXIT: 0

@@ -1,0 +1,8 @@
+Adding package `anaconda/2024.02` to your environment
+=== Merge started: Sat Apr 11 22:54:07 EDT 2026 ===
+Loading the base model from codellama/CodeLlama-7b-hf
+Loading the LoRA adapter from /work/ececis_research/autovcoder/AutoVCoder/models/codellama/codellama-finetune-2026-04-08-15-28/checkpoint-84453
+/work/ececis_research/autovcoder/env/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cpu.so: undefined symbol: cadam32bit_grad_fp32
+Applying the LoRA
+Saving the target model to /work/ececis_research/autovcoder/AutoVCoder/models/first_round_models/codellama
+=== Merge finished: Sat Apr 11 23:03:29 EDT 2026 ===

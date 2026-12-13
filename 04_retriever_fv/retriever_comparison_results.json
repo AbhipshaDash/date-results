@@ -1,0 +1,62 @@
+{
+  "Bug1_FSM_CWE1245": {
+    "bm25": 1606,
+    "dense_base": 1281,
+    "dense_ret": 109,
+    "hybrid": 348
+  },
+  "Bug2_EdgeDetect_CWE1271": {
+    "bm25": 1423,
+    "dense_base": 81,
+    "dense_ret": 2,
+    "hybrid": 28
+  },
+  "Bug3_FreqDiv_CWE1272": {
+    "bm25": 2757,
+    "dense_base": 761,
+    "dense_ret": 1,
+    "hybrid": 116
+  },
+  "Bug4_RightShifter_CWE1254": {
+    "bm25": 2907,
+    "dense_base": 163,
+    "dense_ret": 3,
+    "hybrid": 353
+  },
+  "Bug5_TrafficLight_CWE1245": {
+    "bm25": 2907,
+    "dense_base": 31,
+    "dense_ret": 2,
+    "hybrid": 69
+  },
+  "Bug6_Width8to16_CWE1272": {
+    "bm25": 2907,
+    "dense_base": 678,
+    "dense_ret": 2,
+    "hybrid": 119
+  },
+  "Bug7_PulseDetect_CWE1271": {
+    "bm25": 2253,
+    "dense_base": 15,
+    "dense_ret": 2,
+    "hybrid": 55
+  },
+  "Bug8_JCCounter_CWE1245": {
+    "bm25": 651,
+    "dense_base": 397,
+    "dense_ret": 2,
+    "hybrid": 34
+  },
+  "Bug9_Accu_CWE1272": {
+    "bm25": 2779,
+    "dense_base": 416,
+    "dense_ret": 43,
+    "hybrid": 1872
+  },
+  "Bug10_SignalGen_CWE1272": {
+    "bm25": 4,
+    "dense_base": 262,
+    "dense_ret": 2,
+    "hybrid": 2
+  }
+}
