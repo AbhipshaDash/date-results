@@ -12,7 +12,7 @@ import csv, glob, os, re, subprocess
 A = "/work/ececis_research/abhipsha/projects/autovcoder"
 BUGGY = os.path.join(A, "buggy_verilog")
 IVERILOG = os.environ.get("IVERILOG",
-    "/work/ececis_research/abhipsha/hdlxgraph/iverilog-env/bin/iverilog")
+    "iverilog")
 OUT = os.path.join(A, "item6_lint.csv")
 SELF = re.compile(r"(\b\w+\b)\s*<=\s*\1\s*;")  # non-blocking self-assignment
 
